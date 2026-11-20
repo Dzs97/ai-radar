@@ -638,7 +638,9 @@ function sourceDirectory() {
 export function render({ rows, checked, more }, config) {
   const latest = rows.slice(0, 5);
   const earlier = Object.groupBy(rows.slice(5), dayKey);
-  const categories = [...new Set(rows.map(row => row.category).filter(Boolean))].sort();
+  const counts = new Map();
+  for (const { category } of rows) if (category) counts.set(category, (counts.get(category) ?? 0) + 1);
+  const categories = [...counts.keys()].sort();
   const editions = Object.keys(earlier).sort().reverse().map(day =>
     '<details class="edition"><summary><span>' + e(displayDay(day)) + '</span><small>' + earlier[day].length + ' stories</small></summary><ul>'
     + earlier[day].map(archiveItem).join('') + '</ul></details>').join('');
@@ -648,9 +650,9 @@ export function render({ rows, checked, more }, config) {
       + '<aside class="digest-index" aria-label="Story index"><span class="kicker">Feed navigation</span><h2>Recently logged</h2><ol>' + index + '</ol></aside></div>'
       + '<div class="feed">' + latest.slice(1).map((row, i) => article(row, false, i + 2)).join('') + '</div>'
     : '<p class="notice">No stories have been logged yet.</p>';
-  const options = categories.map(cat => '<option value="' + e(cat) + '">' + e(cat) + '</option>').join('');
+  const options = categories.map(cat => '<option value="' + e(cat) + '">' + e(cat) + ' (' + counts.get(cat) + ')</option>').join('');
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-    + '<meta name="robots" content="noindex, nofollow, noarchive"><title>AI Radar</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>' + STYLE + '</style></head><body>'
+    + '<meta name="robots" content="noindex, nofollow, noarchive"><title>AI Radar</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>' + STYLE + '</style></head><body id="top">'
     + '<a class="skip" href="#latest">Skip to latest stories</a><header class="wrap top"><div class="intro">'
     + '<span class="tag"><i class="dot" aria-hidden="true"></i> ' + (config.publicFeed ? 'Public-source feed' : 'Private feed') + '</span>'
     + '<button class="theme-switch" id="theme-switch" type="button" aria-pressed="false" hidden>Dark mode</button></div>'
@@ -658,7 +660,7 @@ export function render({ rows, checked, more }, config) {
     + (categories.includes('People') ? '<a id="talent-news" href="#latest" hidden>Talent news</a>' : '')
     + '<a href="#sources">Sources</a></nav>'
     + '<form class="search" id="search" role="search"><label class="sr-only" for="q">Find stories</label><input id="q" type="search" autocomplete="off" placeholder="Search stories">'
-    + '<label class="sr-only" for="category">Story category</label><select id="category"><option value="">All categories</option>' + options
+    + '<label class="sr-only" for="category">Story category</label><select id="category"><option value="">All categories (' + rows.length + ')</option>' + options
     + '</select><button type="button" id="clear" hidden>Clear</button></form></div></header>'
     + '<main class="wrap"><section id="latest" aria-labelledby="latest-label"><div class="section-head"><h1 id="latest-label">Latest stories</h1><span class="date">Feed updated '
     + e(pacific.format(checked)) + ' PT</span></div><p id="search-status" class="notice" role="status" hidden></p>' + highlight + '</section>'
@@ -666,6 +668,6 @@ export function render({ rows, checked, more }, config) {
     + (editions || '<p class="notice">Earlier stories will appear here as the feed grows.</p>') + '</section>'
     + '<section class="sources-section" id="sources" aria-labelledby="source-label"><h2 id="source-label">Sources</h2>'
     + sourceDirectory() + '</section>'
-    + '<footer class="footer"><span>AI Radar · Public-source news</span><span>Feed refreshes as new editions are published.</span></footer></main>'
+    + '<footer class="footer"><span>AI Radar · Public-source news</span><span>Feed refreshes as new editions are published.</span><a href="#top">Back to top ↑</a></footer></main>'
     + '<script>' + SCRIPT + '</script></body></html>';
 }
