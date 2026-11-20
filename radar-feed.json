@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T04:58:24.359Z",
+  "publishedAt": "2026-11-20T06:58:23.587Z",
   "stories": [
+    {
+      "title": "Nscale’s ByteDance GPU deal faces scrutiny under US rules",
+      "date": "2026-11-19",
+      "source": "https://dataphoenix.info/news/nscale-bytedance-remote-compute-chip-curbs",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "Bloomberg reports the agreement to provide AI compute faces scrutiny under the US remote-compute rule effective Nov 19. Public records do not establish a deal-specific licensing determination or any change in service."
+    },
+    {
+      "title": "Samsung puts HBM veteran Sang Joon Hwang in charge of memory",
+      "date": "2026-11-19",
+      "source": "https://9to5google.com/2026/11/19/samsung-mobile-division-lead-choi-won-joon/",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Samsung named former memory development lead Sang Joon Hwang to run its memory business and Won-Joon Choi to lead mobile. Both co-CEOs remain in place."
+    },
+    {
+      "title": "Intuit agrees to sell Mailchimp to Bending Spoons for $3.68B",
+      "date": "2026-11-19",
+      "source": "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "The deal includes about $3.31B in cash and $368M of Bending Spoons stock. Intuit says the sale sharpens its focus on AI-native small-business tools. It expects an early 2027 close, subject to approvals."
+    },
+    {
+      "title": "House lawmakers launch bipartisan AI Safety and Innovation Caucus",
+      "date": "2026-11-19",
+      "source": "https://whitesides.house.gov/2026/11/19/reps-whitesides-moran-and-beyer-launch-first-congressional-caucus-focused-on-ai-safety-and-innovation/",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Reps. George Whitesides, Nathaniel Moran and Don Beyer launched a bipartisan caucus to study AI security risks and develop targeted safeguards. The launch is not legislation or a rule change."
+    },
+    {
+      "title": "European Commission discloses AI-assisted cyber campaign",
+      "date": "2026-11-19",
+      "source": "https://audiovisual.ec.europa.eu/en/media/video/I-298222",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "The Commission said it detected the campaign on Oct 22 and temporarily took several applications offline. It reported no evidence of a breach affecting staff as a whole; the investigation remains open."
+    },
     {
       "title": "Senate passes permitting bill with data-center power provisions",
       "date": "2026-11-19",
@@ -337,6 +377,14 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
+    },
+    {
+      "title": "Sierra reportedly in talks to raise at a $30B valuation",
+      "date": "2026-11-18",
+      "source": "https://partners.dealroom.co/news/note/bret-taylor-s-sierra-is-in-talks-to-raise-about-1-5b-at-a-30b-valuation-nearly-doubling-its-may-price",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "The Information reports the customer-service AI startup is discussing a round of about $1.5B at a roughly $30B valuation. Sierra has not announced a completed round."
     },
     {
       "title": "Singapore plans a sandbox for agent payments and treasury",
