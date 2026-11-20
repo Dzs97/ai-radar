@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T03:00:54.124Z",
+  "publishedAt": "2026-11-20T04:58:24.359Z",
   "stories": [
+    {
+      "title": "Senate passes permitting bill with data-center power provisions",
+      "date": "2026-11-19",
+      "source": "https://www.dailypress.senate.gov/thursday-november-19-2026/",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "The U.S. Senate voted 62–33 for a permitting bill that would require large data centers to cover their power costs. The amended bill still needs House action; it is not law."
+    },
+    {
+      "title": "California DOJ subpoenas Nvidia over chips and disclosures",
+      "date": "2026-11-19",
+      "source": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "California’s attorney general says the subpoena asks whether advanced chips or confidential information reached China and whether Nvidia misled investors or the public. The subpoena is an investigative step, not a finding."
+    },
+    {
+      "title": "Avora has an active SF Founding Product Engineer opening",
+      "date": "2026-11-19",
+      "source": "https://www.ycombinator.com/companies/avora/jobs/nrAyNAi-founding-product-engineer",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Avora’s in-person SF role covers evals, inference pipelines and agent tooling for dental operations. The listing was active Nov 19; its original posting date was not verified."
+    },
+    {
+      "title": "Dutch privacy watchdog advises against buying AI camera glasses",
+      "date": "2026-11-19",
+      "source": "https://live.euronext.com/en/financial-news/dutch-privacy-watchdog-ap-advises-consumers-not-purchase-smart-glasses",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "The Dutch privacy watchdog advised consumers not to buy AI camera glasses after examining six models and identifying privacy and safety concerns. This is advice, not a ban."
+    },
+    {
+      "title": "Nodal Networks raises $11.3M for port and rail AI",
+      "date": "2026-11-19",
+      "source": "https://www.streetinsider.com/Business%2BWire/Nodal%2BNetworks%2BRaises%2B%2411.3%2BMillion%2Bto%2BTackle%2BGlobal%2BShipping%2BBottlenecks%2Bwith%2BAI-Powered%2BDecision%2BIntelligence/27373989.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Nodal announced an $11.3M seed led by Eniac Ventures to build AI decision tools for container terminals. It says the funding will expand engineering, deployment and commercial work."
+    },
+    {
+      "title": "Mindgruve names Steve Terjeson VP of Technology",
+      "date": "2026-11-19",
+      "source": "https://www.prnewswire.com/news-releases/mindgruve-appoints-former-wpp-executive-steve-terjeson-as-vice-president-of-technology-302946026.html",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Mindgruve says the former WPP Choreograph executive will lead software and data engineering and guide the company’s AI strategy."
+    },
     {
       "title": "Google opens Genie 4 to developers in the Gemini API",
       "date": "2026-11-19",
@@ -291,6 +339,38 @@
       "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
     },
     {
+      "title": "Singapore plans a sandbox for agent payments and treasury",
+      "date": "2026-11-18",
+      "source": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-future-of-finance-institute-set-out-initiatives-in-support-of-national-ai-missions",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "MAS and the Future of Finance Institute announced plans to test digital-money transactions by agents within defined limits. MAS followed with a proposal for verifying an agent’s identity and authority; the sandbox is not an unrestricted rollout."
+    },
+    {
+      "title": "Perry AI raises $2.2M for legal workflows in private capital",
+      "date": "2026-11-18",
+      "source": "https://useperry.com/news/seed-round/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The London-based company announced a Haatch-led seed round for AI legal workflows used by private capital funds and their law firms."
+    },
+    {
+      "title": "Xlue reportedly raises $35M seed for clinical AI research",
+      "date": "2026-11-18",
+      "source": "https://www.unite.ai/carnegie-mellon-researcher-raises-35m-for-clinical-intelligence-work/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Forbes reported a Conviction-led $35M seed for the Carnegie Mellon spinout. Xlue also published a technical report on its approach to modeling patient health over time."
+    },
+    {
+      "title": "Yelp discloses a workforce reduction affecting nearly 5%",
+      "date": "2026-11-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Yelp says it notified workers of a reduction expected to affect nearly 5% of full-time staff. The company plans to reinvest most of the savings and lists AI-powered offerings among its priorities; it did not identify affected teams."
+    },
+    {
       "title": "ChronoScale and STN close Odessa AI campus joint venture",
       "date": "2026-11-18",
       "source": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226053103/form8-ka.htm",
@@ -424,7 +504,7 @@
       "source": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "category": "Markets",
       "status": "Announced",
-      "summary": "Anthropic priced its initial public offering at $83 per share; the offer price is distinct from its trading price."
+      "summary": "Anthropic priced its IPO at $83 per share. On Nov 19, shares opened at $111.50 on Nasdaq and closed at $97.17, about 17% above the offer price. Those are trading milestones, not offering settlement."
     },
     {
       "title": "Payhawk raises $280M Series C at $2B valuation",
@@ -625,6 +705,30 @@
       "category": "People",
       "status": "Announced",
       "summary": "Varma announced he has joined Greptile as Head of Product after leaving OpenAI, where he worked on Codex."
+    },
+    {
+      "title": "Argentum AI and Kyndryl sign $630M data-center collaboration",
+      "date": "2026-11-17",
+      "source": "https://www.kyndryl.com/us/en/about-us/news/2026/11/argentum-ai-deal",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The partners announced a 20-year, $630M collaboration starting with 10 MW of capacity at Kyndryl’s Boulder facility for Nvidia GPUs."
+    },
+    {
+      "title": "Arva AI raises $20M Series A for banking operations",
+      "date": "2026-11-17",
+      "source": "https://arva.ai/blog/arva-ai-raises-20m-series-a",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Arthur Ventures led the round, with YC and Gradient participating. Arva says it is building AI for bank operations and is hiring."
+    },
+    {
+      "title": "Pretxt emerges from stealth with $5M for AI agent oversight",
+      "date": "2026-11-17",
+      "source": "https://www.streetinsider.com/Business%2BWire/Pretxt%2BEmerges%2Bfrom%2BStealth%2Bto%2BPioneer%2BAI%2BSupervision%2C%2Ba%2BNew%2BCategory%2Bfor%2BEnterprise%2BAI/27358513.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Pretxt announced a $5M seed and early access to software for supervising enterprise AI agents as they run."
     },
     {
       "title": "Isomorphic Labs announces $5B Series C",
