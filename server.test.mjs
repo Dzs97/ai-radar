@@ -2,160 +2,60 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { runInNewContext } from 'node:vm';
-import { createRadarServer, readConfig } from './server.mjs';
-
-const username = 'example-user';
-const password = 'fictionalPasswordForTestFixturesOnly';
-const id = '12345678-1234-4a56-8bcd-123456789012';
-const env = {
-  RADAR_USERNAME: username, RADAR_PASSWORD: password, NOTION_TOKEN: 'example-notion-token',
-  NOTION_DATA_SOURCE_ID: id, RADAR_NOTION_URL: 'https://archive.example/',
-  RADAR_BRIEF_URL: 'https://brief.example/',
-};
-const auth = 'Basic ' + Buffer.from(username + ':' + password).toString('base64');
-const code = (n) => '12345678-1234-4a56-8bcd-' + String(n).padStart(12, '0');
+import { createRadarServer } from './server.mjs';
 
 async function serve(t, options) {
   const server = createRadarServer(options);
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   t.after(() => new Promise(resolve => server.close(resolve)));
-  const url = 'http://127.0.0.1:' + server.address().port;
-  return (path, { authHeader, method } = {}) => fetch(url + path, {
-    method, headers: authHeader === undefined ? undefined : { Authorization: authHeader },
-  });
-}
-function item(index, title = 'Test news ' + index, patch = {}, extra = {}) {
-  return {
-    object: 'page', id: code(index), created_time: '2026-11-19T23:35:00Z', ...extra, properties: {
-      'Event': { type: 'title', title: [{ plain_text: title }] },
-      'Event Date': { type: 'date', date: { start: '2026-11-19' } },
-      'Category': { type: 'select', select: { name: 'People move' } },
-      'Status': { type: 'select', select: { name: 'Reported' } },
-      'Primary Source': { type: 'url', url: 'https://example.org/news' },
-      'Recruiting Signal': { type: 'rich_text', rich_text: [{ plain_text: 'Fictional summary' }] },
-      ...patch,
-    },
-  };
-}
-function list(results, next_cursor = null) {
-  return Response.json({ results, has_more: next_cursor !== null, next_cursor });
+  return (path, opts) => fetch('http://127.0.0.1:' + server.address().port + path, opts);
 }
 
-test('missing or weak hosting credentials fail closed; health probe returns no content', async t => {
-  assert.equal(readConfig({ ...env, RADAR_PASSWORD: 'weak' }), null);
-  assert.equal(readConfig({ ...env, NOTION_DATA_SOURCE_ID: 'redirect.example/' }), null);
-  const app = await serve(t, { env: {}, fetcher: () => assert.fail('no Notion query') });
-  for (const path of ['/', '/archive', '/server.mjs', '/api/data']) {
-    const r = await app(path);
-    assert.equal(r.status, 503);
-    assert.match(r.headers.get('cache-control'), /private, no-store/);
+const publicEnv = { RADAR_ACCESS: 'public' };
+const fixture = {
+  checked: Date.parse('2026-11-19T20:00:00Z'), more: false,
+  rows: [{id:'fixture', title:'Test story <script>hello', category:'Model or product', status:'Reported',
+    source:'https://example.test/announcement', date:'2026-11-19', summary:'Public summary'}],
+};
+
+test('private-by-default refuses all content if credentials are missing', async t => {
+  let reads = 0;
+  const app = await serve(t, {env:{}, load:async()=>{reads++; return fixture;}});
+  assert.equal((await app('/')).status, 503);
+  assert.equal((await app('/', {method:'HEAD'})).status, 503);
+  assert.equal((await app('/_health')).status, 204);
+  assert.equal(reads, 0);
+});
+
+test('explicit public mode serves only the validated feed at the root and does not expose files', async t => {
+  const app = await serve(t, {env:publicEnv, load:async()=>fixture});
+  const response = await app('/');
+  assert.equal(response.status, 200);
+  const body = await response.text();
+  assert.match(body, /Public-source feed/);
+  assert.match(body, /Test story &lt;script&gt;hello/);
+  assert.match(body, /Reported/);
+  assert.match(body, /https:\/\/example\.test\/announcement/);
+  for (const el of ['style','script']) {
+    const source = body.split('<' + el + '>')[1].split('</' + el + '>')[0];
+    const hash = createHash('sha256').update(source).digest('base64');
+    assert.ok(response.headers.get('content-security-policy').includes("'sha256-" + hash + "'"));
   }
-  const health = await app('/_health');
-  assert.equal(health.status, 204);
-  assert.equal(await health.text(), '');
+  assert.equal((await app('/radar-feed.json')).status, 404);
+  assert.equal((await app('/auth/login')).status, 404);
+  assert.equal((await app('/', {method:'POST'})).status, 405);
+  assert.equal((await app('/', {method:'HEAD'})).status, 200);
 });
 
-test('anonymous and bad-password requests never read or return Radar data', async t => {
-  const app = await serve(t, { env, fetcher: () => assert.fail('no Notion query') });
-  for (const [path, options] of [
-    ['/', {}], ['/?password=secret', {}], ['/api/data', {}], ['/server.mjs', {}],
-    ['/', { method: 'HEAD' }], ['/', { method: 'POST' }],
-    ['/', { authHeader: 'Basic ' + Buffer.from('bad:invalid').toString('base64') }],
-    ['/', { authHeader: 'Bearer ' + env.NOTION_TOKEN }],
-    ['/', { authHeader: auth + '=' }],
-  ]) {
-    const r = await app(path, options);
-    assert.equal(r.status, 401);
-    assert.match(r.headers.get('www-authenticate'), /Basic realm="AI Radar"/);
-    assert.match(r.headers.get('x-robots-tag'), /noindex/);
-    assert.equal(r.headers.get('vary'), 'Authorization');
-  }
-  assert.equal((await app('/server.mjs', { authHeader: auth })).status, 404);
-  assert.equal((await app('/', { authHeader: auth, method: 'POST' })).status, 405);
+test('feed errors expose no private exception details', async t => {
+  const app = await serve(t, {env:publicEnv, load:async()=>{throw new Error('hidden-file-path');}});
+  const response = await app('/');
+  assert.equal(response.status, 503);
+  assert.doesNotMatch(await response.text(), /hidden-file-path/);
 });
-
-test('authenticated dashboard queries the expected Notion source, paginates, caches and refreshes', async t => {
-  let ms = Date.parse('2026-11-20T02:00:00Z'), queries = 0, refreshed = false;
-  const app = await serve(t, {
-    env, now: () => ms,
-    fetcher(url, req) {
-      queries++;
-      assert.equal(url, 'https://api.notion.com/v1/data_sources/' + id + '/query');
-      assert.equal(req.method, 'POST');
-      assert.equal(req.redirect, 'error');
-      assert.equal(req.headers.Authorization, 'Bearer ' + env.NOTION_TOKEN);
-      assert.equal(req.headers['Notion-Version'], '2026-03-11');
-      const body = JSON.parse(req.body);
-      assert.equal(body.page_size, 100);
-      assert.deepEqual(body.sorts, [{ timestamp: 'created_time', direction: 'descending' }]);
-      if (body.start_cursor) {
-        assert.equal(body.start_cursor, 'test opaque cursor');
-        return list([item(6), item(7, 'Archived page', {}, { archived: true })]);
-      }
-      return list([
-        item(1, refreshed ? 'A refreshed Notion story' : 'Test news 1'),
-        item(2), item(3), item(4), item(5),
-      ], 'test opaque cursor');
-    },
-  });
-  const [r, parallel] = await Promise.all([app('/', { authHeader: auth }), app('/', { authHeader: auth })]);
-  assert.equal(r.status, 200);
-  assert.equal(parallel.status, 200);
-  assert.match(r.headers.get('content-type'), /text\/html/);
-  assert.match(r.headers.get('cache-control'), /no-store/);
-  const page = await r.text();
-  assert.match(page, /Test news 1/);
-  assert.match(page, /Test news 6/);
-  assert.match(page, /Thursday, November 19, 2026/);
-  assert.match(page, /People move · Reported/);
-  assert.match(page, /Open curated brief/);
-  assert.doesNotMatch(page, /Archived page/);
-  for (const secret of [password, env.NOTION_TOKEN]) assert.equal(page.includes(secret), false);
-  assert.equal(queries, 2);
-  assert.equal((await app('/', { authHeader: auth })).status, 200);
-  assert.equal(queries, 2);
-  ms += 61000;
-  refreshed = true;
-  assert.match(await (await app('/', { authHeader: auth })).text(), /A refreshed Notion story/);
-  assert.equal(queries, 4);
-});
-
-test('Notion text is HTML-escaped, unsafe URLs are dropped, and CSP matches delivered assets', async t => {
-  const app = await serve(t, {
-    env, fetcher: () => list([item(2, '<img src=x onerror=alert(1)>', {
-      'Primary Source': { type: 'url', url: 'javascript:alert(1)' },
-      'Category': { type: 'select', select: { name: '" onload="alert(1)' } },
-    })]),
-  });
-  const r = await app('/', { authHeader: auth });
-  const page = await r.text();
-  assert.match(page, /&lt;img/);
-  assert.match(page, /data-category="&quot; onload=&quot;alert\(1\)"/);
-  assert.doesNotMatch(page, /<img|javascript:/);
-  const csp = r.headers.get('content-security-policy');
-  assert.match(csp, /default-src 'none'/);
-  assert.match(csp, /frame-ancestors 'none'/);
-  for (const tag of ['script', 'style']) {
-    const contents = page.split('<' + tag + '>')[1].split('</' + tag + '>')[0];
-    const digest = createHash('sha256').update(contents).digest('base64');
-    assert.ok(csp.includes(tag + "-src 'sha256-" + digest + "'"));
-  }
-});
-
-test('upstream Notion errors are generic; private response/header details never pass through', async t => {
-  const canary = 'NOTION_UPSTREAM_SECRET_TEST';
-  const app = await serve(t, {
-    env, fetcher: () => new Response(canary, { status: 403, headers: { 'x-private': canary } }),
-  });
-  const r = await app('/', { authHeader: auth });
-  assert.equal(r.status, 503);
-  assert.equal(r.headers.get('x-private'), null);
-  assert.ok(!(await r.text()).includes(canary));
-});
-
 test('browser search combines multiple words and category, finds archive entries, and resets', async t => {
-  const app = await serve(t, { env, fetcher: () => list([item(1)]) });
-  const page = await (await app('/', { authHeader: auth })).text();
+  const app = await serve(t, {env:publicEnv, load:async()=>fixture});
+  const page = await (await app('/')).text();
   const script = page.split('<script>')[1].split('</script>')[0];
 
   const node = fields => {

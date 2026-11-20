@@ -50,7 +50,7 @@ const SCRIPT = String.raw`(() => {
 const cspHash = source => "'sha256-" + createHash('sha256').update(source).digest('base64') + "'";
 export const secureHeaders = Object.freeze({
   'Cache-Control': 'private, no-store, max-age=0',
-  'Vary': 'Authorization',
+  'Vary': 'Cookie',
   'Content-Security-Policy': [
     "default-src 'none'", "script-src " + cspHash(SCRIPT), "style-src " + cspHash(STYLE),
     "base-uri 'none'", "frame-ancestors 'none'", "form-action 'none'",
@@ -143,19 +143,19 @@ export function render({ rows, checked, more }, config) {
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
     + '<meta name="robots" content="noindex, nofollow, noarchive"><title>AI Radar</title><style>' + STYLE + '</style></head><body>'
     + '<a class="skip" href="#latest">Skip to latest stories</a><header class="wrap top"><div class="intro">'
-    + '<span class="tag"><i class="dot" aria-hidden="true"></i> Private feed</span>' + link('Open curated brief', config.briefUrl) + '</div>'
+    + '<span class="tag"><i class="dot" aria-hidden="true"></i> ' + (config.publicFeed ? 'Public-source feed' : 'Private feed') + '</span>' + '</div>'
     + MAST + '<div class="navigation"><nav aria-label="Sections"><a href="#latest">Latest stories</a><a href="#archive">Archive</a><a href="#sources">Sources</a></nav>'
     + '<form class="search" id="search" role="search"><label class="sr-only" for="q">Find stories</label><input id="q" type="search" autocomplete="off" placeholder="Search stories">'
     + '<label class="sr-only" for="category">Story category</label><select id="category"><option value="">All categories</option>' + options
     + '</select><button type="button" id="clear" hidden>Clear</button></form></div></header>'
-    + '<main class="wrap"><section id="latest" aria-labelledby="latest-label"><div class="section-head"><h1 id="latest-label">Latest stories</h1><span class="date">Checked '
+    + '<main class="wrap"><section id="latest" aria-labelledby="latest-label"><div class="section-head"><h1 id="latest-label">Latest stories</h1><span class="date">Feed updated '
     + e(pacific.format(checked)) + ' PT</span></div><p id="search-status" class="notice" role="status" hidden></p>' + highlight + '</section>'
     + '<section class="archive" id="archive" aria-labelledby="archive-label"><div class="section-head"><h2 id="archive-label">Archive</h2><span class="date">' + rows.length + ' stories in this view</span></div>'
     + (editions || '<p class="notice">Earlier stories will appear here as the feed grows.</p>') + '</section>'
     + '<section class="sources-section" id="sources" aria-labelledby="source-label"><h2 id="source-label">Sources</h2><div class="archive-links">'
-    + link('Open Notion archive', config.notionUrl) + link('Open curated brief', config.briefUrl) + '</div><p class="source-note">'
-    + (more ? 'This view shows the latest 500 logged entries. Notion retains the full archive. ' : '')
+    + '</div><p class="source-note">'
+    + (more ? 'This view shows a recent window of the feed. ' : '')
     + 'Each entry links to its primary source when available. Reported stories are not confirmed news.</p></section>'
-    + '<footer class="footer"><span>AI Radar · Live from Notion</span><span>Refresh to check for new entries.</span></footer></main>'
+    + '<footer class="footer"><span>AI Radar · Public-source news</span><span>Feed refreshes as new editions are published.</span></footer></main>'
     + '<script>' + SCRIPT + '</script></body></html>';
 }

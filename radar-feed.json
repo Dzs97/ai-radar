@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "publishedAt": "2026-11-20T01:00:00Z",
+  "stories": [
+    {
+      "title": "NVIDIA reportedly nears deal for Inception",
+      "date": "2026-11-19",
+      "source": "https://www.theinformation.com/articles/nvidia-nears-acquisition-diffusion-ai-developer-500-million",
+      "category": "Deals",
+      "status": "Reported",
+      "summary": "The Information reported talks for a deal worth more than $500M. Inception develops diffusion language models; the deal is not confirmed."
+    },
+    {
+      "title": "Everful announces $48.5M Series A",
+      "date": "2026-11-19",
+      "source": "https://www.prnewswire.com/news-releases/everful-raises-48-5-million-series-a-to-build-the-ai-infrastructure-layer-for-global-commerce-302945945.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company plans to expand its AI-powered retail sourcing business in the US and Europe."
+    },
+    {
+      "title": "Gemini API previews on-demand tool schemas",
+      "date": "2026-11-19",
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Tool Retrieval lets agents request tool definitions as needed rather than passing a full catalog in the prompt. It supports remote MCP servers."
+    },
+    {
+      "title": "House committee publishes data on past AI-chip licenses",
+      "date": "2026-11-19",
+      "source": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "The committee reported more than 879,000 approvals against about 3.4 million requested chips. The figures count approvals, not shipments."
+    },
+    {
+      "title": "Gemini rolls out computer use on Mac",
+      "date": "2026-11-19",
+      "source": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Google’s Mac release lets Gemini use apps, files, and the web to automate tasks."
+    },
+    {
+      "title": "Fujitsu expands its Google Cloud AI partnership",
+      "date": "2026-11-19",
+      "source": "https://global.fujitsu/en-global/pr/news/2026/11/19-01",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "The companies expanded their partnership to help customers deploy AI."
+    },
+    {
+      "title": "Google selects Blue Origin for Project Suncatcher",
+      "date": "2026-11-19",
+      "source": "https://www.blueorigin.com/news/google-selects-new-glenn-for-project-suncatcher",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The research satellite mission, targeted for Q1 2029, will explore space-based machine learning compute."
+    },
+    {
+      "title": "Google details a simulated web for testing browser agents",
+      "date": "2026-11-19",
+      "source": "https://blog.google/security/mirror-dimension-for-agents/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Google described how Chrome can test agents against realistic browser workflows isolated from the live web."
+    },
+    {
+      "title": "Workday announces intent to acquire Honeydew",
+      "date": "2026-11-18",
+      "source": "https://newsroom.workday.com/2026-11-18-Workday-Announces-Intent-to-Acquire-Honeydew,-a-Semantic-Layer-for-AI-and-Business-Intelligence",
+      "category": "Deals",
+      "status": "Proposed",
+      "summary": "Honeydew builds a semantic layer for AI and business intelligence. This is an announced intent, not a completed acquisition."
+    },
+    {
+      "title": "Vercel opens a no-equity accelerator for AI founders",
+      "date": "2026-11-18",
+      "source": "https://vercel.com/blog/vercel-x",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Vercel X will host a cohort of 40 teams for a six-week program in San Francisco."
+    },
+    {
+      "title": "Humyn Labs announces $47M Series A",
+      "date": "2026-11-18",
+      "source": "https://humynlabs.ai/blog/humyn-labs-raises-usd-47m-in-series-a",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "Humyn Labs plans to expand its research and deployment work on physical AI."
+    },
+    {
+      "title": "StepSecurity announces $20M Series A",
+      "date": "2026-11-18",
+      "source": "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "The funding will expand software supply-chain defenses, including for agent sandboxes."
+    },
+    {
+      "title": "Isomorphic Labs announces $5B Series C",
+      "date": "2026-11-17",
+      "source": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company plans to scale its AI drug-design engine and expand its therapeutic candidate pipeline."
+    }
+  ]
+}
