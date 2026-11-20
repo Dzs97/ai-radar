@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T17:00:59.700Z",
+  "publishedAt": "2026-11-20T19:06:28.269Z",
   "stories": [
+    {
+      "title": "Trump floats penalties for US AI data centers built abroad",
+      "date": "2026-11-20",
+      "source": "https://abcnews.com/Technology/wireStory/trump-plans-penalize-us-tech-companies-build-ai-138323831",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "Trump said US companies could face a tax for building AI data centers abroad. The Associated Press reported that he did not specify a rate, mechanism or timetable; no rule was announced."
+    },
+    {
+      "title": "Levent Alpöge claims AI-assisted proof of the Generalized Riemann Hypothesis",
+      "date": "2026-11-20",
+      "source": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+      "category": "Models & tools",
+      "status": "Reported",
+      "summary": "Anthropic mathematician Levent Alpöge presented a claimed proof in Lean. Mathematician Terence Tao pointed to ongoing efforts to check it and extract its argument; the result is not independently established."
+    },
+    {
+      "title": "OpenAI details its Codex-powered Performance Factory",
+      "date": "2026-11-19",
+      "source": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "OpenAI described an internal workflow that uses Codex to investigate ChatGPT performance regressions, propose fixes and check recovery after deployment. It is an engineering write-up, not a new customer product."
+    },
+    {
+      "title": "Tinfoil introduces confidential workspaces for AI agents",
+      "date": "2026-11-19",
+      "source": "https://tinfoil.sh/blog/2026-11-19-introducing-tinfoil-bunkers",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Tinfoil announced Bunkers, persistent confidential environments for AI agents and other customized workflows. The design keeps underlying credentials outside the agent runtime."
+    },
+    {
+      "title": "Codex CLI 0.171.0 enables its terminal workspace by default",
+      "date": "2026-11-19",
+      "source": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The release enables searchable document and image previews and subagent transcripts alongside the conversation. Its model catalog adds GPT-6.2 Sol and Astra, with Sol as the default selection."
+    },
+    {
+      "title": "Neysa brings an AMD MI350X GPU cluster online in Mumbai",
+      "date": "2026-11-18",
+      "source": "https://neysa.ai/press-release/neysa-amd-mi350x-gpu-cluster-india/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Neysa says its Mumbai cluster is operational, offering AMD Instinct MI350X capacity for AI training, fine-tuning and inference. AMD independently confirms its own participation."
+    },
     {
       "title": "Hoplite raises $5.5M for cloud coding agents",
       "date": "2026-11-20",
