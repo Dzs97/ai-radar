@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T01:00:00Z",
+  "publishedAt": "2026-11-20T02:28:10.229Z",
   "stories": [
     {
       "title": "NVIDIA reportedly nears deal for Inception",
@@ -9,6 +9,14 @@
       "category": "Deals",
       "status": "Reported",
       "summary": "The Information reported talks for a deal worth more than $500M. Inception develops diffusion language models; the deal is not confirmed."
+    },
+    {
+      "title": "NVIDIA and Microsoft expand their AI infrastructure partnership",
+      "date": "2026-11-19",
+      "source": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "NVIDIA says the companies are expanding access to Azure virtual machines powered by Vera Rubin NVL72, adding more NVIDIA models and customization tools to Microsoft Foundry, and extending options for running AI at the edge."
     },
     {
       "title": "Everful announces $48.5M Series A",
