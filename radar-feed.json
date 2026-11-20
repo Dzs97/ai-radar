@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T21:03:33.889Z",
+  "publishedAt": "2026-11-20T23:13:51.037Z",
   "stories": [
+    {
+      "title": "Databricks reportedly in early funding talks at a $225B valuation",
+      "date": "2026-11-20",
+      "source": "https://www.wsj.com/tech/ai/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-e593b1de",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "The Wall Street Journal reported that Databricks is in early talks to raise several billion dollars at about a $225 billion valuation, up from $190 billion in August. No financing has been announced. The source is paywalled."
+    },
+    {
+      "title": "Cognition reportedly in funding talks at a $75B valuation",
+      "date": "2026-11-20",
+      "source": "https://www.channelnewsasia.com/business/cognition-in-talks-new-funding-75-billion-valuation-bloomberg-news-reports-6570606",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Bloomberg reported that the maker of Devin is considering raising $2 billion or more at about a $75 billion valuation. Talks are ongoing and the terms could change."
+    },
+    {
+      "title": "CrowdStrike reportedly in talks to acquire Zscaler",
+      "date": "2026-11-20",
+      "source": "https://www.streetinsider.com/Reuters/CrowdStrike%2Bin%2Btalks%2Bto%2Bacquire%2BZscaler%2C%2Bsources%2Bsay/27382225.html",
+      "category": "Deals",
+      "status": "Reported",
+      "summary": "Reuters reported that CrowdStrike is in talks to acquire Zscaler. No agreement or purchase price has been announced, and the talks could end without a deal."
+    },
+    {
+      "title": "Nvidia closes down 14.01% after report on SEC accounting probe",
+      "date": "2026-11-20",
+      "source": "https://www.fool.com/investing/2026/11/20/nvidia-stock-plunge-wipes-out-nearly-usd500-billion-in-one-day-as-sec-reportedly-probes-its-accounting/",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "Nvidia closed at $125.53, down 14.01%, after Reuters reported that SEC staff were examining possible accounting issues. The report did not identify a finding of wrongdoing."
+    },
     {
       "title": "Thinking Machines releases Inkling 2 Mini",
       "date": "2026-11-20",
