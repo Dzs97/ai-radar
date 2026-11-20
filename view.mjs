@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 
 const CSS = '*{box-sizing:border-box} :root{--ink:#2a2a2a;--mint:#28e99f;--lichen:#c5ffd6;--paper:#fefefe;--wash:#f6f8f5;--line:#c8d0c9;--dim:#545c55;--mono:ui-monospace,Consolas,"Liberation Mono",monospace;--display:Georgia,"Times New Roman",serif} [hidden]{display:none!important} html{scroll-behavior:smooth} body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,-apple-system,sans-serif} img{max-width:100%;height:auto;display:block} a{color:#164c36;text-decoration-thickness:1px;text-underline-offset:.19em} a:hover{text-decoration-thickness:2px} :focus-visible{outline:2px solid #17724b;outline-offset:4px} .skip{position:absolute;transform:translateY(-160%);padding:9px 13px;background:var(--lichen);z-index:4;left:12px}.skip:focus{transform:translateY(0)} .wrap{max-width:1192px;margin:0 auto;padding-inline:clamp(15px,4vw,44px)} .top{padding-top:21px}.intro{display:flex;justify-content:space-between;gap:13px;align-items:center;margin-bottom:14px}.tag{display:inline-flex;gap:8px;align-items:center;color:var(--ink);font:700 11px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase}.dot{width:8px;height:8px;background:var(--mint);border:1px solid #165336;display:inline-block}.live{font-size:13px;font-weight:650}.mast{border:1px solid #9eada2}.mast img{width:100%}.navigation{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ink);padding:14px 0;margin-bottom:25px}.navigation nav{display:flex;gap:clamp(10px,2.2vw,28px);flex-wrap:wrap}.navigation nav a{text-decoration:none;font:700 12px/1.45 var(--mono);white-space:nowrap}.search{display:flex;align-items:center;gap:7px}.search label{font-size:13px}.search input{width:clamp(145px,23vw,237px);border:1px solid #91a194;background:var(--wash);font:inherit;font-size:14px;padding:7px 9px;min-width:0;border-radius:0}.search input::placeholder{color:#4d574f}.search button{font-size:12px;border:1px solid #91a194;background:var(--paper);padding:7px 9px}.search button:hover{background:var(--lichen)} .kicker{font:700 11px/1.45 var(--mono);letter-spacing:.055em;text-transform:uppercase;color:#21523d}.date{font:700 12px/1.4 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--dim)} h1,h2,h3,p{margin:0} h1{font:700 clamp(34px,5vw,55px)/1.02 var(--display);letter-spacing:-.045em} h2{font:700 clamp(26px,3.5vw,39px)/1.12 var(--display);letter-spacing:-.032em} h3{font:700 clamp(21px,2.15vw,29px)/1.15 var(--display);letter-spacing:-.023em}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap;margin:0 0 17px}.edition-main{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);border:1px solid var(--ink);margin-bottom:18px}.lead{padding:clamp(20px,4vw,40px);background:var(--lichen);min-width:0;scroll-margin-top:16px;display:flex;flex-direction:column;gap:14px}.lead .kicker{display:flex;align-items:center;gap:7px}.lead p{max-width:52ch}.lead h2{font-size:clamp(31px,4.4vw,56px);line-height:1.01;letter-spacing:-.052em;max-width:16ch}.digest-index{padding:clamp(20px,3vw,31px);border-left:1px solid var(--ink);background:var(--wash)} .digest-index h2{font-size:28px;margin-bottom:9px}.digest-index ol{list-style:none;counter-reset:desk;padding:0;margin:0}.digest-index li{border-bottom:1px solid var(--line);padding:9px 0;display:flex;gap:9px}.digest-index li:last-child{border:none}.digest-index li::before{content:counter(desk,decimal-leading-zero);counter-increment:desk;font:700 11px/1.7 var(--mono);color:#275e47}.digest-index a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:650;line-height:1.45}.digest-index a:hover{text-decoration:underline}.feed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-bottom:41px}.story{padding:clamp(16px,2.6vw,25px);border:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column;gap:9px;scroll-margin-top:16px;min-width:0}.story:target,.lead:target{box-shadow:inset 0 0 0 2px #1b7451}.card-meta{display:flex;gap:12px;justify-content:space-between;align-items:center}.story-number{font:700 11px/1.45 var(--mono);color:#536b5d}.story p,.earlier-story p{color:var(--dim)}.sources{display:flex;flex-wrap:wrap;gap:6px 11px;margin-top:4px;font-size:12px;line-height:1.4;align-items:center}.sources a{font-weight:650;overflow-wrap:anywhere;max-width:100%}.sources a.free{display:inline-block;background:var(--mint);border:1px solid #24754f;color:var(--ink);padding:2px 6px;text-decoration:none}.sources a.free:hover{text-decoration:underline}.story .sources{margin-top:auto;padding-top:3px}.archive,.sources-section{border-top:1px solid var(--ink);padding-top:17px;margin-bottom:35px}.edition{border-bottom:1px solid var(--line)}.edition summary{cursor:pointer;font:700 16px/1.4 var(--mono);padding:13px 3px;display:flex;gap:11px;align-items:center}.edition summary::before{content:"＋";font-size:17px;color:#156040}.edition[open] summary::before{content:"−"}.edition summary:hover{background:var(--wash)}.edition summary small{margin-left:auto;font-weight:400;color:var(--dim);font-size:11px;white-space:nowrap}.edition ul{padding:0 13px 4px 27px;margin:0;list-style:none}.earlier-story{padding:10px 0;border-top:1px dashed var(--line)}.earlier-story p{margin-top:3px}.archive-links{display:flex;flex-wrap:wrap;gap:8px 17px;margin:10px 0}.source-note{font-size:13px;color:var(--dim);margin-top:11px}.source-grid .sources{font-size:13px;gap:9px 14px}.footer{padding:17px 0 25px;border-top:1px solid var(--line);display:flex;gap:8px 25px;flex-wrap:wrap;justify-content:space-between;font-size:13px;color:var(--dim)} .notice{padding:8px 0 14px;color:var(--dim);font-size:13px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0} @media (max-width:720px){.edition-main{grid-template-columns:minmax(0,1fr)}.digest-index{border-left:0;border-top:1px solid var(--ink)}.lead h2{max-width:20ch}.navigation{align-items:stretch;flex-direction:column}.search input{width:min(260px,78vw)}} @media (max-width:490px){.feed{grid-template-columns:1fr}.edition summary{font-size:13px;padding-block:12px}.top{padding-top:12px}.intro{margin-bottom:9px}.navigation{margin-bottom:20px}.digest-index li{padding-block:6px}} @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}} @media print {.navigation,.intro,.digest-index,.footer,.notice{display:none}.edition{break-inside:avoid}.lead{background:white}.edition-main{display:block}.wrap{padding:0}}.edition-main.searching{grid-template-columns:minmax(0,1fr)}';
 const EXTRA = '.mast{background:var(--lichen);display:grid;grid-template-columns:2.15fr 1fr;padding:clamp(8px,2.5vw,32px)}.mast-type,.mast-art{border-block:1px solid var(--ink)}.mast-type{padding:clamp(9px,2vw,20px) 0}.mast-type span{font:700 clamp(8px,1.6vw,17px)/1.25 var(--mono);letter-spacing:.13em}.mast-type b{display:block;font:700 clamp(29px,9vw,115px)/1.1 var(--display);letter-spacing:-.045em;white-space:nowrap}.mast-art{border-left:1px solid var(--ink);width:100%;height:100%;max-height:240px}.search{flex-wrap:wrap}.search select{max-width:100%;font:inherit;font-size:13px;background:var(--wash);color:var(--ink);border:1px solid #91a194;padding:7px 9px}.archive .earlier-story a{color:#164c36}.story h3,.lead h2,.story p,.lead p,.earlier-story p{overflow-wrap:anywhere}.edition-main.searching{grid-template-columns:minmax(0,1fr)}@media(max-width:450px){.mast-type b{font-size:clamp(24px,9vw,42px)}.mast-type span{letter-spacing:.035em}}';
-const STYLE = CSS + EXTRA;
+const STYLE = CSS + EXTRA + '.source-directory-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px 26px;padding:14px 22px}.source-directory-groups h3{margin:0 0 6px;font:600 14px/1.4 var(--mono)}.source-directory .source-note{margin:0;padding:0 22px 16px}.source-directory-groups ul{margin:0}.source-directory-groups li{padding:3px 0;font-size:14px}.source-directory-groups li a{display:inline-block;overflow-wrap:anywhere}';
 
 const SCRIPT = String.raw`(() => {
   const q = document.querySelector('#q'), category = document.querySelector('#category'),
@@ -126,6 +126,400 @@ const MAST = '<div class="mast"><div class="mast-type"><span>▪ AI INDUSTRY BRI
   + '<g fill="#264d39"><path d="M140 70l28 17.5L140 105l-28-17.5Z"/><path d="M252 70l28 17.5L252 105l-28-17.5Z"/><path d="M196 140l28 17.5L196 175l-28-17.5Z"/><path d="M252 140l28 17.5L252 175l-28-17.5Z"/></g>'
   + '<path fill="#28e99f" d="M196 70l28 17.5L196 105l-28-17.5Z"/><path fill="#26362d" d="M224 105l28 17.5L224 140l-28-17.5Z"/><circle cx="224" cy="122.5" r="5.5" fill="#e9bfe1"/></svg></div>';
 
+const SOURCE_GROUPS = [
+  [
+    "Hacker News & YC",
+    [
+      [
+        "HN front page",
+        "https://news.ycombinator.com/"
+      ],
+      [
+        "HN newest",
+        "https://news.ycombinator.com/newest"
+      ],
+      [
+        "Show HN",
+        "https://news.ycombinator.com/show"
+      ],
+      [
+        "YC launches on HN",
+        "https://news.ycombinator.com/launches"
+      ],
+      [
+        "YC’s launch page",
+        "https://www.ycombinator.com/launches"
+      ]
+    ]
+  ],
+  [
+    "Public trackers & newsletters",
+    [
+      [
+        "DINQ AI Scout",
+        "https://talent.dinq.me/"
+      ],
+      [
+        "Exodus",
+        "https://7min.ai/exodus/about/"
+      ],
+      [
+        "Layoffs.fyi",
+        "https://layoffs.fyi/2026-layoffs/"
+      ],
+      [
+        "Techmeme",
+        "https://www.techmeme.com/"
+      ],
+      [
+        "LLMs Blog",
+        "https://www.llms.blog/"
+      ],
+      [
+        "TrueUp AI Talent Wars",
+        "https://www.trueup.io/talent-wars/ai"
+      ]
+    ]
+  ],
+  [
+    "Newsrooms, filings & original reporting",
+    [
+      [
+        "OpenAI Newsroom",
+        "https://openai.com/news/"
+      ],
+      [
+        "Anthropic Newsroom",
+        "https://www.anthropic.com/news"
+      ],
+      [
+        "Google DeepMind Blog",
+        "https://deepmind.google/blog/"
+      ],
+      [
+        "Microsoft AI",
+        "https://microsoft.ai/news/"
+      ],
+      [
+        "AMD Newsroom",
+        "https://newsroom.amd.com/"
+      ],
+      [
+        "SEC EDGAR",
+        "https://www.sec.gov/edgar/search/"
+      ],
+      [
+        "NVIDIA Blog",
+        "https://blogs.nvidia.com/"
+      ],
+      [
+        "Google AI Blog",
+        "https://blog.google/innovation-and-ai/"
+      ],
+      [
+        "AWS What’s New",
+        "https://aws.amazon.com/about-aws/whats-new/"
+      ]
+    ]
+  ],
+  [
+    "X: reporters, builders, VCs & founders",
+    [
+      [
+        "Nathan Benaich (@nathanbenaich)",
+        "https://x.com/nathanbenaich"
+      ],
+      [
+        "Roger Lee (@roger_lee)",
+        "https://x.com/roger_lee"
+      ],
+      [
+        "Natasha Mascarenhas (@nmasc_)",
+        "https://x.com/nmasc_"
+      ],
+      [
+        "Alex Konrad (@alexrkonrad)",
+        "https://x.com/alexrkonrad"
+      ],
+      [
+        "Rachel Metz (@rachelmetz)",
+        "https://x.com/rachelmetz"
+      ],
+      [
+        "Kate Clark (@KateClarkTweets)",
+        "https://x.com/KateClarkTweets"
+      ],
+      [
+        "Fundable (@fundable_ai)",
+        "https://x.com/fundable_ai"
+      ],
+      [
+        "Y Combinator (@ycombinator)",
+        "https://x.com/ycombinator"
+      ],
+      [
+        "Sifted (@Siftedeu)",
+        "https://x.com/Siftedeu"
+      ],
+      [
+        "Shawn Wang (@swyx)",
+        "https://x.com/swyx"
+      ],
+      [
+        "Simon Willison (@simonw)",
+        "https://x.com/simonw"
+      ],
+      [
+        "Thorsten Ball (@thorstenball)",
+        "https://x.com/thorstenball"
+      ],
+      [
+        "Artificial Analysis (@ArtificialAnlys)",
+        "https://x.com/ArtificialAnlys"
+      ],
+      [
+        "Jack Clark (@jackclarkSF)",
+        "https://x.com/jackclarkSF"
+      ],
+      [
+        "Jeffrey Ding (@jjding99)",
+        "https://x.com/jjding99"
+      ],
+      [
+        "Stephanie Palazzolo (@steph_palazzolo)",
+        "https://x.com/steph_palazzolo"
+      ],
+      [
+        "Techmeme (@Techmeme)",
+        "https://x.com/Techmeme"
+      ],
+      [
+        "Zeyi Yang (@ZeyiYang)",
+        "https://x.com/ZeyiYang"
+      ],
+      [
+        "Cory Weinberg (@coryweinberg)",
+        "https://x.com/coryweinberg"
+      ],
+      [
+        "Shirin Ghaffary (@shiringhaffary)",
+        "https://x.com/shiringhaffary"
+      ],
+      [
+        "Dealroom (@dealroomco)",
+        "https://x.com/dealroomco"
+      ],
+      [
+        "Ben Tossell (@bentossell)",
+        "https://x.com/bentossell"
+      ],
+      [
+        "Hayden Field (@haydenfield)",
+        "https://x.com/haydenfield"
+      ],
+      [
+        "Max Zeff (@ZeffMax)",
+        "https://x.com/ZeffMax"
+      ],
+      [
+        "Kylie Robison (@kyliebytes)",
+        "https://x.com/kyliebytes"
+      ],
+      [
+        "ArfurGrok (@ArfurGrok)",
+        "https://x.com/ArfurGrok"
+      ],
+      [
+        "Jake Handy (@jakehandy)",
+        "https://x.com/jakehandy"
+      ],
+      [
+        "Jon Victor (@jon_victor_)",
+        "https://x.com/jon_victor_"
+      ],
+      [
+        "Anissa Gardizy (@anissagardizy8)",
+        "https://x.com/anissagardizy8"
+      ],
+      [
+        "Juro Osawa (@JuroOsawa)",
+        "https://x.com/JuroOsawa"
+      ],
+      [
+        "Aaron Tilley (@aatilley)",
+        "https://x.com/aatilley"
+      ],
+      [
+        "Sarah Guo",
+        "https://x.com/saranormous"
+      ],
+      [
+        "Elad Gil",
+        "https://x.com/eladgil"
+      ],
+      [
+        "Deedy Das",
+        "https://x.com/deedydas"
+      ],
+      [
+        "Harrison Chase",
+        "https://x.com/hwchase17"
+      ],
+      [
+        "Scott Wu",
+        "https://x.com/ScottWu46"
+      ],
+      [
+        "Amjad Masad",
+        "https://x.com/amasad"
+      ]
+    ]
+  ],
+  [
+    "SF & Bay Area: builders, research & startups",
+    [
+      [
+        "Cerebral Valley events",
+        "https://events.cerebralvalley.ai/u/cv"
+      ],
+      [
+        "@cerebral_valley",
+        "https://x.com/cerebral_valley"
+      ],
+      [
+        "AGI House SF",
+        "https://agihouse.ai/"
+      ],
+      [
+        "@AGIHouseSF",
+        "https://x.com/AGIHouseSF"
+      ],
+      [
+        "AI Engineer",
+        "https://ai.engineer/"
+      ],
+      [
+        "@aiDotEngineer",
+        "https://x.com/aiDotEngineer"
+      ],
+      [
+        "AI Tinkerers SF",
+        "https://sf.aitinkerers.org/"
+      ],
+      [
+        "Agents, Everywhere",
+        "https://sf.aitinkerers.org/hackathons/h_XWWQL5eKfJM/showcase"
+      ],
+      [
+        "Dec 3 agent infrastructure night",
+        "https://sf.aitinkerers.org/p/ai-tinkerers-san-francisco-agent-infrastructure-night"
+      ],
+      [
+        "LangChain Events",
+        "https://www.langchain.com/events"
+      ],
+      [
+        "Nov 5 agent evals meetup",
+        "https://luma.com/iuc3ostf"
+      ],
+      [
+        "Omnara’s event calendar",
+        "https://luma.com/omnara?k=c"
+      ],
+      [
+        "Nov 19 Agent Builders Demo Night",
+        "https://luma.com/bbm6xopb"
+      ],
+      [
+        "Party Build Nights",
+        "https://luma.com/partybuild"
+      ],
+      [
+        "public build recaps",
+        "https://party.build/blog"
+      ],
+      [
+        "SoMa, SF",
+        "https://luma.com/71vr5hxc"
+      ],
+      [
+        "SGLang releases and contributors",
+        "https://github.com/sgl-project/sglang/releases"
+      ],
+      [
+        "LMSYS/SGLang SF summit",
+        "https://luma.com/sglang-summit"
+      ],
+      [
+        "Berkeley AI Research blog",
+        "https://bair.berkeley.edu/blog/"
+      ],
+      [
+        "South Park Commons companies",
+        "https://www.southparkcommons.com/companies/"
+      ],
+      [
+        "blog",
+        "https://blog.southparkcommons.com/"
+      ],
+      [
+        "Conviction Embed",
+        "https://embed.conviction.com/"
+      ],
+      [
+        "HF0",
+        "https://www.hf0.com/"
+      ],
+      [
+        "Founders, Inc.",
+        "https://f.inc/"
+      ],
+      [
+        "YC Bay Area AI hiring",
+        "https://www.ycombinator.com/companies/industry/ai/san-francisco-bay-area/hiring"
+      ],
+      [
+        "Hyperscale",
+        "https://jobs.ashbyhq.com/hyperscale/950c982f-5fb9-481b-a6ad-808feba76757"
+      ],
+      [
+        "Baselayer",
+        "https://job-boards.greenhouse.io/baselayer/jobs/5412407008"
+      ],
+      [
+        "FDE of San Francisco",
+        "https://www.fdeofsf.com/"
+      ],
+      [
+        "public job index",
+        "https://www.fdeofsf.com/jobs"
+      ],
+      [
+        "customer-facing FDE",
+        "https://reducto.ai/careers/b0c9caa5-6448-4b7c-8ee1-6e9630a60951"
+      ],
+      [
+        "FDE infrastructure specialist",
+        "https://reducto.ai/careers/cf1751ef-0b97-4bd3-af10-1f95514b8f8e"
+      ],
+      [
+        "Hacker News Who Is Hiring",
+        "https://news.ycombinator.com/submitted?id=whoishiring"
+      ]
+    ]
+  ]
+];
+
+function sourceDirectory() {
+  const total = SOURCE_GROUPS.reduce((n, [, links]) => n + links.length, 0);
+  const lists = SOURCE_GROUPS.map(([label, links]) =>
+    '<section><h3>' + e(label) + '</h3><ul>' + links.map(([name, href]) =>
+      '<li>' + link(name, href) + '</li>').join('') + '</ul></section>').join('');
+  return '<details class="edition source-directory"><summary><span>Sources we scan</span><small>'
+    + total + ' public links</small></summary><div class="source-directory-groups">' + lists + '</div>'
+    + '<p class="source-note">We rotate sources by topic. Social posts and trackers are leads; each story links to the evidence behind it.</p></details>';
+}
+
 export function render({ rows, checked, more }, config) {
   const latest = rows.slice(0, 5);
   const earlier = Object.groupBy(rows.slice(5), dayKey);
@@ -152,10 +546,8 @@ export function render({ rows, checked, more }, config) {
     + e(pacific.format(checked)) + ' PT</span></div><p id="search-status" class="notice" role="status" hidden></p>' + highlight + '</section>'
     + '<section class="archive" id="archive" aria-labelledby="archive-label"><div class="section-head"><h2 id="archive-label">Archive</h2><span class="date">' + rows.length + ' stories in this view</span></div>'
     + (editions || '<p class="notice">Earlier stories will appear here as the feed grows.</p>') + '</section>'
-    + '<section class="sources-section" id="sources" aria-labelledby="source-label"><h2 id="source-label">Sources</h2><div class="archive-links">'
-    + '</div><p class="source-note">'
-    + (more ? 'This view shows a recent window of the feed. ' : '')
-    + 'Each entry links to its primary source when available. Reported stories are not confirmed news.</p></section>'
+    + '<section class="sources-section" id="sources" aria-labelledby="source-label"><h2 id="source-label">Sources</h2>'
+    + sourceDirectory() + '</section>'
     + '<footer class="footer"><span>AI Radar · Public-source news</span><span>Feed refreshes as new editions are published.</span></footer></main>'
     + '<script>' + SCRIPT + '</script></body></html>';
 }
