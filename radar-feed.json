@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T09:02:44.973Z",
+  "publishedAt": "2026-11-20T11:02:29.979Z",
   "stories": [
     {
       "title": "AI-stock selloff reaches European chipmakers",
@@ -9,6 +9,54 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "European stocks opened lower after losses in Asia. In early trading the STOXX Europe 600 was down about 1%, with ASML and Infineon falling more. These are not closing prices."
+    },
+    {
+      "title": "DeepSeek reportedly closes roughly ¥100B funding round",
+      "date": "2026-11-19",
+      "source": "https://finance.eastmoney.com/a/202611193935417520.html",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Caixin and Chinese business reporting put DeepSeek’s second external round at roughly 100 billion yuan. Registration changes show a new investor partnership with about a 17.3% stake, but do not establish the proceeds or an IPO timetable."
+    },
+    {
+      "title": "SK hynix plans bond conversion for 14.1% indirect Kioxia stake",
+      "date": "2026-11-19",
+      "source": "https://en.yna.co.kr/view/AEN20261120005051320",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "SK hynix says converting bonds and buying additional shares in the investment vehicle would give it roughly 14.1% indirect ownership of the Japanese NAND maker. The reported filing is not evidence that the transaction is complete."
+    },
+    {
+      "title": "AWS adds PolyAI’s voice model to SageMaker JumpStart",
+      "date": "2026-11-19",
+      "source": "https://aws.amazon.com/blogs/machine-learning/polyai-dialog-rsn-1-is-now-on-amazon-sagemaker-jumpstart/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "AWS says Dialog-RSN-1, a model for real-time voice dialogue, is now available through SageMaker JumpStart and AWS Marketplace. This is a new distribution channel, not the original model launch."
+    },
+    {
+      "title": "J-POWER, Hitachi and Macnica plan a physical AI study",
+      "date": "2026-11-19",
+      "source": "https://www.macnica.co.jp/en/public-relations/news/2026/150808/",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "The partners agreed to study a platform for critical infrastructure, initially exploring drones for power-line inspection. They have not announced an operational deployment."
+    },
+    {
+      "title": "Xi and Trump discuss AI safety at Shenzhen meeting",
+      "date": "2026-11-19",
+      "source": "https://www.mfa.gov.cn/mfa_eng/xw/zyxw/202611/t20261119_12063139.html",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "China’s readout says Xi called for coordination on AI security risks and keeping AI under human control. Reuters reported Trump supported reasonable safety rules. No new binding AI agreement was confirmed."
+    },
+    {
+      "title": "AWS Marketplace adds AgentCore payments for select listings",
+      "date": "2026-11-19",
+      "source": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "AWS says agents can purchase supported per-use marketplace products through AgentCore and put eligible charges on the existing AWS bill. This is a new Marketplace integration, not the first release of AgentCore Payments."
     },
     {
       "title": "DayOne reportedly puts planned US IPO on hold",
@@ -427,6 +475,30 @@
       "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
     },
     {
+      "title": "AI-exposed job ads fell faster in a Bloomberg analysis of China",
+      "date": "2026-11-18",
+      "source": "https://www.llms.blog/posts/ai-exposed-jobs-are-losing-chinas-hiring-race-10-million-ad-analysis-shows",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Bloomberg analyzed nearly 10 million Chinese job ads from July 2021 to June 2025. Postings for more AI-exposed roles fell about 10 percentage points more than those for less-exposed roles. The analysis does not establish that AI caused the decline."
+    },
+    {
+      "title": "DMM and Algomatic Dynamics release a gateway for 60+ AI models",
+      "date": "2026-11-18",
+      "source": "https://prtimes.jp/main/html/rd/p/000005169.000002581.html",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The companies say DMM AI Router offers a single API for more than 60 models, including GPT, Gemini and Kimi. It is an enterprise gateway, not a new foundation model."
+    },
+    {
+      "title": "Arizona AG says state is investigating possible AI agent activity at banks",
+      "date": "2026-11-18",
+      "source": "https://www.ndtv.com/world-news/arizona-investigates-openai-other-ai-firms-over-possible-rogue-agents-12346720",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "Arizona’s attorney general told Reuters that the state opened an investigation involving OpenAI and other AI companies. The allegation has not been established and the investigation is not a finding."
+    },
+    {
       "title": "Google shares operating results from Sashiko Linux code review",
       "date": "2026-11-18",
       "source": "https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system",
@@ -809,6 +881,22 @@
       "category": "People",
       "status": "Announced",
       "summary": "Varma announced he has joined Greptile as Head of Product after leaving OpenAI, where he worked on Codex."
+    },
+    {
+      "title": "MountAIn raises €7.3M for low-power edge AI",
+      "date": "2026-11-17",
+      "source": "https://www.mountainedge.ai/blog-posts/mountain-raises-7-3-million-seed-funding-ai-low-cost-chips",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company says the seed round will support AI applications on inexpensive, ultra-low-power processors. Investors include 360 Capital and Supernova Invest."
+    },
+    {
+      "title": "Pedestal AI comes out of stealth with $4.7M seed",
+      "date": "2026-11-17",
+      "source": "https://www.prnewswire.com/news-releases/pedestal-ai-emerges-from-stealth-to-bring-ai-agents-into-real-world-supply-chain-and-logistics-operations-302941966.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Eclipse led the round for a startup developing AI agents for supply-chain and logistics operations."
     },
     {
       "title": "Argentum AI and Kyndryl sign $630M data-center collaboration",
