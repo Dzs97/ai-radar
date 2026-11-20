@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T11:02:29.979Z",
+  "publishedAt": "2026-11-20T13:07:50.736Z",
   "stories": [
+    {
+      "title": "Pragmatik Labs reportedly raises funding at a $5B valuation",
+      "date": "2026-11-20",
+      "source": "https://dealroom.co/news/174581-alibaba-veteran-s-pragmatik-labs-hits-5b-valuation-doubling-in-months/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Bloomberg reported that the Shanghai AI startup founded by former Alibaba Qwen lead Lin Junyang raised tens of millions of dollars at a $5 billion valuation, up from $2 billion in August. The $5 billion is the valuation, not the amount raised."
+    },
+    {
+      "title": "China reportedly tightens offshore listing approvals for newer red-chip firms",
+      "date": "2026-11-20",
+      "source": "https://www.investing.com/news/stock-market-news/exclusivebeijing-to-bar-young-redchip-firms-from-listing-outside-mainland-china-sources-say-5040979",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "Reuters reported that China’s securities regulator told some law firms that newer offshore-incorporated companies operating in China would need to re-domicile before listing offshore. The report describes guidance to some advisers, not an announced blanket ban or a published new rule."
+    },
+    {
+      "title": "Signal adds mobile screen protections against AI capture",
+      "date": "2026-11-20",
+      "source": "https://signal.org/blog/protecting-your-privacy/",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Signal announced screenshot protections for iOS 27 and automatic screen security when it detects AI screen capture on supported Android devices. The protection is partial and does not cover macOS."
+    },
+    {
+      "title": "Automus and Google Cloud outline agent tools for Oracle workflows",
+      "date": "2026-11-20",
+      "source": "https://www.prnewswire.com/news-releases/automus-announces-partnership-with-google-cloud-to-help-accelerate-agentic-transformation-302946151.html",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "Automus announced a Google Cloud collaboration to integrate its AI products with Google Cloud infrastructure for enterprise workflows involving Oracle systems. The parties outlined a roadmap, not a completed customer deployment."
+    },
+    {
+      "title": "Danaher and Microsoft partner on connected lab instruments",
+      "date": "2026-11-20",
+      "source": "https://investors.danaher.com/2026-11-20-Danaher-Collaborates-with-Microsoft-to-Make-Scientific-Instruments-Agentically-Connected-and-Laboratories-More-Intelligent",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "Danaher announced a Microsoft partnership to develop a shared AI platform for lab instruments. The company expects initial software applications in 2026 and additional instruments in 2027; it did not announce a completed platform rollout."
+    },
+    {
+      "title": "Bain finds retail specialists can outrank market share in AI shopping answers",
+      "date": "2026-11-20",
+      "source": "https://www.prnewswire.com/news-releases/market-share-no-longer-guarantees-a-place-in-ai-shopping-answers-the-new-retail-battlegroundbain--company-302946221.html",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "A Bain study using more than 4,400 shopping prompts across four retail categories found specialists often appeared in AI answers more frequently than their market share would suggest. The study does not establish what causes those rankings or measures sales impact."
+    },
     {
       "title": "AI-stock selloff reaches European chipmakers",
       "date": "2026-11-20",
@@ -9,6 +57,14 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "European stocks opened lower after losses in Asia. In early trading the STOXX Europe 600 was down about 1%, with ASML and Infineon falling more. These are not closing prices."
+    },
+    {
+      "title": "Tencent publishes open weights for flagship Hy4",
+      "date": "2026-11-19",
+      "source": "https://huggingface.co/tencent/Hy4",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Tencent published instruct, FP8 and base checkpoints for its flagship multimodal Hy4 under the Tencent Hy License. This is separate from the earlier Hy4 Flash checkpoint release and the initial flagship announcement."
     },
     {
       "title": "DeepSeek reportedly closes roughly ¥100B funding round",
@@ -473,6 +529,22 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
+    },
+    {
+      "title": "Nvidia-linked financing initiative reportedly has not deployed capital",
+      "date": "2026-11-18",
+      "source": "https://www.benzinga.com/markets/prediction-markets/26/11/63427829/nvidia-financing-plan",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "The Wall Street Journal reported that the initiative aiming to mobilize roughly $500 billion in third-party financing for Nvidia chip customers had not deployed capital as of its reporting. That does not mean the initiative was canceled or that other Nvidia-related investments stopped."
+    },
+    {
+      "title": "Volcengine opens the Doubao SeedRealtime 1.0 API",
+      "date": "2026-11-18",
+      "source": "https://www.ithome.com/1/029/406.htm",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "ByteDance’s Volcengine opened developer API access to the existing SeedRealtime 1.0 model for live multimodal interaction. This is an API availability update, not the model’s initial launch."
     },
     {
       "title": "AI-exposed job ads fell faster in a Bloomberg analysis of China",
