@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T19:06:28.269Z",
+  "publishedAt": "2026-11-20T21:03:33.889Z",
   "stories": [
+    {
+      "title": "Thinking Machines releases Inkling 2 Mini",
+      "date": "2026-11-20",
+      "source": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The Apache 2.0 open-weight model targets local deployment and coding agents. Thinking Machines says it uses about 20 GB of memory and scored 48.2% on DeepSWE v1.1 in its own tests."
+    },
+    {
+      "title": "Archer raises $10M for AI recruiting",
+      "date": "2026-11-20",
+      "source": "https://hackajob.com/employer/blog/archer-raises-10m-to-make-ai-work-for-both-sides-of-hiring",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Archer, from hackajob, says Volition Capital led the round with support from AVP. The company is building an AI recruiting tool for both employers and job seekers."
+    },
+    {
+      "title": "OpenAI reports stronger defenses against model extraction",
+      "date": "2026-11-20",
+      "source": "https://openai.com/index/combatting-adversarial-distillation/",
+      "category": "Security",
+      "status": "Published",
+      "summary": "OpenAI published a defensive research update describing how it tests and strengthens safeguards against extraction of private model reasoning. This was not a model launch."
+    },
+    {
+      "title": "SatSure announces the first close of its Series B",
+      "date": "2026-11-20",
+      "source": "https://www.satsure.co/press-release/antariksh-venture-capital-fund-leads-satsures-%E2%82%B9200-crore-series-b-with-%E2%82%B960-crore/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Antariksh Venture Capital Fund committed ₹60 crore to lead the first close of the Bengaluru company’s ongoing ₹200 crore round. SatSure plans to scale its Earth-observation model and satellite work."
+    },
+    {
+      "title": "OpenAI publishes a medicinal chemistry benchmark",
+      "date": "2026-11-20",
+      "source": "https://openai.com/index/introducing-medchembench/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "MedChemBench tests how AI models reason about published medicinal chemistry research. OpenAI reported that selecting compounds and predicting their properties remained harder than explaining existing evidence."
+    },
     {
       "title": "Trump floats penalties for US AI data centers built abroad",
       "date": "2026-11-20",
