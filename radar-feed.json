@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T15:00:07.144Z",
+  "publishedAt": "2026-11-20T17:00:59.700Z",
   "stories": [
+    {
+      "title": "Hoplite raises $5.5M for cloud coding agents",
+      "date": "2026-11-20",
+      "source": "https://tech.eu/2026/11/20/ai-startup-founded-by-two-irish-yc-alumni-gets-backing-from-the-collison-brothers/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Tech.eu and Axios report a $5.5 million seed round for Hoplite, a YC startup that runs parallel coding agents in the cloud. Tech.eu reported that John and Patrick Collison led the round."
+    },
+    {
+      "title": "cmux lists an SF founding Chromium engineer opening",
+      "date": "2026-11-20",
+      "source": "https://cmux.com/jobs",
+      "category": "People",
+      "status": "Opening",
+      "summary": "The coding-agent terminal company is hiring in SF to own its Chromium-based Windows and Linux work. The first-party listing was active November 20; original posting date was not verified."
+    },
+    {
+      "title": "flowscope lists an SF founding engineer opening",
+      "date": "2026-11-20",
+      "source": "https://www.ycombinator.com/companies/flowscope/jobs/l9IvfsO-founding-engineer",
+      "category": "People",
+      "status": "Opening",
+      "summary": "The YC startup lists an SF founding engineer role building systems for customer workflows and coding agents. Its employer-authored listing was active November 20; original posting date was not verified."
+    },
+    {
+      "title": "OpenAI lists an SF opening on its RSI research team",
+      "date": "2026-11-20",
+      "source": "https://openai.com/careers/research-engineer-research-scientist-ai-systems-engineer-rsi-san-francisco/",
+      "category": "People",
+      "status": "Opening",
+      "summary": "OpenAI is hiring in SF for a research scientist, research engineer, or AI systems engineer on its recursive self-improvement team. The listing was active November 20; the original posting date is unverified."
+    },
     {
       "title": "Cursor reportedly weighs phasing out China-developed open-weight models",
       "date": "2026-11-20",
@@ -81,6 +113,46 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "European stocks opened lower after losses in Asia. In early trading the STOXX Europe 600 was down about 1%, with ASML and Infineon falling more. These are not closing prices."
+    },
+    {
+      "title": "Ryan Brewer says he is leaving OpenAI to build something new",
+      "date": "2026-11-19",
+      "source": "https://www.xitter.gq/ryanbrewer/status/2123650881367482670",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Brewer announced that he is leaving OpenAI after working on financial-services products and ChatGPT integrations for Microsoft Office. He did not name the new venture."
+    },
+    {
+      "title": "John Deere acquires SF-based Orchard AI",
+      "date": "2026-11-19",
+      "source": "https://www.deere.com/en-us/john-deere-news/john-deere-acquires-orchard-ai",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "John Deere said it acquired Orchard Robotics, an SF company operating as Orchard AI that develops crop intelligence for specialty growers. Financial terms were not disclosed."
+    },
+    {
+      "title": "Touchmark raises $3M for its inference-capacity marketplace",
+      "date": "2026-11-19",
+      "source": "https://touchmark.ai/blog/touchmark-raises-3m-to-solve-the-ai-economy/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Touchmark announced a $3 million seed round for a marketplace that helps AI companies reserve and manage inference capacity. Y Combinator and Inception Fund participated."
+    },
+    {
+      "title": "Claude Code 2.1.329 corrects pull-request review scope",
+      "date": "2026-11-19",
+      "source": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Numbered PR reviews now inspect the requested diff or report that they could not retrieve it. On most models, untargeted reviews now compare the whole branch against the default branch."
+    },
+    {
+      "title": "Zijian Wang joins OpenAI’s recursive self-improvement group",
+      "date": "2026-11-19",
+      "source": "https://www.xitter.gq/zijianwang30/status/2123541278562701795",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Wang publicly said he joined OpenAI to work on recursive self-improvement with Lilian Weng. His announcement did not specify an exact job title."
     },
     {
       "title": "SpaceX reportedly sells $32B of bonds for AI chip financing",
@@ -993,6 +1065,14 @@
       "category": "People",
       "status": "Announced",
       "summary": "Varma announced he has joined Greptile as Head of Product after leaving OpenAI, where he worked on Codex."
+    },
+    {
+      "title": "GitHub previews adaptive effort and cross-repo context for Copilot review",
+      "date": "2026-11-17",
+      "source": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "The optional Adaptive preview picks review depth based on PR complexity and risk; Balanced is still the default. Related-repository context is in preview for public repositories, and code review for Azure Repos is generally available."
     },
     {
       "title": "MountAIn raises €7.3M for low-power edge AI",
