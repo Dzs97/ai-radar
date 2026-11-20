@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T02:49:39.226Z",
+  "publishedAt": "2026-11-20T03:00:54.124Z",
   "stories": [
+    {
+      "title": "Google opens Genie 4 to developers in the Gemini API",
+      "date": "2026-11-19",
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Google says developers can access the world model through the Interactions API and AI Studio, following the Project Genie rollout."
+    },
+    {
+      "title": "Sentry lists an SF Forward Deployed Engineer opening",
+      "date": "2026-11-19",
+      "source": "https://sentry.io/careers/9b759583-60d2-4673-9da6-026731956300/",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Sentry says the hybrid SF role helps build its forward-deployed function and ships integrations in customer codebases. The listing was active on Nov 19; the posting date was not verified."
+    },
+    {
+      "title": "DeepMind Institute publishes an essay on possible paths beyond AGI",
+      "date": "2026-11-19",
+      "source": "https://institute.deepmind.com/essays/what-comes-after-agi/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Tim Genewein considers scaling, new learning methods and coordination as possible paths. This is an essay, not a capability or policy announcement."
+    },
+    {
+      "title": "AWS details cross-Region routing for SageMaker inference",
+      "date": "2026-11-19",
+      "source": "https://aws.amazon.com/blogs/machine-learning/keep-inference-running-through-regional-capacity-shortfalls-with-cross-region-inference-routing-in-amazon-sagemaker-ai/",
+      "category": "Compute",
+      "status": "Published",
+      "summary": "AWS describes using endpoints across Regions to keep inference running when a destination lacks capacity."
+    },
     {
       "title": "NVIDIA reportedly nears deal for Inception",
       "date": "2026-11-19",
@@ -75,46 +107,6 @@
       "summary": "Google described how Chrome can test agents against realistic browser workflows isolated from the live web."
     },
     {
-      "title": "Workday announces intent to acquire Honeydew",
-      "date": "2026-11-18",
-      "source": "https://newsroom.workday.com/2026-11-18-Workday-Announces-Intent-to-Acquire-Honeydew,-a-Semantic-Layer-for-AI-and-Business-Intelligence",
-      "category": "Deals",
-      "status": "Proposed",
-      "summary": "Honeydew builds a semantic layer for AI and business intelligence. This is an announced intent, not a completed acquisition."
-    },
-    {
-      "title": "Vercel opens a no-equity accelerator for AI founders",
-      "date": "2026-11-18",
-      "source": "https://vercel.com/blog/vercel-x",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "Vercel X will host a cohort of 40 teams for a six-week program in San Francisco."
-    },
-    {
-      "title": "Humyn Labs announces $47M Series A",
-      "date": "2026-11-18",
-      "source": "https://humynlabs.ai/blog/humyn-labs-raises-usd-47m-in-series-a",
-      "category": "Robotics",
-      "status": "Announced",
-      "summary": "Humyn Labs plans to expand its research and deployment work on physical AI."
-    },
-    {
-      "title": "StepSecurity announces $20M Series A",
-      "date": "2026-11-18",
-      "source": "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "The funding will expand software supply-chain defenses, including for agent sandboxes."
-    },
-    {
-      "title": "Isomorphic Labs announces $5B Series C",
-      "date": "2026-11-17",
-      "source": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company plans to scale its AI drug-design engine and expand its therapeutic candidate pipeline."
-    },
-    {
       "title": "Mayank Kishore joins Antioch’s Deployments & Strategy team",
       "date": "2026-11-19",
       "source": "https://pushinweight.ai/posts/2123438274207219802/?lang=en",
@@ -137,94 +129,6 @@
       "category": "People",
       "status": "Announced",
       "summary": "Wiedermann-Möller says his work focuses on AI agent swarms and incident reproduction."
-    },
-    {
-      "title": "François Lange joins Hugging Face",
-      "date": "2026-11-18",
-      "source": "https://pushinweight.ai/posts/2123087471345037752/?lang=en",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Lange announced the move after leading commercial collaborations at Poolside and AWS."
-    },
-    {
-      "title": "H2O.ai appoints Steven Vattuone as CFO",
-      "date": "2026-11-18",
-      "source": "https://h2o.ai/company/press-media/2026/h2o-ai-appoints-steven-vattuone-cfo",
-      "category": "People",
-      "status": "Announced",
-      "summary": "The former ON24 CFO will oversee finance, accounting, tax and treasury."
-    },
-    {
-      "title": "EBM appoints Johnny Gilbert as CEO and Peter Lacy as chair",
-      "date": "2026-11-18",
-      "source": "https://www.cityam.com/uk-ai-firm-ebm-appoints-new-chairman-and-ceo/",
-      "category": "People",
-      "status": "Announced",
-      "summary": "The AI advisory firm appointed former PA Consulting partner Gilbert as CEO and former Accenture executive Lacy as chair."
-    },
-    {
-      "title": "Shreyas Hariharan joins Baseten",
-      "date": "2026-11-18",
-      "source": "https://www.sotwe.com/HelloShreyas",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Hariharan announced his move to Baseten and discussed open-weight AI and reliable compute infrastructure; no title was disclosed."
-    },
-    {
-      "title": "Talan appoints Laurent Peirone Group Chief AI Officer",
-      "date": "2026-11-17",
-      "source": "https://www.talan.com/uk/en/talan-appoints-laurent-peirone-group-chief-ai-officer",
-      "category": "People",
-      "status": "Announced",
-      "summary": "The former Airbus digital operations vice president takes a newly created AI leadership role."
-    },
-    {
-      "title": "Jason Wei joins Mercor as Chief Scientist",
-      "date": "2026-11-17",
-      "source": "https://gm.linkedin.com/company/mercor-ai",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Mercor announced that Wei will help build its research team and shape its work on data and evaluations."
-    },
-    {
-      "title": "Ryutaro Tanno becomes Pathos Chief AI Officer",
-      "date": "2026-11-17",
-      "source": "https://www.pathos.com/about-us",
-      "category": "People",
-      "status": "Published",
-      "summary": "Pathos lists Tanno as Chief AI Officer on its leadership page."
-    },
-    {
-      "title": "Caer Mistral Sanders joins Glacis as technical co-founder",
-      "date": "2026-11-17",
-      "source": "https://www.linkedin.com/feed/update/urn:li:activity:7528489693768962049/",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Sanders announced joining the Seattle-based team as a technical co-founder."
-    },
-    {
-      "title": "Jasjeet Sekhon moves from Google DeepMind to Anthropic",
-      "date": "2026-11-16",
-      "source": "https://www.explainx.ai/blog/jasjeet-sekhon-anthropic-claude-epistemic-rigor-november-2026",
-      "category": "People",
-      "status": "Reported",
-      "summary": "The Information reported the move; the former DeepMind chief strategy officer said he will work on how Claude handles knowledge and uncertainty."
-    },
-    {
-      "title": "Traces team joins Vercel",
-      "date": "2026-11-16",
-      "source": "https://traces.com/blog/traces-vercel",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Traces said its team is joining Vercel."
-    },
-    {
-      "title": "NVIDIA names Colette Kress interim CEO after Jensen Huang resigns",
-      "date": "2026-11-11",
-      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
-      "category": "People",
-      "status": "Announced",
-      "summary": "NVIDIA’s filing says CFO Colette Kress will serve as interim CEO while the board searches for a successor."
     },
     {
       "title": "Microsoft previews running one local AI model across USB4-connected Windows PCs",
@@ -385,6 +289,94 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
+    },
+    {
+      "title": "ChronoScale and STN close Odessa AI campus joint venture",
+      "date": "2026-11-18",
+      "source": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226053103/form8-ka.htm",
+      "category": "Compute",
+      "status": "Completed",
+      "summary": "An SEC filing confirms the joint-venture contribution and a $153M equity placement closed. The announced financing package is up to $750M, not cash already raised."
+    },
+    {
+      "title": "Agility Robotics appoints three executives",
+      "date": "2026-11-18",
+      "source": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-evolves-executive-leadership-team-support-next",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Agility named Daniel Diez president, Christopher Sullivan chief product officer, and Ana Lang chief administrative officer."
+    },
+    {
+      "title": "Terminal 3 and Affinidi announce TENON for cross-company AI agents",
+      "date": "2026-11-18",
+      "source": "https://www.prnewswire.com/apac/news-releases/terminal-3-and-affinidi-partner-to-launch-tenon-a-public-trust-layer-to-verify-and-secure-ai-agents-302946231.html",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "The companies announced a project to verify agents’ identities and authority across organizations, starting with financial services. A widely deployed network was not announced."
+    },
+    {
+      "title": "Workday announces intent to acquire Honeydew",
+      "date": "2026-11-18",
+      "source": "https://newsroom.workday.com/2026-11-18-Workday-Announces-Intent-to-Acquire-Honeydew,-a-Semantic-Layer-for-AI-and-Business-Intelligence",
+      "category": "Deals",
+      "status": "Proposed",
+      "summary": "Honeydew builds a semantic layer for AI and business intelligence. This is an announced intent, not a completed acquisition."
+    },
+    {
+      "title": "Vercel opens a no-equity accelerator for AI founders",
+      "date": "2026-11-18",
+      "source": "https://vercel.com/blog/vercel-x",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Vercel X will host a cohort of 40 teams for a six-week program in San Francisco."
+    },
+    {
+      "title": "Humyn Labs announces $47M Series A",
+      "date": "2026-11-18",
+      "source": "https://humynlabs.ai/blog/humyn-labs-raises-usd-47m-in-series-a",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "Humyn Labs plans to expand its research and deployment work on physical AI."
+    },
+    {
+      "title": "StepSecurity announces $20M Series A",
+      "date": "2026-11-18",
+      "source": "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "The funding will expand software supply-chain defenses, including for agent sandboxes."
+    },
+    {
+      "title": "François Lange joins Hugging Face",
+      "date": "2026-11-18",
+      "source": "https://pushinweight.ai/posts/2123087471345037752/?lang=en",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Lange announced the move after leading commercial collaborations at Poolside and AWS."
+    },
+    {
+      "title": "H2O.ai appoints Steven Vattuone as CFO",
+      "date": "2026-11-18",
+      "source": "https://h2o.ai/company/press-media/2026/h2o-ai-appoints-steven-vattuone-cfo",
+      "category": "People",
+      "status": "Announced",
+      "summary": "The former ON24 CFO will oversee finance, accounting, tax and treasury."
+    },
+    {
+      "title": "EBM appoints Johnny Gilbert as CEO and Peter Lacy as chair",
+      "date": "2026-11-18",
+      "source": "https://www.cityam.com/uk-ai-firm-ebm-appoints-new-chairman-and-ceo/",
+      "category": "People",
+      "status": "Announced",
+      "summary": "The AI advisory firm appointed former PA Consulting partner Gilbert as CEO and former Accenture executive Lacy as chair."
+    },
+    {
+      "title": "Shreyas Hariharan joins Baseten",
+      "date": "2026-11-18",
+      "source": "https://www.sotwe.com/HelloShreyas",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Hariharan announced his move to Baseten and discussed open-weight AI and reliable compute infrastructure; no title was disclosed."
     },
     {
       "title": "Vero Security raises $11M seed",
@@ -627,6 +619,54 @@
       "summary": "AWS made managed, distributed KV caching available on ElastiCache for Valkey for teams serving their own LLMs."
     },
     {
+      "title": "Rohan Varma joins Greptile as Head of Product",
+      "date": "2026-11-18",
+      "source": "https://teapaw.org/TheRohanVarma/status/2123112987523502279",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Varma announced he has joined Greptile as Head of Product after leaving OpenAI, where he worked on Codex."
+    },
+    {
+      "title": "Isomorphic Labs announces $5B Series C",
+      "date": "2026-11-17",
+      "source": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company plans to scale its AI drug-design engine and expand its therapeutic candidate pipeline."
+    },
+    {
+      "title": "Talan appoints Laurent Peirone Group Chief AI Officer",
+      "date": "2026-11-17",
+      "source": "https://www.talan.com/uk/en/talan-appoints-laurent-peirone-group-chief-ai-officer",
+      "category": "People",
+      "status": "Announced",
+      "summary": "The former Airbus digital operations vice president takes a newly created AI leadership role."
+    },
+    {
+      "title": "Jason Wei joins Mercor as Chief Scientist",
+      "date": "2026-11-17",
+      "source": "https://gm.linkedin.com/company/mercor-ai",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Mercor announced that Wei will help build its research team and shape its work on data and evaluations."
+    },
+    {
+      "title": "Ryutaro Tanno becomes Pathos Chief AI Officer",
+      "date": "2026-11-17",
+      "source": "https://www.pathos.com/about-us",
+      "category": "People",
+      "status": "Published",
+      "summary": "Pathos lists Tanno as Chief AI Officer on its leadership page."
+    },
+    {
+      "title": "Caer Mistral Sanders joins Glacis as technical co-founder",
+      "date": "2026-11-17",
+      "source": "https://www.linkedin.com/feed/update/urn:li:activity:7528489693768962049/",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Sanders announced joining the Seattle-based team as a technical co-founder."
+    },
+    {
       "title": "MongoDB acquires Firebolt",
       "date": "2026-11-17",
       "source": "https://www.mongodb.com/company/blog/news/mongodb-acquires-firebolt",
@@ -747,6 +787,22 @@
       "summary": "Tencent published the model weights in its official GitHub repository."
     },
     {
+      "title": "Jasjeet Sekhon moves from Google DeepMind to Anthropic",
+      "date": "2026-11-16",
+      "source": "https://www.explainx.ai/blog/jasjeet-sekhon-anthropic-claude-epistemic-rigor-november-2026",
+      "category": "People",
+      "status": "Reported",
+      "summary": "The Information reported the move; the former DeepMind chief strategy officer said he will work on how Claude handles knowledge and uncertainty."
+    },
+    {
+      "title": "Traces team joins Vercel",
+      "date": "2026-11-16",
+      "source": "https://traces.com/blog/traces-vercel",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Traces said its team is joining Vercel."
+    },
+    {
       "title": "Defensive AI lab Corma announces $125M Series A",
       "date": "2026-11-16",
       "source": "https://www.corma.ai/blog/three-months-in",
@@ -779,20 +835,20 @@
       "summary": "Applied Compute said it completed its acquisition of Delegate."
     },
     {
+      "title": "NVIDIA names Colette Kress interim CEO after Jensen Huang resigns",
+      "date": "2026-11-11",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "category": "People",
+      "status": "Announced",
+      "summary": "NVIDIA’s filing says CFO Colette Kress will serve as interim CEO while the board searches for a successor."
+    },
+    {
       "title": "Applied Compute raises $350M and reports $100M revenue run rate",
       "date": "2026-11-02",
       "source": "https://www.appliedcompute.com/company/100m-run-rate-fundraise",
       "category": "Funding",
       "status": "Announced",
       "summary": "The company announced a $350 million raise and reported a $100 million revenue run rate."
-    },
-    {
-      "title": "Rohan Varma joins Greptile as Head of Product",
-      "date": "2026-11-18",
-      "source": "https://teapaw.org/TheRohanVarma/status/2123112987523502279",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Varma announced he has joined Greptile as Head of Product after leaving OpenAI, where he worked on Codex."
     }
   ]
 }
