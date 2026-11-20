@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T02:28:10.229Z",
+  "publishedAt": "2026-11-20T02:31:26.517Z",
   "stories": [
     {
       "title": "NVIDIA reportedly nears deal for Inception",
       "date": "2026-11-19",
-      "source": "https://www.theinformation.com/articles/nvidia-nears-acquisition-diffusion-ai-developer-500-million",
+      "source": "https://www.llms.blog/posts/nvidia-is-in-advanced-talks-to-buy-inception-the-diffusion-llm-lab-that-just-closed-its-doors",
       "category": "Deals",
       "status": "Reported",
       "summary": "The Information reported talks for a deal worth more than $500M. Inception develops diffusion language models; the deal is not confirmed."
