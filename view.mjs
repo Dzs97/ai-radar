@@ -39,17 +39,14 @@ const BLIP_POSITIONS = [[146, 63], [272, 59], [354, 132], [247, 207], [107, 164]
 const BLIP_DELAYS = BLIP_POSITIONS.map(([x, y], i) => {
   const angle = Math.atan2(y - 122.5, x - 224) * 180 / Math.PI;
   const delay = (((angle + 115 + 360) % 360) / 360 * 4.7).toFixed(2);
-  return '.radar-blip-' + (i + 1) + ' .blip-pulse{animation-delay:' + delay + 's}';
+  return '.radar-blip-' + (i + 1) + '{animation-delay:' + delay + 's}';
 }).join('');
-const BLIP_STYLE = '.mast-instruction{font:600 clamp(8px,1vw,12px)/1.3 var(--mono);color:var(--ink);margin-top:4px}'
-  + '.radar-blip{cursor:pointer}.radar-blip:focus-visible{outline:none}.blip-hit{fill:transparent;pointer-events:all}'
-  + '.blip-shape{fill:var(--art-core);stroke:var(--lichen);stroke-width:2}.blip-number{fill:var(--lichen);font:700 24px var(--mono);text-anchor:middle;dominant-baseline:central;pointer-events:none}'
-  + '.radar-blip:hover .blip-shape,.radar-blip:focus-visible .blip-shape{fill:var(--mint);stroke:var(--ink);stroke-width:3}'
-  + '.radar-blip:hover .blip-number,.radar-blip:focus-visible .blip-number{fill:var(--mint-ink)}'
-  + '.blip-pulse{fill:none;stroke:var(--mint);stroke-width:3;opacity:0;pointer-events:none}'
-  + '@media screen and (prefers-reduced-motion:no-preference){.blip-pulse{animation:blip-flash .38s ease-out 1 both}' + BLIP_DELAYS + '}'
-  + '@keyframes blip-flash{0%,100%{opacity:0}35%{opacity:.9}}'
-  + '@media(max-width:490px){.mast:has(.radar-blip){grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}}';
+const BLIP_STYLE = '.radar-blip{cursor:pointer;visibility:hidden;opacity:0}'
+  + '.blip-hit{fill:transparent;pointer-events:visibleFill}'
+  + '.blip-dot{fill:var(--mint);stroke:var(--lichen);stroke-width:1;pointer-events:none}'
+  + '.radar-blip:hover .blip-dot{stroke:var(--ink);stroke-width:2}'
+  + '@media screen and (prefers-reduced-motion:no-preference){.radar-blip{animation:blip-flash .65s ease-out 1 forwards}' + BLIP_DELAYS + '}'
+  + '@keyframes blip-flash{0%{visibility:visible;opacity:0}14%{visibility:visible;opacity:1}95%{visibility:visible;opacity:0}100%{visibility:hidden;opacity:0}}';
 const STYLE = CSS + EXTRA + THEME_STYLE + FILTER_LAYOUT + CATEGORY_STYLE + SWEEP_STYLE + BLIP_STYLE + '.source-directory-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px 26px;padding:14px 22px}.source-directory-groups h3{margin:0 0 6px;font:600 14px/1.4 var(--mono)}.source-directory .source-note{margin:0;padding:0 22px 16px}.source-directory-groups ul{margin:0}.source-directory-groups li{padding:3px 0;font-size:14px}.source-directory-groups li a{display:inline-block;overflow-wrap:anywhere}';
 
 const SCRIPT = String.raw`(() => {
@@ -214,22 +211,20 @@ function radarBlips(latest) {
     const [x, y] = BLIP_POSITIONS[i];
     const n = i + 1;
     const title = e(row.title);
-    return '<a class="radar-blip radar-blip-' + n + '" href="#story-' + e(row.id) + '" tabindex="0" aria-label="Story ' + n + ': ' + title + '">'
-      + '<title>' + title + '</title><g aria-hidden="true" transform="translate(' + x + ' ' + y + ')">'
-      + '<circle class="blip-hit" r="43"/><circle class="blip-pulse" r="35"/>'
-      + '<path class="blip-shape" d="M-28 0L0-24 28 0 0 24Z"/><text class="blip-number">' + n + '</text></g></a>';
+    return '<a class="radar-blip radar-blip-' + n + '" href="#story-' + e(row.id) + '" tabindex="-1" aria-label="Story ' + n + ': ' + title + '">'
+      + '<g aria-hidden="true" transform="translate(' + x + ' ' + y + ')">'
+      + '<circle class="blip-hit" r="24"/><circle class="blip-dot" r="7"/></g></a>';
   }).join('');
 }
 
 function mast(latest) {
   const interactive = latest.length > 0;
-  return '<div class="mast"><div class="mast-type"><span>▪ AI INDUSTRY BRIEFING</span><b>AI RADAR</b>'
-  + (interactive ? '<p class="mast-instruction">Select a blip to read a story.</p>' : '') + '</div>'
+  return '<div class="mast"><div class="mast-type"><span>▪ AI INDUSTRY BRIEFING</span><b>AI RADAR</b></div>'
   + '<svg class="mast-art" viewBox="0 0 440 245" ' + (interactive ? 'role="group" aria-label="Recent stories radar"' : 'aria-hidden="true" focusable="false"') + ' xmlns="http://www.w3.org/2000/svg">'
   + '<defs><pattern id="p" width="56" height="35" patternUnits="userSpaceOnUse"><path d="M0 17.5 28 0l28 17.5L28 35Z" fill="var(--art-fill)" fill-opacity=".22" stroke="var(--art-stroke)" stroke-opacity=".65"/></pattern><linearGradient id="radar-beam-fade" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="var(--mint)" stop-opacity="0"/><stop offset="100%" stop-color="var(--mint)" stop-opacity=".4"/></linearGradient></defs>'
   + '<rect width="440" height="245" fill="url(#p)"/><g fill="none" stroke="var(--art-stroke)" stroke-opacity=".4"><circle cx="224" cy="122.5" r="75"/><circle cx="224" cy="122.5" r="112"/><circle cx="224" cy="122.5" r="148"/><path d="M12 122.5h413M224 4v237"/></g>'
   + '<g class="radar-sweep"><path d="M224 122.5L354.7 53.02A148 148 0 0 1 372 122.5Z" fill="url(#radar-beam-fade)"/><path d="M224 122.5H372" stroke="var(--mint)" stroke-opacity=".75" stroke-width="1.2" fill="none"/></g>'
-  + '<path fill="var(--art-core)" d="M224 105l28 17.5L224 140l-28-17.5Z"/><circle cx="224" cy="122.5" r="5.5" fill="#e9bfe1"/>'
+  + '<path d="M220 122.5h8m-4-4v8" fill="none" stroke="var(--art-core)" stroke-width="1.4"/>'
   + radarBlips(latest) + '</svg></div>';
 }
 
