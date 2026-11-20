@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T13:07:50.736Z",
+  "publishedAt": "2026-11-20T15:00:07.144Z",
   "stories": [
+    {
+      "title": "Cursor reportedly weighs phasing out China-developed open-weight models",
+      "date": "2026-11-20",
+      "source": "https://techflowpost.com/en-US/newsletter/146003",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "CNBC, citing a joint House committee report, said Cursor is considering phasing out China-developed open-weight models because of geopolitical risk. Cursor has not announced a decision or implementation timeline."
+    },
+    {
+      "title": "Hugging Face publishes coding-agent harness adapter results",
+      "date": "2026-11-20",
+      "source": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "In Hugging Face’s own tests with the pi coding harness, a Qwen3.8-27B adapter raised Terminal-Bench 2.1 pass rate from about 39% to 55% while cutting average token use from 2,900 to 1,500. The result is specific to the tested setup."
+    },
+    {
+      "title": "Kiln AI publishes StripeWorld, a simulated payments testing environment",
+      "date": "2026-11-20",
+      "source": "https://github.com/Kiln-AI/stripe_world",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Kiln AI released an MIT-licensed, stateful simulation of Stripe Billing and Payments for agent evaluations and integration tests. The project is independent of Stripe and does not process real payments."
+    },
     {
       "title": "Pragmatik Labs reportedly raises funding at a $5B valuation",
       "date": "2026-11-20",
@@ -57,6 +81,22 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "European stocks opened lower after losses in Asia. In early trading the STOXX Europe 600 was down about 1%, with ASML and Infineon falling more. These are not closing prices."
+    },
+    {
+      "title": "SpaceX reportedly sells $32B of bonds for AI chip financing",
+      "date": "2026-11-19",
+      "source": "https://theedgemalaysia.com/node/826632",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "Bloomberg reported a $32 billion bond sale linked to financing Nvidia chips for SpaceX. It is debt, not an equity raise, and part of a broader chip-financing package."
+    },
+    {
+      "title": "Trahan publishes an updated FRONTIER Act outline",
+      "date": "2026-11-19",
+      "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3871",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "Rep. Lori Trahan published a revised section-by-section outline covering independent evaluations and enforceable corrective orders for frontier AI developers. Updated full bill text is still to come; the outline is not law."
     },
     {
       "title": "Tencent publishes open weights for flagship Hy4",
@@ -747,12 +787,12 @@
       "summary": "OpenAI reported model-assisted improvements to parts of an AMD GPU design."
     },
     {
-      "title": "Anthropic prices IPO at $83 per share",
+      "title": "Anthropic closes IPO at $93.5B gross",
       "date": "2026-11-18",
-      "source": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "source": "https://www.anthropic.com/news/ipo-close",
       "category": "Markets",
-      "status": "Announced",
-      "summary": "Anthropic priced its IPO at $83 per share. On Nov 19, shares opened at $111.50 on Nasdaq and closed at $97.17, about 17% above the offer price. Those are trading milestones, not offering settlement."
+      "status": "Completed",
+      "summary": "Anthropic priced its IPO at $83; shares opened at $111.50 and closed at $97.17 on Nov 19. The company confirmed the offering closed Nov 20 at $93.5 billion gross, with $91.6 billion going to Anthropic, plus a separate $26 billion private placement."
     },
     {
       "title": "Payhawk raises $280M Series C at $2B valuation",
