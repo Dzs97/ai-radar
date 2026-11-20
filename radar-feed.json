@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T02:31:26.517Z",
+  "publishedAt": "2026-11-20T02:49:39.226Z",
   "stories": [
     {
       "title": "NVIDIA reportedly nears deal for Inception",
@@ -113,6 +113,686 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "The company plans to scale its AI drug-design engine and expand its therapeutic candidate pipeline."
+    },
+    {
+      "title": "Mayank Kishore joins Antioch’s Deployments & Strategy team",
+      "date": "2026-11-19",
+      "source": "https://pushinweight.ai/posts/2123438274207219802/?lang=en",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Antioch announced that Kishore joined its Deployments & Strategy team after helping build Harvey Vault."
+    },
+    {
+      "title": "Dru Rai joins Botcopy as strategic advisor",
+      "date": "2026-11-19",
+      "source": "https://www.prnewswire.com/news-releases/former-new-york-state-cio-dru-rai-joins-botcopy-to-redefine-the-ai-front-door-for-public-services-302944669.html",
+      "category": "People",
+      "status": "Announced",
+      "summary": "The former New York State CIO will advise the board and leadership on public-sector growth."
+    },
+    {
+      "title": "Jonas Wiedermann-Möller joins Hugging Face’s Open Alignment team",
+      "date": "2026-11-19",
+      "source": "https://jowimo.com/cv",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Wiedermann-Möller says his work focuses on AI agent swarms and incident reproduction."
+    },
+    {
+      "title": "François Lange joins Hugging Face",
+      "date": "2026-11-18",
+      "source": "https://pushinweight.ai/posts/2123087471345037752/?lang=en",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Lange announced the move after leading commercial collaborations at Poolside and AWS."
+    },
+    {
+      "title": "H2O.ai appoints Steven Vattuone as CFO",
+      "date": "2026-11-18",
+      "source": "https://h2o.ai/company/press-media/2026/h2o-ai-appoints-steven-vattuone-cfo",
+      "category": "People",
+      "status": "Announced",
+      "summary": "The former ON24 CFO will oversee finance, accounting, tax and treasury."
+    },
+    {
+      "title": "EBM appoints Johnny Gilbert as CEO and Peter Lacy as chair",
+      "date": "2026-11-18",
+      "source": "https://www.cityam.com/uk-ai-firm-ebm-appoints-new-chairman-and-ceo/",
+      "category": "People",
+      "status": "Announced",
+      "summary": "The AI advisory firm appointed former PA Consulting partner Gilbert as CEO and former Accenture executive Lacy as chair."
+    },
+    {
+      "title": "Shreyas Hariharan joins Baseten",
+      "date": "2026-11-18",
+      "source": "https://www.sotwe.com/HelloShreyas",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Hariharan announced his move to Baseten and discussed open-weight AI and reliable compute infrastructure; no title was disclosed."
+    },
+    {
+      "title": "Talan appoints Laurent Peirone Group Chief AI Officer",
+      "date": "2026-11-17",
+      "source": "https://www.talan.com/uk/en/talan-appoints-laurent-peirone-group-chief-ai-officer",
+      "category": "People",
+      "status": "Announced",
+      "summary": "The former Airbus digital operations vice president takes a newly created AI leadership role."
+    },
+    {
+      "title": "Jason Wei joins Mercor as Chief Scientist",
+      "date": "2026-11-17",
+      "source": "https://gm.linkedin.com/company/mercor-ai",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Mercor announced that Wei will help build its research team and shape its work on data and evaluations."
+    },
+    {
+      "title": "Ryutaro Tanno becomes Pathos Chief AI Officer",
+      "date": "2026-11-17",
+      "source": "https://www.pathos.com/about-us",
+      "category": "People",
+      "status": "Published",
+      "summary": "Pathos lists Tanno as Chief AI Officer on its leadership page."
+    },
+    {
+      "title": "Caer Mistral Sanders joins Glacis as technical co-founder",
+      "date": "2026-11-17",
+      "source": "https://www.linkedin.com/feed/update/urn:li:activity:7528489693768962049/",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Sanders announced joining the Seattle-based team as a technical co-founder."
+    },
+    {
+      "title": "Jasjeet Sekhon moves from Google DeepMind to Anthropic",
+      "date": "2026-11-16",
+      "source": "https://www.explainx.ai/blog/jasjeet-sekhon-anthropic-claude-epistemic-rigor-november-2026",
+      "category": "People",
+      "status": "Reported",
+      "summary": "The Information reported the move; the former DeepMind chief strategy officer said he will work on how Claude handles knowledge and uncertainty."
+    },
+    {
+      "title": "Traces team joins Vercel",
+      "date": "2026-11-16",
+      "source": "https://traces.com/blog/traces-vercel",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Traces said its team is joining Vercel."
+    },
+    {
+      "title": "NVIDIA names Colette Kress interim CEO after Jensen Huang resigns",
+      "date": "2026-11-11",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "category": "People",
+      "status": "Announced",
+      "summary": "NVIDIA’s filing says CFO Colette Kress will serve as interim CEO while the board searches for a successor."
+    },
+    {
+      "title": "Microsoft previews running one local AI model across USB4-connected Windows PCs",
+      "date": "2026-11-19",
+      "source": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602",
+      "category": "Compute",
+      "status": "Preview",
+      "summary": "The Windows preview uses RDMA over USB4 to connect PCs and run a larger local model across them."
+    },
+    {
+      "title": "Canva adds generative AI opt-out controls",
+      "date": "2026-11-19",
+      "source": "https://www.canva.com/newsroom/news/ai-controls-canva/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Canva says the controls let users opt out of generative AI features."
+    },
+    {
+      "title": "Wilgot raises $3M seed for product discovery in AI shopping",
+      "date": "2026-11-19",
+      "source": "https://industrifonden.com/news-insights/wilgot-raises-3-million-seed-round-to-increase-product-visibility-in-shoppers-ai-search-results",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Industrifonden announced a seed round for tools that help products show up in AI-assisted shopping searches."
+    },
+    {
+      "title": "Google and Ohio Power file proposed Columbus transmission upgrade",
+      "date": "2026-11-19",
+      "source": "https://www.googlecloudpresscorner.com/2026-11-19-Google-and-Ohio-Power-Company-Announce-New-Initiative-to-Unlock-New-Capacity-with-Advanced-Transmission-Technology",
+      "category": "Compute",
+      "status": "Proposed",
+      "summary": "The companies filed a proposed transmission project to unlock additional power capacity in the Columbus area."
+    },
+    {
+      "title": "Natural launches Accept for agent card payments",
+      "date": "2026-11-19",
+      "source": "https://www.prnewswire.com/news-releases/natural-launches-accept-to-allow-ai-agents-to-take-card-payments-302945809.html",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Accept lets businesses take card payments initiated by AI agents."
+    },
+    {
+      "title": "Merck and Isomorphic Labs announce strategic research collaboration",
+      "date": "2026-11-19",
+      "source": "https://www.merck.com/news/merck-and-isomorphic-labs-enter-strategic-research-collaboration/",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "The companies announced a strategic drug-discovery research collaboration."
+    },
+    {
+      "title": "ADP completes acquisition of ZenBusiness",
+      "date": "2026-11-19",
+      "source": "https://mediacenter.adp.com/2026-11-19-ADP-Acquires-ZenBusiness",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "ADP announced that it acquired the small-business formation platform."
+    },
+    {
+      "title": "Mastra launches a gateway for 500+ models",
+      "date": "2026-11-19",
+      "source": "https://mastra.ai/blog/announcing-mastra-gateway",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Mastra announced a single gateway that gives developers access to more than 500 models."
+    },
+    {
+      "title": "LATO raises $4.7M seed for AI-led due diligence interviews",
+      "date": "2026-11-19",
+      "source": "https://www.smok.vc/why-we-invested-in-lato-labs/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The startup is building AI-led diligence interviews for investment teams."
+    },
+    {
+      "title": "Koch tests HappyRobot agents for HR and recruiting workflows",
+      "date": "2026-11-19",
+      "source": "https://www.prnewswire.com/news-releases/koch-and-happyrobot-reimagining-hr-with-ai-agents-302945800.html",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The companies said they are testing AI agents for HR and recruiting workflows."
+    },
+    {
+      "title": "LangChain launches LangSmith Tool Gateway in public beta",
+      "date": "2026-11-19",
+      "source": "https://www.langchain.com/blog/langsmith-tool-gateway",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "The public beta brings tool access and management to teams building agents with LangSmith."
+    },
+    {
+      "title": "Langfuse publishes guidance on evaluating proactive agents",
+      "date": "2026-11-19",
+      "source": "https://langfuse.com/blog/2026-11-19-evaluating-proactive-agents",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Langfuse published guidance on evaluating agents that decide when to act, not just how to respond."
+    },
+    {
+      "title": "Alibaba reports 53% growth in AI Cloud and Compute Services",
+      "date": "2026-11-19",
+      "source": "https://www.alibabagroup.com/en-US/document-2060147792046718976",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Alibaba reported 53% growth in its AI Cloud and Compute Services business."
+    },
+    {
+      "title": "House lawmakers release outline of forthcoming SAFE AI Act",
+      "date": "2026-11-19",
+      "source": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9310",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Lawmakers released a legislative outline; it is not an enacted AI law."
+    },
+    {
+      "title": "Deutsche Telekom’s T.Capital discloses €100M investment in Mistral",
+      "date": "2026-11-19",
+      "source": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/deutsche-telekom-advances-sovereign-ai-in-germany",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The telecommunications group disclosed an investment by T.Capital as part of its sovereign-AI push."
+    },
+    {
+      "title": "Modern Industrials raises $6M seed for industrial AI deployments",
+      "date": "2026-11-19",
+      "source": "https://www.globenewswire.com/news-release/2026/11/19/3406448/0/en/modern-industrials-raises-6m-to-deploy-custom-ai-solutions-to-manufacturers-and-distributors.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company announced funding to help manufacturers and distributors deploy AI systems."
+    },
+    {
+      "title": "Onlook announces its rebuilt agentic visual editor on Launch HN",
+      "date": "2026-11-19",
+      "source": "https://news.ycombinator.com/item?id=50562320",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The founders announced a rebuilt visual editor for designing and editing interfaces with agents."
+    },
+    {
+      "title": "Valkey 9.2 adds forkless snapshots, compressed replication and ACL roles",
+      "date": "2026-11-19",
+      "source": "https://valkey.io/blog/valkey-9.2-release/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The open-source data store adds forkless snapshots, compressed replication and access-control roles."
+    },
+    {
+      "title": "Together AI announces distributed storage accelerator",
+      "date": "2026-11-19",
+      "source": "https://www.together.ai/blog/introducing-together-storage-accelerator",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Together AI announced a storage accelerator for distributed AI workloads."
+    },
+    {
+      "title": "AWS Cognito adds registration and metadata support for agent clients",
+      "date": "2026-11-19",
+      "source": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-dynamic-client-registration/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
+    },
+    {
+      "title": "Vero Security raises $11M seed",
+      "date": "2026-11-18",
+      "source": "https://www.prnewswire.com/news-releases/vero-security-raises-11m-to-shape-how-ai-security-engineering-is-done-302943685.html",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "The startup announced seed funding for its AI security engineering work."
+    },
+    {
+      "title": "Disseqt AI raises $8M for enterprise agent assurance",
+      "date": "2026-11-18",
+      "source": "https://greshamhouseventures.com/disseqt-ai-raises-8mn-to-build-the-ai-governance-and-assurance-layer-for-enterprise-ai-agents-and-workflows-in-a-round-led-by-gresham-house-ventures/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Gresham House Ventures led the round for the company's enterprise agent governance and assurance platform."
+    },
+    {
+      "title": "each::labs raises $7M seed",
+      "date": "2026-11-18",
+      "source": "https://www.eachlabs.ai/blog/each-labs-raises-7m-seed",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The team announced seed funding for its AI workflow and model infrastructure."
+    },
+    {
+      "title": "Linq raises $90M for agent communications infrastructure",
+      "date": "2026-11-18",
+      "source": "https://www.prnewswire.com/news-releases/linq-raises-90-million-in-new-funding-led-by-andreessen-horowitz-to-build-the-infrastructure-platform-for-ai-agents-302944728.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The round led by Andreessen Horowitz funds infrastructure for agents to communicate over messaging channels."
+    },
+    {
+      "title": "OpenAI reports design improvements on AMD flagship GPU blocks",
+      "date": "2026-11-18",
+      "source": "https://openai.com/index/advancing-chip-design-with-our-models/",
+      "category": "Compute",
+      "status": "Published",
+      "summary": "OpenAI reported model-assisted improvements to parts of an AMD GPU design."
+    },
+    {
+      "title": "Anthropic prices IPO at $83 per share",
+      "date": "2026-11-18",
+      "source": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "category": "Markets",
+      "status": "Announced",
+      "summary": "Anthropic priced its initial public offering at $83 per share; the offer price is distinct from its trading price."
+    },
+    {
+      "title": "Payhawk raises $280M Series C at $2B valuation",
+      "date": "2026-11-18",
+      "source": "https://payhawk.com/en-us/blog/payhawk-series-c-280m-funding",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The finance software company announced a $280 million round at a $2 billion valuation."
+    },
+    {
+      "title": "BrightAI announces $97M investment",
+      "date": "2026-11-18",
+      "source": "https://www.businesswire.com/news/home/20261118838405/en/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company said it raised $97 million in investment."
+    },
+    {
+      "title": "OpenAI reports progress on agents completing internal research tasks",
+      "date": "2026-11-18",
+      "source": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "OpenAI published internal research-task evaluations that examine where agents can speed up research."
+    },
+    {
+      "title": "GitHub CLI previews waiting for pull-request events without polling",
+      "date": "2026-11-18",
+      "source": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "The CLI preview lets developers wait for pull request events without repeatedly polling."
+    },
+    {
+      "title": "OpenAI describes its safeguards across the frontier model lifecycle",
+      "date": "2026-11-18",
+      "source": "https://openai.com/index/managing-frontier-ai-risk/",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "OpenAI outlined how it evaluates and manages risk across frontier model development and deployment."
+    },
+    {
+      "title": "Boltz raises $110M Series A",
+      "date": "2026-11-18",
+      "source": "https://www.boltz.com/series-a",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Boltz announced a $110 million round to develop AI tools for biology and drug discovery."
+    },
+    {
+      "title": "Palo Alto Networks agrees to acquire Applied Compute for $4.5B",
+      "date": "2026-11-18",
+      "source": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
+      "category": "Deals",
+      "status": "Proposed",
+      "summary": "The companies announced a definitive agreement valued at $4.5 billion; that announcement is not a close."
+    },
+    {
+      "title": "Endeem raises $2.5M pre-seed and exits stealth",
+      "date": "2026-11-18",
+      "source": "https://www.betaboom.com/magazine/article/endeem-pre-seed-ai-agent-security",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Beta Boom announced the startup's pre-seed financing and emergence from stealth."
+    },
+    {
+      "title": "Bajaj Finserv invests in Soket AI",
+      "date": "2026-11-18",
+      "source": "https://www.aboutbajajfinserv.com/bfsl/financial-results/press-release/fy-2026-27/Bajaj_Finserv_Intelligence_invests_in_Soket_AI",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Bajaj Finserv disclosed an investment in the Indian AI startup."
+    },
+    {
+      "title": "Google opens Stitch Loop waitlist",
+      "date": "2026-11-18",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Google opened a waitlist for Stitch Loop, a design experiment from Google Labs."
+    },
+    {
+      "title": "Maritime announces a managed cloud for production AI agents",
+      "date": "2026-11-18",
+      "source": "https://news.ycombinator.com/item?id=50549188",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Maritime's founders announced a managed cloud for running agents in production."
+    },
+    {
+      "title": "Unsiloed AI raises $7.5M seed",
+      "date": "2026-11-18",
+      "source": "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company is building tooling to make complex business documents usable by AI agents."
+    },
+    {
+      "title": "Google DeepMind launches Gemini 4 Neon",
+      "date": "2026-11-18",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Google announced Gemini 4 Neon as part of its model lineup."
+    },
+    {
+      "title": "Stitch launches AI agent platform for banking operations",
+      "date": "2026-11-18",
+      "source": "https://www.prnewswire.com/ae/news-releases/stitch-launches-stitch-ai-bringing-agentic-ai-directly-into-banking-operations-302943496.html",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The company announced an agent platform for banking operations."
+    },
+    {
+      "title": "CodeRabbit launches Verify in public beta",
+      "date": "2026-11-18",
+      "source": "https://www.coderabbit.ai/blog/introducing-coderabbit-verify",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "CodeRabbit announced a public beta of Verify."
+    },
+    {
+      "title": "MegaRobo announces nearly US$200M in funding",
+      "date": "2026-11-18",
+      "source": "https://www.prnewswire.com/news-releases/megarobo-raises-nearly-us200-million-in-new-funding-to-build-intelligence-infrastructure-for-the-physical-world-302944651.html",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "The company announced nearly $200 million in funding for robotics and physical-world AI infrastructure."
+    },
+    {
+      "title": "Reson8 releases open Rumble-2-Flash speech model",
+      "date": "2026-11-18",
+      "source": "https://huggingface.co/blog/rumble-2-flash",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Reson8 published Rumble-2-Flash, an open speech model."
+    },
+    {
+      "title": "Google rolls out Genie 4 in Project Genie",
+      "date": "2026-11-18",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Google announced that Genie 4 is available in Project Genie."
+    },
+    {
+      "title": "Architect Labs publishes Frostbite AI-designed CPU research",
+      "date": "2026-11-18",
+      "source": "https://architectlabs.com/blog/frostbite",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Architect Labs published research on an AI-designed CPU prototype."
+    },
+    {
+      "title": "Snap releases Easy Lens CLI for AI coding assistants",
+      "date": "2026-11-18",
+      "source": "https://newsroom.snap.com/introducing-easy-lens-cli",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Snap announced a command-line tool for building Lens experiences with AI coding assistants."
+    },
+    {
+      "title": "Mastra announces Factory app previews and Slack workflows",
+      "date": "2026-11-18",
+      "source": "https://mastra.ai/blog/announcing-new-capabilities-in-mastra-factory",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Mastra announced previews of its Factory app, including Slack workflows."
+    },
+    {
+      "title": "Rockwell Automation signs agreement to acquire AGILOX",
+      "date": "2026-11-18",
+      "source": "https://www.rockwellautomation.com/en-nz/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
+      "category": "Robotics",
+      "status": "Proposed",
+      "summary": "Rockwell signed a definitive agreement to acquire the autonomous mobile robot company; the announcement did not say the deal had closed."
+    },
+    {
+      "title": "NVIDIA RTX Spark compact desktops become available",
+      "date": "2026-11-18",
+      "source": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "NVIDIA announced general availability of smaller RTX Spark Windows desktops designed for local AI workloads."
+    },
+    {
+      "title": "AWS launches managed distributed KV caching for self-hosted LLM inference",
+      "date": "2026-11-18",
+      "source": "https://aws.amazon.com/blogs/database/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "AWS made managed, distributed KV caching available on ElastiCache for Valkey for teams serving their own LLMs."
+    },
+    {
+      "title": "MongoDB acquires Firebolt",
+      "date": "2026-11-17",
+      "source": "https://www.mongodb.com/company/blog/news/mongodb-acquires-firebolt",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "MongoDB announced it acquired Firebolt."
+    },
+    {
+      "title": "AMD completes acquisition of Taalas",
+      "date": "2026-11-17",
+      "source": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "AMD said it completed the acquisition to expand its AI inference work."
+    },
+    {
+      "title": "Remanence raises $30M seed for customer-owned specialized models",
+      "date": "2026-11-17",
+      "source": "https://firstmark.com/story/intelligence-that-compounds-why-we-co-led-remanences-30m-seed/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company announced financing for specialized models customers can own."
+    },
+    {
+      "title": "Microsoft unveils seven in-house AI models at Ignite",
+      "date": "2026-11-17",
+      "source": "https://microsoft.ai/news/microsoft-ignite-2026/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Microsoft announced seven models from its own AI teams at Ignite."
+    },
+    {
+      "title": "Genesis AI announces $500M Series A",
+      "date": "2026-11-17",
+      "source": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The robotics company announced a $500 million round at a $3.5 billion valuation."
+    },
+    {
+      "title": "Mass General Brigham spinout Aevius launches with $22M",
+      "date": "2026-11-17",
+      "source": "https://www.biospace.com/press-releases/aevius-launches-with-22-million-in-funding-to-make-medicine-computable",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "The spinout announced a $22 million launch focused on making medical data computable."
+    },
+    {
+      "title": "OpenAI releases GPT-6.2 Astra and Sol",
+      "date": "2026-11-17",
+      "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "OpenAI announced new Astra and Sol models in the GPT-6.2 family."
+    },
+    {
+      "title": "Anthropic publishes Claude-assisted results on two theoretical physics problems",
+      "date": "2026-11-17",
+      "source": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Anthropic published results on two theoretical physics problems that involved Claude-assisted research."
+    },
+    {
+      "title": "Apple posts Cupertino engineering lead role for proactive agents",
+      "date": "2026-11-17",
+      "source": "https://jobs.apple.com/en-in/details/200695488-0836/senior-engineering-manager-agentic-ai-proactive?team=SFTWR",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Apple's careers site lists a Cupertino engineering manager role focused on proactive agentic AI. A listing is not a hire."
+    },
+    {
+      "title": "StarSling announces self-improving CI runners",
+      "date": "2026-11-17",
+      "source": "https://news.ycombinator.com/item?id=50536468",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The founders announced a tool that helps teams improve how their CI runners operate."
+    },
+    {
+      "title": "Mistral launches Vibe Desktop for local and cloud coding",
+      "date": "2026-11-17",
+      "source": "https://docs.mistral.ai/resources/release-notes",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Mistral's release notes describe a Vibe desktop app for local and cloud coding."
+    },
+    {
+      "title": "Model ML raises $250M Series B at $1.5B valuation",
+      "date": "2026-11-17",
+      "source": "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Lead investor General Atlantic announced a $250 million round valuing the company at $1.5 billion."
+    },
+    {
+      "title": "Vals AI publishes Vibe Code Bench 1–100 v1.1 results",
+      "date": "2026-11-17",
+      "source": "https://www.vals.ai/benchmarks/vcb-1-100-v1-1",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Vals AI published a new version of its Vibe Code Bench results."
+    },
+    {
+      "title": "Baseten model inference launches in Microsoft Foundry public preview",
+      "date": "2026-11-17",
+      "source": "https://www.baseten.co/blog/baseten-is-now-available-on-microsoft-foundry/",
+      "category": "Compute",
+      "status": "Preview",
+      "summary": "Baseten announced a public preview that brings its model inference to Microsoft Foundry."
+    },
+    {
+      "title": "Tencent releases Hy4 flash open weights",
+      "date": "2026-11-17",
+      "source": "https://github.com/Tencent-Hunyuan/Hy4-flash",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Tencent published the model weights in its official GitHub repository."
+    },
+    {
+      "title": "Defensive AI lab Corma announces $125M Series A",
+      "date": "2026-11-16",
+      "source": "https://www.corma.ai/blog/three-months-in",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Corma announced a $125 million round for its defensive AI work."
+    },
+    {
+      "title": "Google acquires AI scheduling startup Howie",
+      "date": "2026-11-16",
+      "source": "https://www.geekwire.com/2026/google-acquires-seattle-startup-howie-and-its-ai-scheduling-assistant/",
+      "category": "Deals",
+      "status": "Reported",
+      "summary": "GeekWire reported that Google acquired the Seattle startup behind an AI scheduling assistant."
+    },
+    {
+      "title": "BIS announces rule on remote access to advanced US chips",
+      "date": "2026-11-16",
+      "source": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "The Bureau of Industry and Security announced a rule addressing remote access to advanced US AI chips."
+    },
+    {
+      "title": "Applied Compute completes Delegate acquisition",
+      "date": "2026-11-12",
+      "source": "https://appliedcompute.network/company/delegate",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Applied Compute said it completed its acquisition of Delegate."
+    },
+    {
+      "title": "Applied Compute raises $350M and reports $100M revenue run rate",
+      "date": "2026-11-02",
+      "source": "https://www.appliedcompute.com/company/100m-run-rate-fundraise",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company announced a $350 million raise and reported a $100 million revenue run rate."
+    },
+    {
+      "title": "Rohan Varma joins Greptile as Head of Product",
+      "date": "2026-11-18",
+      "source": "https://teapaw.org/TheRohanVarma/status/2123112987523502279",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Varma announced he has joined Greptile as Head of Product after leaving OpenAI, where he worked on Codex."
     }
   ]
 }
