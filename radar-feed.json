@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T11:03:29.960Z",
+  "publishedAt": "2026-11-21T12:56:40.467Z",
   "stories": [
+    {
+      "title": "Lagarde proposes EU first-loss funding for chip plants and data centers",
+      "date": "2026-11-20",
+      "source": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "ECB President Christine Lagarde proposed EU-level public-private partnerships in which public money could absorb initial losses to draw private investment into chip plants and data centers. No spending or program was approved."
+    },
     {
       "title": "Google sets August 2027 date to replace Assistant on home speakers and displays",
       "date": "2026-11-20",
@@ -321,6 +329,14 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "European stocks opened lower after losses in Asia. In early trading the STOXX Europe 600 was down about 1%, with ASML and Infineon falling more. These are not closing prices."
+    },
+    {
+      "title": "House lawmakers seek records on the Megaspeed AI-chip inquiry",
+      "date": "2026-11-19",
+      "source": "https://democrats-foreignaffairs.house.gov/2026/11/meeks-kamlager-dove-demand-answers-from-commerce-on-megaspeed/",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Reps. Gregory Meeks and Sydney Kamlager-Dove asked the Commerce Department for records on its handling of the Megaspeed AI-chip diversion inquiry, with a December 1 response deadline. The letter is an oversight request, not a finding of wrongdoing or a new export rule."
     },
     {
       "title": "Ubisoft establishes Motherbrain as an AI gameplay subsidiary",
