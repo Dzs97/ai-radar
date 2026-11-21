@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T11:02:17.915Z",
+  "publishedAt": "2026-11-21T11:03:29.960Z",
   "stories": [
     {
       "title": "Google sets August 2027 date to replace Assistant on home speakers and displays",
@@ -921,6 +921,14 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
+    },
+    {
+      "title": "Privacy watchdog appointed in Character.AI’s bankruptcy",
+      "date": "2026-11-18",
+      "source": "https://www.ag.state.mn.us/Office/Communications/2026/11/20_CharacterAI.asp",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "The U.S. Trustee appointed a consumer privacy ombudsman to advise the bankruptcy court on proposed sales that could involve Character.AI accounts or chat data. The appointment does not approve a sale or transfer."
     },
     {
       "title": "Edison Scientific hires a former Palantir lead to run forward-deployed engineering",
