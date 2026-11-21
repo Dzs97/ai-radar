@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T15:05:43.495Z",
+  "publishedAt": "2026-11-21T16:59:53.631Z",
   "stories": [
+    {
+      "title": "Sakana AI starts a security research team in Tokyo",
+      "date": "2026-11-20",
+      "source": "https://sakana.ai/security-research-group/",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Sakana AI launched a Tokyo research group focused on defensive AI and the safety of AI systems, led by Akihiro Umegai and CEO David Ha. It is recruiting a senior researcher to help define the group’s agenda."
+    },
+    {
+      "title": "Adam Presson says he has left Meta",
+      "date": "2026-11-20",
+      "source": "https://pushinweight.ai/posts/2123913023303885159/?lang=en",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Presson said November 20 was his last day at Meta. He worked on design tools and infrastructure used by Threads, Muse and Meta AI; he did not announce a next employer."
+    },
+    {
+      "title": "Maxence Lasbordes joins Liquid AI’s post-training team",
+      "date": "2026-11-20",
+      "source": "https://teapaw.org/liquidai",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Lasbordes said he is starting as a Member of Technical Staff on Liquid AI’s post-training team. Liquid AI shared his announcement."
+    },
+    {
+      "title": "Tenobrus announces joining METR’s capabilities team",
+      "date": "2026-11-20",
+      "source": "https://teapawt.net/tenobrus/status/2123893127119593758",
+      "category": "People",
+      "status": "Announced",
+      "summary": "The researcher publicly known as Tenobrus announced joining METR’s capabilities team. They said the recent capability evaluation report was among their first projects."
+    },
+    {
+      "title": "Perplexity posts an SF engineering manager role for agent verticals",
+      "date": "2026-11-20",
+      "source": "https://roleweek.com/job/engineering-manager-agent-verticals-perplexity-san-francisco-bay-area-bb26adc6/",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Perplexity’s public opening is for an SF engineering manager to lead and grow the team building agent products across finance, go-to-market and coding."
+    },
+    {
+      "title": "Perplexity posts a legal sales director role to build an AE team",
+      "date": "2026-11-20",
+      "source": "https://workog.com/jobs/perplexity-regional-sales-director-legal-179dfb70-1190-4e92-9f9a-a63218d36ca4",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Perplexity is recruiting a regional sales director to hire and lead AEs selling to law firms and in-house legal teams. The posting lists SF, Austin and NY."
+    },
+    {
+      "title": "Ampersand lists an SF product engineer opening for AI agents",
+      "date": "2026-11-19",
+      "source": "https://roleweek.com/job/product-engineer-ai-agents-ampersand-san-francisco-bay-area-8186844b/",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Ampersand’s hybrid SF opening covers customer-facing AI agents and the infrastructure that helps keep them reliable in production."
+    },
+    {
+      "title": "Google commits $5M to IIT Kharagpur for AI research and training",
+      "date": "2026-11-21",
+      "source": "https://blog.google/intl/en-in/company-news/supporting-ai-research-and-talent-development-with-iit-kharagpur/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Google announced $5 million to support advanced AI research, technical talent development and tooling at IIT Kharagpur in India. Priority areas include Indic languages, agriculture and education."
+    },
+    {
+      "title": "UK financial regulators propose cyber-resilience guidance and publish AI practices",
+      "date": "2026-11-19",
+      "source": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "UK financial regulators opened consultation on cyber-resilience guidance through February 26, 2027 and separately published defensive practices for AI and quantum risks. The proposal is not a new binding rule."
+    },
+    {
+      "title": "Cloudflare’s Workers AI research team releases two open-weight extraction models",
+      "date": "2026-11-18",
+      "source": "https://blog.cloudflare.com/open-clairic/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Cloudflare’s Workers AI Superintelligence team published open weights for the 27B Clairic and 9B Clairic-flash document-extraction models, both also available on Workers AI."
+    },
     {
       "title": "OpenAI’s prior-review rule for direct model access takes effect",
       "date": "2026-11-20",
@@ -64,7 +144,7 @@
       "source": "https://launcharchive.ai/launches/arcfront-launches-with-naman-bhalla--x_2123848140575182946",
       "category": "Startups",
       "status": "Announced",
-      "summary": "Anshuman Singh and Naman Bhalla publicly launched Arcfront, which turns examples of how experts work into training environments and evaluations for AI labs."
+      "summary": "Anshuman Singh and Naman Bhalla publicly launched Arcfront, which turns examples of how experts work into training environments and evaluations for AI labs. Arcfront says it is hiring domain experts, researchers and engineers in San Francisco and Bengaluru."
     },
     {
       "title": "Buckmaster and Alpöge post an AI-assisted Navier–Stokes proof claim",
