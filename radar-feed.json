@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T05:02:00.689Z",
+  "publishedAt": "2026-11-21T06:57:57.198Z",
   "stories": [
+    {
+      "title": "Arcfront launches to build expert-work training data and AI evaluations",
+      "date": "2026-11-20",
+      "source": "https://launcharchive.ai/launches/arcfront-launches-with-naman-bhalla--x_2123848140575182946",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Anshuman Singh and Naman Bhalla publicly launched Arcfront, which turns examples of how experts work into training environments and evaluations for AI labs."
+    },
+    {
+      "title": "Buckmaster and Alpöge post an AI-assisted Navier–Stokes proof claim",
+      "date": "2026-11-20",
+      "source": "https://github.com/tristanbuckmaster/navier-stokes/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The authors claim finite-time blow-up for the unforced three-dimensional incompressible equations. The public Lean package omits the numerical certificate and its verifying computation; the claim remains unverified."
+    },
+    {
+      "title": "Zscaler details enterprise AI security work with Anthropic and Mistral",
+      "date": "2026-11-20",
+      "source": "https://ir.zscaler.com/node/16796/pdf",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Zscaler announced work with Anthropic and Mistral on enterprise AI security. It described a planned limited preview for part of its Anthropic integration and a Mistral integration aimed at European customers."
+    },
     {
       "title": "Mistral opens its APAC HQ in Singapore and targets 200 regional staff",
       "date": "2026-11-20",
@@ -283,6 +307,22 @@
       "summary": "European stocks opened lower after losses in Asia. In early trading the STOXX Europe 600 was down about 1%, with ASML and Infineon falling more. These are not closing prices."
     },
     {
+      "title": "Ubisoft establishes Motherbrain as an AI gameplay subsidiary",
+      "date": "2026-11-19",
+      "source": "https://www.globenewswire.com/news-release/2026/11/19/3406965/0/en/ubisoft-reports-first-half-2026-27-earnings-figures.html",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Ubisoft said it turned the team behind Teammates into a dedicated subsidiary to build AI tools and technology for gameplay."
+    },
+    {
+      "title": "Reported chip shipment pauses reach some consumer components under U.S. curbs",
+      "date": "2026-11-19",
+      "source": "https://www.trendforce.com/news/2026/11/20/news-tsmc-samsung-reportedly-pause-china-consumer-chip-shipments-under-new-u-s-rules-16nm-orders-affected/",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "The Financial Times reported that TSMC and Samsung paused some shipments to Chinese customers while seeking U.S. licenses, including certain consumer chips. Reuters separately reported that TSMC tightened screening for some advanced orders. The reporting does not establish a blanket consumer-chip ban."
+    },
+    {
       "title": "Microsoft adds performance awards for top Azure staff",
       "date": "2026-11-19",
       "source": "https://thenextweb.com/news/microsoft-azure-pay-for-performance-top-workers-stock",
@@ -379,12 +419,12 @@
       "summary": "Wang publicly said he joined OpenAI to work on recursive self-improvement with Lilian Weng. His announcement did not specify an exact job title."
     },
     {
-      "title": "SpaceX reportedly sells $32B of bonds for AI chip financing",
+      "title": "Apollo and Goldman Sachs price $44B in SpaceX GPU financing",
       "date": "2026-11-19",
-      "source": "https://theedgemalaysia.com/node/826632",
+      "source": "https://www.apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671",
       "category": "Compute",
-      "status": "Reported",
-      "summary": "Bloomberg reported a $32 billion bond sale linked to financing Nvidia chips for SpaceX. It is debt, not an equity raise, and part of a broader chip-financing package."
+      "status": "Announced",
+      "summary": "Apollo and Goldman Sachs said they priced about $44 billion in notes for SpaceX's ground-based GPU buildout on November 20. This is the broader debt package, not an additional $44 billion on top of the earlier reported $32 billion bond sale."
     },
     {
       "title": "Trahan publishes an updated FRONTIER Act outline",
