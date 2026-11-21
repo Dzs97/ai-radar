@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T12:57:13.047Z",
+  "publishedAt": "2026-11-21T15:05:43.495Z",
   "stories": [
+    {
+      "title": "OpenAI’s prior-review rule for direct model access takes effect",
+      "date": "2026-11-20",
+      "source": "https://openai.com/policies/usage-policies/",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "OpenAI’s updated Usage Policies went into effect on November 20, after an October 21 announcement. Services offering direct third-party access to its models, such as routers and gateways, require prior review and approval. Using OpenAI models to power an application’s own features does not by itself require that approval."
+    },
+    {
+      "title": "AWS makes Textract Insights generally available",
+      "date": "2026-11-20",
+      "source": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "AWS made Textract Insights generally available on November 20. The API turns mixed document packets into structured fields defined in natural language and returns confidence scores and page-level evidence for each extracted value."
+    },
+    {
+      "title": "JEDEC previews draft DDR6 memory specifications",
+      "date": "2026-11-18",
+      "source": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-11-18-jedec-previews-next-generation-ddr6-dram-higher-performance-greater-capacity-improved-power-efficiency-and-data-center-class-reliability",
+      "category": "Compute",
+      "status": "Preview",
+      "summary": "JEDEC previewed its in-development DDR6 main-memory standard, targeting an initial 12.8 GT/s for registered DIMMs and a narrower module design for denser server memory. The draft is not a final standard or a hardware launch."
+    },
     {
       "title": "Etsy reportedly plans to revise AI training terms after seller pushback",
       "date": "2026-11-20",
@@ -219,12 +243,12 @@
       "summary": "Trump said US companies could face a tax for building AI data centers abroad. The Associated Press reported that he did not specify a rate, mechanism or timetable; no rule was announced."
     },
     {
-      "title": "Levent Alpöge claims AI-assisted proof of the Generalized Riemann Hypothesis",
+      "title": "Independent checkers verify Alpöge’s Claude-assisted Riemann proof in Lean",
       "date": "2026-11-20",
-      "source": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+      "source": "https://math.mit.edu/~drew/grh/",
       "category": "Models & tools",
-      "status": "Reported",
-      "summary": "Anthropic mathematician Levent Alpöge presented a claimed proof in Lean. Mathematician Terence Tao pointed to ongoing efforts to check it and extract its argument; the result is not independently established."
+      "status": "Published",
+      "summary": "In a November 21 update, MIT mathematician Andrew Sutherland reported that independent checkers accepted Levent Alpöge’s Claude-assisted formal proof and matched its theorem statements. This covers the classical Riemann Hypothesis and the generalized version for Dirichlet L-functions, not a prize decision or broader L-function claims."
     },
     {
       "title": "Hoplite raises $5.5M for cloud coding agents",
