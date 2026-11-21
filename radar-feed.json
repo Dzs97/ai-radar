@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T06:57:57.198Z",
+  "publishedAt": "2026-11-21T09:03:07.763Z",
   "stories": [
+    {
+      "title": "Japan’s Noetra AI project could cost up to ¥800B more, Nikkei reports",
+      "date": "2026-11-20",
+      "source": "https://piqmarkets.com/story/japan-s-noetra-ai-project-costs-may-rise-by-up-to-5bn-nikkei-reports",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "Nikkei reported that higher chip prices and a weaker yen could add up to ¥800 billion (about $5 billion) to Japan’s Noetra sovereign AI initiative. No additional government spending was announced."
+    },
     {
       "title": "Arcfront launches to build expert-work training data and AI evaluations",
       "date": "2026-11-20",
