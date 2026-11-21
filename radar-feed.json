@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T16:59:53.631Z",
+  "publishedAt": "2026-11-21T19:04:25.413Z",
   "stories": [
+    {
+      "title": "Amazon in advanced talks to buy Decart for about $7.5B",
+      "date": "2026-11-18",
+      "source": "https://www.llms.blog/posts/amazon-closes-in-on-decart-at-7-5-billion",
+      "category": "Deals",
+      "status": "Reported",
+      "summary": "The Financial Times reported on Nov 21 that Amazon is in advanced talks to acquire Decart for about $7.5 billion, following Calcalist’s earlier reporting. No deal has been announced."
+    },
+    {
+      "title": "CtrlS signs Bihar MoU for a planned 150 MW AI data center",
+      "date": "2026-11-20",
+      "source": "https://in.marketscreener.com/news/india-s-ctrls-to-invest-over-1-billion-to-build-data-centre-in-bihar-ce785ed3d88aff23",
+      "category": "Compute",
+      "status": "Proposed",
+      "summary": "CtrlS signed a memorandum of understanding with Bihar for a proposed ₹10,000 crore, 150 MW AI data center, advancing an October letter of intent. The capacity is not yet operational."
+    },
+    {
+      "title": "Observe.AI introduces live contact center agent supervision",
+      "date": "2026-11-20",
+      "source": "https://www.observe.ai/blog/introducing-agent-overwatch-real-time-supervision-for-human-and-ai-agents",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Agent Overwatch monitors live contact-center conversations run by human agents and supported AI systems across vendors. It flags issues for supervisors and lets them intervene or route an AI conversation to a human."
+    },
     {
       "title": "Sakana AI starts a security research team in Tokyo",
       "date": "2026-11-20",
