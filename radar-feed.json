@@ -1,14 +1,54 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-20T23:13:51.037Z",
+  "publishedAt": "2026-11-21T00:59:10.189Z",
   "stories": [
+    {
+      "title": "Oracle says its OpenAI infrastructure contract is fully funded",
+      "date": "2026-11-20",
+      "source": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Oracle says its existing financing covers the OpenAI contract without further vendor deals. It also says its Shackelford campus has all permits and Nvidia Vera Rubin rack handovers are on track."
+    },
+    {
+      "title": "House committee chairs urge limits on China-developed open-weight models",
+      "date": "2026-11-20",
+      "source": "https://chinaselectcommittee.house.gov/media/press-releases/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "A joint House report recommends restricting the models in federal systems, federal contracts and high-risk critical infrastructure. It does not enact a ban."
+    },
+    {
+      "title": "KKR’s Helix reportedly in talks for a majority stake in EdgeCore",
+      "date": "2026-11-20",
+      "source": "https://www.llms.blog/posts/kkr-helix-is-in-talks-to-buy-edgecore-at-an-8-to-10-billion-dollar-valuation",
+      "category": "Deals",
+      "status": "Reported",
+      "summary": "Bloomberg reports the talks could value the data center operator at $8B–$10B. No deal is confirmed."
+    },
+    {
+      "title": "Nasdaq Composite closes down 5.28% as tech shares sell off",
+      "date": "2026-11-20",
+      "source": "https://live.euronext.com/en/financial-news/tech-leads-global-stocks-rout-treasury-yields-fall",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "The Nasdaq Composite closed at 22,617.73, down 5.28%. Reuters reported that U.S. chipmaker shares fell 10.7% on the day."
+    },
+    {
+      "title": "Tokyo’s Origin Frame raises a pre-seed for AI character creation",
+      "date": "2026-11-20",
+      "source": "https://prtimes.jp/main/html/rd/p/000000002.000194439.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Z Venture Capital and East Ventures backed the startup’s anime-style 3D character tools. The amount wasn’t disclosed; the company also says it’s recruiting AI engineers."
+    },
     {
       "title": "Databricks reportedly in early funding talks at a $225B valuation",
       "date": "2026-11-20",
-      "source": "https://www.wsj.com/tech/ai/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-e593b1de",
+      "source": "https://www.investing.com/news/stock-market-news/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-wsj-reports-5042898",
       "category": "Funding",
       "status": "Reported",
-      "summary": "The Wall Street Journal reported that Databricks is in early talks to raise several billion dollars at about a $225 billion valuation, up from $190 billion in August. No financing has been announced. The source is paywalled."
+      "summary": "The Wall Street Journal reported that Databricks is in early talks to raise several billion dollars at about a $225 billion valuation, up from $190 billion in August. No financing has been announced."
     },
     {
       "title": "Cognition reportedly in funding talks at a $75B valuation",
