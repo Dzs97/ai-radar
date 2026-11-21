@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T00:59:10.189Z",
+  "publishedAt": "2026-11-21T03:06:46.377Z",
   "stories": [
+    {
+      "title": "SoftBank reportedly explored buying SK Hynix and is no longer pursuing it",
+      "date": "2026-11-20",
+      "source": "https://www.theinformation.com/articles/softbanks-masayoshi-son-explored-1-trillion-moonshot-buyout-sk-hynix",
+      "category": "Deals",
+      "status": "Reported",
+      "summary": "The Information reports that Masayoshi Son explored a potential $1 trillion buyout. SoftBank told the outlet it is no longer actively considering it. No acquisition was announced. The source is paywalled."
+    },
+    {
+      "title": "Rohan Sinha joins Google DeepMind Robotics as a research scientist",
+      "date": "2026-11-19",
+      "source": "https://www.teapawt.org/RohanSinhaSU/status/2123478548757512198",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Sinha announced the move Thursday. His Stanford research focused on making machine-learning systems more reliable for robots."
+    },
+    {
+      "title": "Eclipse Foundation announces Enclave 1.0 for coding agents",
+      "date": "2026-11-19",
+      "source": "https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-eclipse-enclave-10-bringing-security-and-choice",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The open-source runtime lets teams run Claude Code, Codex and OpenCode in isolated environments with controls on what they can access."
+    },
+    {
+      "title": "Persona AI says its welding humanoids are training in South Korea",
+      "date": "2026-11-20",
+      "source": "https://en.sedaily.com/world/2026/11/20/us-robot-maker-sends-welding-humanoids-to-korea-for-training",
+      "category": "Robotics",
+      "status": "Reported",
+      "summary": "Persona AI’s commercial strategy lead told Seoul Economic Daily that the robots are training with welders. The company is targeting a first commercial site by year-end; no deployment was confirmed."
+    },
     {
       "title": "Oracle says its OpenAI infrastructure contract is fully funded",
       "date": "2026-11-20",
