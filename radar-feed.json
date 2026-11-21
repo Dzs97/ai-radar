@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T12:56:40.467Z",
+  "publishedAt": "2026-11-21T12:57:13.047Z",
   "stories": [
+    {
+      "title": "Etsy reportedly plans to revise AI training terms after seller pushback",
+      "date": "2026-11-20",
+      "source": "https://www.pcgamer.com/software/ai/etsy-sellers-are-closing-their-stores-in-response-to-the-platforms-new-ai-training-policy/",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "Etsy told The New York Times it intends to revise forthcoming terms that would let it and partners use seller content to train AI. The December 16 terms were still posted; no revised version was verified."
+    },
     {
       "title": "Lagarde proposes EU first-loss funding for chip plants and data centers",
       "date": "2026-11-20",
