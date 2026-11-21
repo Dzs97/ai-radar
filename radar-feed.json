@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T09:03:07.763Z",
+  "publishedAt": "2026-11-21T11:02:17.915Z",
   "stories": [
+    {
+      "title": "Google sets August 2027 date to replace Assistant on home speakers and displays",
+      "date": "2026-11-20",
+      "source": "https://support.google.com/googlehome/answer/18957422?hl=en",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Google will begin discontinuing Assistant on smart speakers and displays on August 2, 2027, in a rollout that may take several weeks. Owners will need to opt into the free Gemini for Home upgrade to keep using voice features."
+    },
     {
       "title": "Japan’s Noetra AI project could cost up to ¥800B more, Nikkei reports",
       "date": "2026-11-20",
