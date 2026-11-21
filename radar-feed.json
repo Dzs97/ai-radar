@@ -1,30 +1,38 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T03:06:46.377Z",
+  "publishedAt": "2026-11-21T05:02:00.689Z",
   "stories": [
+    {
+      "title": "Mistral opens its APAC HQ in Singapore and targets 200 regional staff",
+      "date": "2026-11-20",
+      "source": "https://thenextweb.com/news/mistral-opens-asia-pacific-headquarters-in-singapore-to-build-sovereign-ai",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Mistral opened its regional HQ and science hub. It aims for 200 people across APAC by 2027, including hires in science, engineering, applied AI and robotics."
+    },
+    {
+      "title": "METR finds frontier models still trail experts on judgment-heavy AI research tasks",
+      "date": "2026-11-20",
+      "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "In METR’s tests, frontier models often matched skilled humans on coding and optimization but fell short when tasks required expert judgment without clear feedback."
+    },
+    {
+      "title": "Mastering Emacs author releases DreamCoder",
+      "date": "2026-11-20",
+      "source": "https://www.masteringemacs.org/article/announcing-dreamcoder",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Mickey Petersen released a browser-based coding IDE that tiles agent chats, code review and terminals side by side."
+    },
     {
       "title": "SoftBank reportedly explored buying SK Hynix and is no longer pursuing it",
       "date": "2026-11-20",
-      "source": "https://www.theinformation.com/articles/softbanks-masayoshi-son-explored-1-trillion-moonshot-buyout-sk-hynix",
+      "source": "https://www.llms.blog/posts/softbanks-son-took-a-1-trillion-sk-hynix-buyout-to-wall-street-then-blinked",
       "category": "Deals",
       "status": "Reported",
-      "summary": "The Information reports that Masayoshi Son explored a potential $1 trillion buyout. SoftBank told the outlet it is no longer actively considering it. No acquisition was announced. The source is paywalled."
-    },
-    {
-      "title": "Rohan Sinha joins Google DeepMind Robotics as a research scientist",
-      "date": "2026-11-19",
-      "source": "https://www.teapawt.org/RohanSinhaSU/status/2123478548757512198",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Sinha announced the move Thursday. His Stanford research focused on making machine-learning systems more reliable for robots."
-    },
-    {
-      "title": "Eclipse Foundation announces Enclave 1.0 for coding agents",
-      "date": "2026-11-19",
-      "source": "https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-eclipse-enclave-10-bringing-security-and-choice",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "The open-source runtime lets teams run Claude Code, Codex and OpenCode in isolated environments with controls on what they can access."
+      "summary": "The Information reports that Masayoshi Son explored a potential $1 trillion buyout. SoftBank told the outlet it is no longer actively considering it. No acquisition was announced."
     },
     {
       "title": "Persona AI says its welding humanoids are training in South Korea",
@@ -163,38 +171,6 @@
       "summary": "Anthropic mathematician Levent Alpöge presented a claimed proof in Lean. Mathematician Terence Tao pointed to ongoing efforts to check it and extract its argument; the result is not independently established."
     },
     {
-      "title": "OpenAI details its Codex-powered Performance Factory",
-      "date": "2026-11-19",
-      "source": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "OpenAI described an internal workflow that uses Codex to investigate ChatGPT performance regressions, propose fixes and check recovery after deployment. It is an engineering write-up, not a new customer product."
-    },
-    {
-      "title": "Tinfoil introduces confidential workspaces for AI agents",
-      "date": "2026-11-19",
-      "source": "https://tinfoil.sh/blog/2026-11-19-introducing-tinfoil-bunkers",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Tinfoil announced Bunkers, persistent confidential environments for AI agents and other customized workflows. The design keeps underlying credentials outside the agent runtime."
-    },
-    {
-      "title": "Codex CLI 0.171.0 enables its terminal workspace by default",
-      "date": "2026-11-19",
-      "source": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The release enables searchable document and image previews and subagent transcripts alongside the conversation. Its model catalog adds GPT-6.2 Sol and Astra, with Sol as the default selection."
-    },
-    {
-      "title": "Neysa brings an AMD MI350X GPU cluster online in Mumbai",
-      "date": "2026-11-18",
-      "source": "https://neysa.ai/press-release/neysa-amd-mi350x-gpu-cluster-india/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Neysa says its Mumbai cluster is operational, offering AMD Instinct MI350X capacity for AI training, fine-tuning and inference. AMD independently confirms its own participation."
-    },
-    {
       "title": "Hoplite raises $5.5M for cloud coding agents",
       "date": "2026-11-20",
       "source": "https://tech.eu/2026/11/20/ai-startup-founded-by-two-irish-yc-alumni-gets-backing-from-the-collison-brothers/",
@@ -305,6 +281,62 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "European stocks opened lower after losses in Asia. In early trading the STOXX Europe 600 was down about 1%, with ASML and Infineon falling more. These are not closing prices."
+    },
+    {
+      "title": "Microsoft adds performance awards for top Azure staff",
+      "date": "2026-11-19",
+      "source": "https://thenextweb.com/news/microsoft-azure-pay-for-performance-top-workers-stock",
+      "category": "People",
+      "status": "Reported",
+      "summary": "Microsoft confirmed additional awards for top performers and clearer feedback. Bloomberg reported that an Azure memo specified extra stock awards and formal manager meetings for lower-rated staff."
+    },
+    {
+      "title": "Databricks opens Genie ZeroOps to public beta",
+      "date": "2026-11-19",
+      "source": "https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "The agent investigates data-pipeline failures and can propose fixes as pull requests. Production code and data changes still require human approval."
+    },
+    {
+      "title": "Rohan Sinha joins Google DeepMind Robotics as a research scientist",
+      "date": "2026-11-19",
+      "source": "https://www.teapawt.org/RohanSinhaSU/status/2123478548757512198",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Sinha announced the move Thursday. His Stanford research focused on making machine-learning systems more reliable for robots."
+    },
+    {
+      "title": "Eclipse Foundation announces Enclave 1.0 for coding agents",
+      "date": "2026-11-19",
+      "source": "https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-eclipse-enclave-10-bringing-security-and-choice",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The open-source runtime lets teams run Claude Code, Codex and OpenCode in isolated environments with controls on what they can access."
+    },
+    {
+      "title": "OpenAI details its Codex-powered Performance Factory",
+      "date": "2026-11-19",
+      "source": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "OpenAI described an internal workflow that uses Codex to investigate ChatGPT performance regressions, propose fixes and check recovery after deployment. It is an engineering write-up, not a new customer product."
+    },
+    {
+      "title": "Tinfoil introduces confidential workspaces for AI agents",
+      "date": "2026-11-19",
+      "source": "https://tinfoil.sh/blog/2026-11-19-introducing-tinfoil-bunkers",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Tinfoil announced Bunkers, persistent confidential environments for AI agents and other customized workflows. The design keeps underlying credentials outside the agent runtime."
+    },
+    {
+      "title": "Codex CLI 0.171.0 enables its terminal workspace by default",
+      "date": "2026-11-19",
+      "source": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The release enables searchable document and image previews and subagent transcripts alongside the conversation. Its model catalog adds GPT-6.2 Sol and Astra, with Sol as the default selection."
     },
     {
       "title": "Ryan Brewer says he is leaving OpenAI to build something new",
@@ -833,6 +865,22 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
+    },
+    {
+      "title": "Edison Scientific hires a former Palantir lead to run forward-deployed engineering",
+      "date": "2026-11-18",
+      "source": "https://www.businesswire.com/news/home/20261118846302/en/Edison-Scientific-Hires-Former-Palantir-Healthcare-Leader-Lewis-Woolfson-as-Head-of-Forward-Deployed-Engineering",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Lewis Woolfson, formerly Palantir’s healthcare lead, will head Edison Scientific’s forward-deployed engineering team and lead its NY office."
+    },
+    {
+      "title": "Neysa brings an AMD MI350X GPU cluster online in Mumbai",
+      "date": "2026-11-18",
+      "source": "https://neysa.ai/press-release/neysa-amd-mi350x-gpu-cluster-india/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Neysa says its Mumbai cluster is operational, offering AMD Instinct MI350X capacity for AI training, fine-tuning and inference. AMD independently confirms its own participation."
     },
     {
       "title": "Nvidia-linked financing initiative reportedly has not deployed capital",
