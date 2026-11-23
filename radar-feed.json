@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-23T19:04:29.371Z",
+  "publishedAt": "2026-11-23T21:04:25.113Z",
   "stories": [
+    {
+      "title": "Senate Banking lists Jensen Huang for a Dec. 3 export-controls hearing",
+      "date": "2026-11-23",
+      "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "The Senate Banking Committee lists Nvidia’s CEO as its witness for a public Dec. 3 hearing on U.S. export controls. The hearing is separate from next week’s closed-door House interviews."
+    },
+    {
+      "title": "CrowdStrike confirms it acquired AI security testing startup Dreadnode",
+      "date": "2026-11-23",
+      "source": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "CrowdStrike’s Nov. 23 results confirm it completed the Dreadnode acquisition it announced Nov. 3. No exact close date was disclosed. CrowdStrike previously said Dreadnode’s team would join its AI security research lab."
+    },
+    {
+      "title": "Levenza makes enterprise personal agents broadly available",
+      "date": "2026-11-23",
+      "source": "https://www.globenewswire.com/de/news-release/2026/11/23/3408386/0/en/levenza-launches-personal-ai-agents-globally-for-the-enterprise.html",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "SF-based Levenza says its personal agents are now generally available to enterprise customers. The voice capability draws on Fluid Inference, which Levenza acquired in September."
+    },
     {
       "title": "Jasper names Alex Rindels CEO",
       "date": "2026-11-23",
@@ -1977,30 +2001,6 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "The founders announced a tool that helps teams improve how their CI runners operate."
-    },
-    {
-      "title": "Mistral launches Vibe Desktop for local and cloud coding",
-      "date": "2026-11-17",
-      "source": "https://docs.mistral.ai/resources/release-notes",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Mistral's release notes describe a Vibe desktop app for local and cloud coding."
-    },
-    {
-      "title": "Model ML raises $250M Series B at $1.5B valuation",
-      "date": "2026-11-17",
-      "source": "https://www.generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Lead investor General Atlantic announced a $250 million round valuing the company at $1.5 billion."
-    },
-    {
-      "title": "Vals AI publishes Vibe Code Bench 1–100 v1.1 results",
-      "date": "2026-11-17",
-      "source": "https://www.vals.ai/benchmarks/vcb-1-100-v1-1",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Vals AI published a new version of its Vibe Code Bench results."
     }
   ]
 }
