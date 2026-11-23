@@ -1,14 +1,214 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-21T19:04:25.413Z",
+  "publishedAt": "2026-11-23T17:07:52.061Z",
   "stories": [
     {
-      "title": "Amazon in advanced talks to buy Decart for about $7.5B",
-      "date": "2026-11-18",
-      "source": "https://www.llms.blog/posts/amazon-closes-in-on-decart-at-7-5-billion",
-      "category": "Deals",
+      "title": "Marlowe launches with $277M for multi-chip AI inference",
+      "date": "2026-11-23",
+      "source": "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Former Microsoft leaders Dan Lewis and Kutta Srinivasan launched Marlowe to build inference infrastructure around multiple chips, starting with AMD and Etched. Accel led the $277 million seed round, and Marlowe says it is hiring across infrastructure and hardware–software co-design."
+    },
+    {
+      "title": "Rene Haas extends Arm CEO deal and adds SoftBank vice chair role",
+      "date": "2026-11-23",
+      "source": "https://newsroom.arm.com/news/arm-ceo-rene-haas-long-term-commitment-to-lead-companys-next-phase-of-growth",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Arm says Haas will remain CEO under an agreement through 2033 and also become SoftBank Group vice chairman on December 1."
+    },
+    {
+      "title": "Z.ai introduces GLM-5.4 with a Loop Transformer for coding",
+      "date": "2026-11-23",
+      "source": "https://z.ai/blog/glm-5.4",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Z.ai introduced a coding model that runs selected layers twice with shared weights. Reported performance claims are the developer’s own."
+    },
+    {
+      "title": "Virginia and Oregon sue over Grok safeguards",
+      "date": "2026-11-23",
+      "source": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "The states filed separate suits alleging inadequate safeguards against nonconsensual sexualized images and misleading safety assurances. The allegations have not been adjudicated."
+    },
+    {
+      "title": "LTN Compute announces an additional Nvidia B300 deployment order in Chennai",
+      "date": "2026-11-23",
+      "source": "https://nse-bse-announcements.s3.ap-south-1.amazonaws.com/lt/PAM_23112026093338_PressRelease23112026.pdf",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Larsen & Toubro announced a multiyear engagement to add Nvidia B300 GPUs at its Chennai data center as part of a planned 10,000-GPU cluster. The customer was not disclosed."
+    },
+    {
+      "title": "Waymo starts temporary Bay Area service pause for severe weather",
+      "date": "2026-11-23",
+      "source": "https://waymo.com/blog/shorts/sfbasevereweather/",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "Waymo announced a Bay Area ride-hailing pause from 4 a.m. Pacific on November 23 due to storms and high tides. It said it would restart gradually as road conditions improve."
+    },
+    {
+      "title": "coprod raises $6M pre-seed for modular robotics hardware",
+      "date": "2026-11-23",
+      "source": "https://tech.eu/2026/11/23/swiss-startup-coprod-raises-6m-to-make-building-robot-hardware-as-simple-as-developing-software/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Founderful and PROTOTYPE led the pre-seed round. The Swiss startup plans to fund a modular component line and a prototyping facility in Lausanne."
+    },
+    {
+      "title": "L&T Technology Services launches SDVault.ai for vehicle engineering",
+      "date": "2026-11-23",
+      "source": "https://nsearchives.nseindia.com/corporate/LTTS_23112026085541_23112026LTTSPRessreleasesd.pdf",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The toolchain combines AI agents and deterministic automation for automotive manufacturers developing and validating software-defined vehicles."
+    },
+    {
+      "title": "Rafael Rafailov says he left Thinking Machines and joined Google DeepMind",
+      "date": "2026-11-22",
+      "source": "https://agihunt.info/en/p/1a20559033136a53dd3a3867a92",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Rafailov says he left Thinking Machines earlier this year after helping build Tinker and joined Google DeepMind a few months before his November announcement. He is working on reinforcement learning scaling for Gemini."
+    },
+    {
+      "title": "OpenAI chief scientist proposes shared limits on frontier training",
+      "date": "2026-11-22",
+      "source": "https://openai.com/index/perplexity-and-intelligence/",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "Jakub Pachocki published historical pretraining loss measurements and proposed shared limits on frontier model training until safety milestones are met. No agreement or regulation was announced."
+    },
+    {
+      "title": "U.S. governors propose federal and state roles for AI oversight",
+      "date": "2026-11-22",
+      "source": "https://www.nga.org/news/press-releases/governors-call-for-ai-action/",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "The governors’ group wants federal oversight of national and international risks during development while preserving state flexibility on consumer protection and deployment. The proposal is not enacted."
+    },
+    {
+      "title": "Ant Group leads $100M Simplexity Robotics pre-Series A",
+      "date": "2026-11-22",
+      "source": "https://www.llms.blog/posts/ant-group-leads-a-100-million-round-for-a-humanoid-startup-16-months-old",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Co-founder Wang Kai told Bloomberg the Chinese humanoid robotics company raised $100 million at a $1.6 billion valuation. Ant Group led the round, and returning investors included Tencent."
+    },
+    {
+      "title": "Imprint describes a week of 115 merged PRs with AI coding",
+      "date": "2026-11-22",
+      "source": "https://lethain.com/passing-100-prs-in-a-week/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Will Larson reported 115 merged pull requests in the week of November 9 and described how the team made verification easier to review. This is one team’s account, not a general productivity benchmark."
+    },
+    {
+      "title": "OpenRouter removes three inference providers after privacy findings",
+      "date": "2026-11-21",
+      "source": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "OpenRouter reported provider-side data processing issues and removed three providers. It withdrew zero-data-retention eligibility from 125 endpoints, including precautionary removals."
+    },
+    {
+      "title": "Together AI discloses exposure of some serverless inference requests",
+      "date": "2026-11-21",
+      "source": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Together AI says an unauthorized party downloaded stored samples of some June and July serverless requests. The company says it is still reviewing the scope."
+    },
+    {
+      "title": "Tasklet posts SF product and AI infrastructure engineering openings",
+      "date": "2026-11-21",
+      "source": "https://tasklet.ai/careers",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Tasklet is advertising full-time, in-person San Francisco engineering openings spanning product and agent infrastructure. These are openings, not announced hires."
+    },
+    {
+      "title": "Financial Times reports AI server suppliers are seeking post-signing price increases",
+      "date": "2026-11-21",
+      "source": "https://www.llms.blog/posts/signed-does-not-mean-sold-ai-server-makers-are-repricing-contracts-months-after-buyers-sign",
+      "category": "Compute",
       "status": "Reported",
-      "summary": "The Financial Times reported on Nov 21 that Amazon is in advanced talks to acquire Decart for about $7.5 billion, following Calcalist’s earlier reporting. No deal has been announced."
+      "summary": "The Financial Times reports that suppliers including Dell, HPE, Lenovo and Supermicro are requesting higher prices on some signed server deals, with increases of up to 45% in some cases."
+    },
+    {
+      "title": "Tesla begins limited supervised FSD v15 rollout",
+      "date": "2026-11-21",
+      "source": "https://www.teslarati.com/tesla-full-self-driving-v15-rollout-begins-full-release-notes-improvements/",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "Tesla began a limited rollout of FSD v15. Driver supervision is still required."
+    },
+    {
+      "title": "Tether adds regression checks for recorded agent runs",
+      "date": "2026-11-21",
+      "source": "https://github.com/chizy7/tether/blob/v0.4.0/CHANGELOG.md",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Tether’s versioned release adds checks for recorded agent tool calls and budgets so teams can replay failures. It does not predict performance on unseen tasks."
+    },
+    {
+      "title": "Sashiko adds optional Linux kernel performance review",
+      "date": "2026-11-20",
+      "source": "https://github.com/sashiko-dev/sashiko/releases/tag/v.0.9.5",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Sashiko 0.9.5 added a specialized review stage for possible performance regressions in Linux kernel patches."
+    },
+    {
+      "title": "Deepgram adds per-request speech services through AWS",
+      "date": "2026-11-20",
+      "source": "https://developers.deepgram.com/changelog/2026/11/20",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Deepgram announced per-request AWS access for speech transcription and synthesis services including Nova-3, Flux and Aura-2."
+    },
+    {
+      "title": "Agibot and Lens Technology put humanoid robots on phone testing lines",
+      "date": "2026-11-20",
+      "source": "https://m.nbd.com.cn/articles/2026-11-20/4653970.html",
+      "category": "Robotics",
+      "status": "Reported",
+      "summary": "National Business Daily reported that dozens of Agibot Genie G2 units were deployed for phone testing with Lens Technology. Sustained throughput was not independently verified."
+    },
+    {
+      "title": "University of California expands ChatGPT and Codex access",
+      "date": "2026-11-19",
+      "source": "https://www.universityofcalifornia.edu/press-room/uc-expands-collaboration-openai-offering-free-access-students-faculty-and-staff-secure",
+      "category": "Markets",
+      "status": "Announced",
+      "summary": "UC announced an optional expanded collaboration that offers students, faculty and staff access to ChatGPT and Codex at no cost to those users."
+    },
+    {
+      "title": "TSMC discloses $500M Anthropic share purchase",
+      "date": "2026-11-19",
+      "source": "https://focustaiwan.tw/business/202611190023",
+      "category": "Funding",
+      "status": "Completed",
+      "summary": "A TSMC subsidiary disclosed a roughly $500 million investment at the Anthropic IPO price. It was part of the previously announced strategic placement, not extra IPO proceeds."
+    },
+    {
+      "title": "Replit tests how multiple coding agents scale on a NumPy task",
+      "date": "2026-11-19",
+      "source": "https://frontier.replit.com/throwing-headcount-at-the-problem/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Replit reports greater throughput with more agents on one time-limited NumPy experiment. The result is specific to that workload and setup."
+    },
+    {
+      "title": "Amazon signs deal for Decart optimization technology and team",
+      "date": "2026-11-18",
+      "source": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "On November 23 Amazon confirmed it signed for the technology behind the Decart Optimization Stack and plans to bring over its three co-founders and AI researchers and engineers. The deal is pending close, and Amazon did not disclose the price."
     },
     {
       "title": "CtrlS signs Bihar MoU for a planned 150 MW AI data center",
@@ -1147,12 +1347,12 @@
       "summary": "Google detailed how the existing Sashiko project reviews Linux kernel patches before human review and uses opt-in publication for maintainers. This is a report on the deployed system, not a new launch."
     },
     {
-      "title": "Sierra reportedly in talks to raise at a $30B valuation",
+      "title": "Sierra announces $1.75B Series F at a $30B valuation",
       "date": "2026-11-18",
-      "source": "https://partners.dealroom.co/news/note/bret-taylor-s-sierra-is-in-talks-to-raise-about-1-5b-at-a-30b-valuation-nearly-doubling-its-may-price",
+      "source": "https://sierra.ai/blog/series-f-30b",
       "category": "Funding",
-      "status": "Reported",
-      "summary": "The Information reports the customer-service AI startup is discussing a round of about $1.5B at a roughly $30B valuation. Sierra has not announced a completed round."
+      "status": "Announced",
+      "summary": "On November 23 Sierra announced that it is raising $1.75 billion in a Series F led by Greenoaks and Lightspeed. It did not say the financing had closed."
     },
     {
       "title": "Singapore plans a sandbox for agent payments and treasury",
