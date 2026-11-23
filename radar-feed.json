@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-23T17:07:52.061Z",
+  "publishedAt": "2026-11-23T17:33:29.562Z",
   "stories": [
+    {
+      "title": "Nvidia reinstates Jensen Huang as president, CEO and board director",
+      "date": "2026-11-22",
+      "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Nvidia announced November 23 that its board unanimously reinstated Jensen Huang as president, CEO and director, effective November 22. Interim CEO Colette Kress continues as CFO, and the separate board investigation is continuing."
+    },
     {
       "title": "Marlowe launches with $277M for multi-chip AI inference",
       "date": "2026-11-23",
