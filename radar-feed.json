@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-23T21:04:25.113Z",
+  "publishedAt": "2026-11-23T23:06:29.051Z",
   "stories": [
+    {
+      "title": "U.S. adds seven entities, including Megaspeed companies, to Entity List",
+      "date": "2026-11-23",
+      "source": "https://public-inspection.federalregister.gov/2026-23999.pdf",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "The Bureau of Industry and Security’s final rule took effect when filed for public inspection at 4:15 p.m. ET on Nov. 23; formal publication is scheduled for Nov. 25. Exports, reexports and in-country transfers of items subject to the EAR to the listed entities require a license, with a presumption of denial."
+    },
+    {
+      "title": "Anthropic posts a model-generated VP ≠ VNP proof claim",
+      "date": "2026-11-23",
+      "source": "https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Anthropic published a model-generated algebraic complexity proof claim and a Lean 4 formalization. It says no human mathematician has checked the proof, and the result would not settle P versus NP."
+    },
+    {
+      "title": "Supertake announces $20 million seed for AI investing tools",
+      "date": "2026-11-23",
+      "source": "https://supertake.com/vision",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Adjacent led Supertake’s $20 million seed round, with participation from Union Square Ventures and Coinbase Ventures. Former Coinbase colleagues Lincoln Murr and John Peterson are co-founders, alongside Michael Mignano."
+    },
     {
       "title": "Senate Banking lists Jensen Huang for a Dec. 3 export-controls hearing",
       "date": "2026-11-23",
@@ -1977,30 +2001,6 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "OpenAI announced new Astra and Sol models in the GPT-6.2 family."
-    },
-    {
-      "title": "Anthropic publishes Claude-assisted results on two theoretical physics problems",
-      "date": "2026-11-17",
-      "source": "https://www.anthropic.com/research/claude-black-hole-physics",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Anthropic published results on two theoretical physics problems that involved Claude-assisted research."
-    },
-    {
-      "title": "Apple posts Cupertino engineering lead role for proactive agents",
-      "date": "2026-11-17",
-      "source": "https://jobs.apple.com/en-in/details/200695488-0836/senior-engineering-manager-agentic-ai-proactive?team=SFTWR",
-      "category": "People",
-      "status": "Opening",
-      "summary": "Apple's careers site lists a Cupertino engineering manager role focused on proactive agentic AI. A listing is not a hire."
-    },
-    {
-      "title": "StarSling announces self-improving CI runners",
-      "date": "2026-11-17",
-      "source": "https://news.ycombinator.com/item?id=50536468",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "The founders announced a tool that helps teams improve how their CI runners operate."
     }
   ]
 }
