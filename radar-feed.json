@@ -1,14 +1,70 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-23T17:33:29.562Z",
+  "publishedAt": "2026-11-23T19:04:29.371Z",
   "stories": [
     {
-      "title": "Nvidia reinstates Jensen Huang as president, CEO and board director",
-      "date": "2026-11-22",
-      "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+      "title": "Jasper names Alex Rindels CEO",
+      "date": "2026-11-23",
+      "source": "https://www.jasper.ai/blog/alex-rindels-as-ceo-to-lead-next-phase-of-applied-ai-for-enterprise-marketing",
       "category": "People",
       "status": "Announced",
-      "summary": "Nvidia announced November 23 that its board unanimously reinstated Jensen Huang as president, CEO and director, effective November 22. Interim CEO Colette Kress continues as CFO, and the separate board investigation is continuing."
+      "summary": "Longtime Jasper executive Alex Rindels succeeds Timothy Young, who steps down November 27. Jasper also promoted Guhan Venguswamy to chief strategy officer and Christian Freitas to chief revenue officer."
+    },
+    {
+      "title": "AWS releases five open-weight Strands Decider v2 models",
+      "date": "2026-11-23",
+      "source": "https://strandsagents.com/blog/introducing-strands-decider-v2/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The Apache-2.0 Gemma 4 variants range from E2B to 31B. They return structured choices with confidence scores instead of generating an answer in prose."
+    },
+    {
+      "title": "Applied Digital signs 150 MW AI data-center lease",
+      "date": "2026-11-23",
+      "source": "https://www.globenewswire.com/news-release/2026/11/23/3408272/0/en/applied-digital-secures-new-150-mw-18-year-lease-with-tier-one-investment-grade-hyperscaler-bringing-contracted-base-term-revenue-above-41-billion.html",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Applied Digital says the 18-year lease with an unnamed hyperscaler represents about $5.4B in base-term contracted revenue. The capacity is not online today."
+    },
+    {
+      "title": "Microsoft AI describes Rocket, its reinforcement-learning system",
+      "date": "2026-11-23",
+      "source": "https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Microsoft AI describes how its training framework and an adapted SGLang inference engine support long-running reinforcement learning. The post is a technical disclosure, not a model release."
+    },
+    {
+      "title": "Matillion appoints Mike Boyarski as CMO",
+      "date": "2026-11-23",
+      "source": "https://www.prnewswire.com/news-releases/matillion-appoints-mike-boyarski-as-chief-marketing-officer-302948390.html",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Matillion appointed Mike Boyarski to lead its marketing as it positions itself around AI data engineering."
+    },
+    {
+      "title": "UN chief calls for shared AI safety evaluations at Bridgetown summit",
+      "date": "2026-11-23",
+      "source": "https://www.un.org/sg/en/content/sg/statements/2026-11-23/secretary-generals-remarks-the-bridgetown-special-summit-ai-safety-delivered",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "António Guterres called for comparable national evaluations, sharing lessons from serious incidents and independent oversight of a multilateral framework. This was a proposal in his opening remarks, not an adopted rule."
+    },
+    {
+      "title": "Embo launches with $110M for robot world models",
+      "date": "2026-11-23",
+      "source": "https://embo.com/introducing-embo",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Former Google DeepMind researcher Danijar Hafner and Wilson Yan are building world models for humanoid robots. Andreessen Horowitz led the seed; Embo lists research, infrastructure and hardware openings in SF."
+    },
+    {
+      "title": "Embo posts SF research, infrastructure and hardware openings",
+      "date": "2026-11-23",
+      "source": "https://embo.com/careers",
+      "category": "People",
+      "status": "Opening",
+      "summary": "At its launch, Embo lists SF openings in reinforcement learning, pretraining, data, evals, infrastructure, applications and hardware. The company says these are office-based roles."
     },
     {
       "title": "Marlowe launches with $277M for multi-chip AI inference",
@@ -75,6 +131,22 @@
       "summary": "The toolchain combines AI agents and deterministic automation for automotive manufacturers developing and validating software-defined vehicles."
     },
     {
+      "title": "Andy Arditi joins Thinking Machines Lab’s safety team",
+      "date": "2026-11-22",
+      "source": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Arditi says he recently joined to work on model safety and alignment. He did not give an exact start date."
+    },
+    {
+      "title": "Nvidia reinstates Jensen Huang as president, CEO and board director",
+      "date": "2026-11-22",
+      "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Nvidia announced November 23 that its board unanimously reinstated Jensen Huang as president, CEO and director, effective November 22. Interim CEO Colette Kress continues as CFO, and the separate board investigation is continuing."
+    },
+    {
       "title": "Rafael Rafailov says he left Thinking Machines and joined Google DeepMind",
       "date": "2026-11-22",
       "source": "https://agihunt.info/en/p/1a20559033136a53dd3a3867a92",
@@ -113,6 +185,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Will Larson reported 115 merged pull requests in the week of November 9 and described how the team made verification easier to review. This is one team’s account, not a general productivity benchmark."
+    },
+    {
+      "title": "Alex Price joins Cognition and describes its SF onboarding",
+      "date": "2026-11-21",
+      "source": "https://x.com/AlexPriceAI/status/2124266492896129368",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Price said he joined Cognition and attended a new-hire week in SF with about 25 new teammates from multiple countries. The headcount is Price’s account, not a company total."
     },
     {
       "title": "OpenRouter removes three inference providers after privacy findings",
@@ -163,6 +243,14 @@
       "summary": "Tether’s versioned release adds checks for recorded agent tool calls and budgets so teams can replay failures. It does not predict performance on unseen tasks."
     },
     {
+      "title": "Google commits $5M to IIT Kharagpur for AI research and training",
+      "date": "2026-11-21",
+      "source": "https://blog.google/intl/en-in/company-news/supporting-ai-research-and-talent-development-with-iit-kharagpur/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Google announced $5 million to support advanced AI research, technical talent development and tooling at IIT Kharagpur in India. Priority areas include Indic languages, agriculture and education."
+    },
+    {
       "title": "Sashiko adds optional Linux kernel performance review",
       "date": "2026-11-20",
       "source": "https://github.com/sashiko-dev/sashiko/releases/tag/v.0.9.5",
@@ -185,38 +273,6 @@
       "category": "Robotics",
       "status": "Reported",
       "summary": "National Business Daily reported that dozens of Agibot Genie G2 units were deployed for phone testing with Lens Technology. Sustained throughput was not independently verified."
-    },
-    {
-      "title": "University of California expands ChatGPT and Codex access",
-      "date": "2026-11-19",
-      "source": "https://www.universityofcalifornia.edu/press-room/uc-expands-collaboration-openai-offering-free-access-students-faculty-and-staff-secure",
-      "category": "Markets",
-      "status": "Announced",
-      "summary": "UC announced an optional expanded collaboration that offers students, faculty and staff access to ChatGPT and Codex at no cost to those users."
-    },
-    {
-      "title": "TSMC discloses $500M Anthropic share purchase",
-      "date": "2026-11-19",
-      "source": "https://focustaiwan.tw/business/202611190023",
-      "category": "Funding",
-      "status": "Completed",
-      "summary": "A TSMC subsidiary disclosed a roughly $500 million investment at the Anthropic IPO price. It was part of the previously announced strategic placement, not extra IPO proceeds."
-    },
-    {
-      "title": "Replit tests how multiple coding agents scale on a NumPy task",
-      "date": "2026-11-19",
-      "source": "https://frontier.replit.com/throwing-headcount-at-the-problem/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Replit reports greater throughput with more agents on one time-limited NumPy experiment. The result is specific to that workload and setup."
-    },
-    {
-      "title": "Amazon signs deal for Decart optimization technology and team",
-      "date": "2026-11-18",
-      "source": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "On November 23 Amazon confirmed it signed for the technology behind the Decart Optimization Stack and plans to bring over its three co-founders and AI researchers and engineers. The deal is pending close, and Amazon did not disclose the price."
     },
     {
       "title": "CtrlS signs Bihar MoU for a planned 150 MW AI data center",
@@ -283,38 +339,6 @@
       "summary": "Perplexity is recruiting a regional sales director to hire and lead AEs selling to law firms and in-house legal teams. The posting lists SF, Austin and NY."
     },
     {
-      "title": "Ampersand lists an SF product engineer opening for AI agents",
-      "date": "2026-11-19",
-      "source": "https://roleweek.com/job/product-engineer-ai-agents-ampersand-san-francisco-bay-area-8186844b/",
-      "category": "People",
-      "status": "Opening",
-      "summary": "Ampersand’s hybrid SF opening covers customer-facing AI agents and the infrastructure that helps keep them reliable in production."
-    },
-    {
-      "title": "Google commits $5M to IIT Kharagpur for AI research and training",
-      "date": "2026-11-21",
-      "source": "https://blog.google/intl/en-in/company-news/supporting-ai-research-and-talent-development-with-iit-kharagpur/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Google announced $5 million to support advanced AI research, technical talent development and tooling at IIT Kharagpur in India. Priority areas include Indic languages, agriculture and education."
-    },
-    {
-      "title": "UK financial regulators propose cyber-resilience guidance and publish AI practices",
-      "date": "2026-11-19",
-      "source": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "UK financial regulators opened consultation on cyber-resilience guidance through February 26, 2027 and separately published defensive practices for AI and quantum risks. The proposal is not a new binding rule."
-    },
-    {
-      "title": "Cloudflare’s Workers AI research team releases two open-weight extraction models",
-      "date": "2026-11-18",
-      "source": "https://blog.cloudflare.com/open-clairic/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Cloudflare’s Workers AI Superintelligence team published open weights for the 27B Clairic and 9B Clairic-flash document-extraction models, both also available on Workers AI."
-    },
-    {
       "title": "OpenAI’s prior-review rule for direct model access takes effect",
       "date": "2026-11-20",
       "source": "https://openai.com/policies/usage-policies/",
@@ -329,14 +353,6 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "AWS made Textract Insights generally available on November 20. The API turns mixed document packets into structured fields defined in natural language and returns confidence scores and page-level evidence for each extracted value."
-    },
-    {
-      "title": "JEDEC previews draft DDR6 memory specifications",
-      "date": "2026-11-18",
-      "source": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-11-18-jedec-previews-next-generation-ddr6-dram-higher-performance-greater-capacity-improved-power-efficiency-and-data-center-class-reliability",
-      "category": "Compute",
-      "status": "Preview",
-      "summary": "JEDEC previewed its in-development DDR6 main-memory standard, targeting an initial 12.8 GT/s for registered DIMMs and a narrower module design for denser server memory. The draft is not a final standard or a hardware launch."
     },
     {
       "title": "Etsy reportedly plans to revise AI training terms after seller pushback",
@@ -491,12 +507,12 @@
       "summary": "Bloomberg reported that the maker of Devin is considering raising $2 billion or more at about a $75 billion valuation. Talks are ongoing and the terms could change."
     },
     {
-      "title": "CrowdStrike reportedly in talks to acquire Zscaler",
+      "title": "CrowdStrike signs $43.9B all-stock deal for Zscaler",
       "date": "2026-11-20",
-      "source": "https://www.streetinsider.com/Reuters/CrowdStrike%2Bin%2Btalks%2Bto%2Bacquire%2BZscaler%2C%2Bsources%2Bsay/27382225.html",
+      "source": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero/",
       "category": "Deals",
-      "status": "Reported",
-      "summary": "Reuters reported that CrowdStrike is in talks to acquire Zscaler. No agreement or purchase price has been announced, and the talks could end without a deal."
+      "status": "Announced",
+      "summary": "The companies announced a definitive agreement November 23. The deal still needs approvals, and Zscaler founder Jay Chaudhry is set to continue leading its business after closing."
     },
     {
       "title": "Nvidia closes down 14.01% after report on SEC accounting probe",
@@ -673,6 +689,46 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "European stocks opened lower after losses in Asia. In early trading the STOXX Europe 600 was down about 1%, with ASML and Infineon falling more. These are not closing prices."
+    },
+    {
+      "title": "University of California expands ChatGPT and Codex access",
+      "date": "2026-11-19",
+      "source": "https://www.universityofcalifornia.edu/press-room/uc-expands-collaboration-openai-offering-free-access-students-faculty-and-staff-secure",
+      "category": "Markets",
+      "status": "Announced",
+      "summary": "UC announced an optional expanded collaboration that offers students, faculty and staff access to ChatGPT and Codex at no cost to those users."
+    },
+    {
+      "title": "TSMC discloses $500M Anthropic share purchase",
+      "date": "2026-11-19",
+      "source": "https://focustaiwan.tw/business/202611190023",
+      "category": "Funding",
+      "status": "Completed",
+      "summary": "A TSMC subsidiary disclosed a roughly $500 million investment at the Anthropic IPO price. It was part of the previously announced strategic placement, not extra IPO proceeds."
+    },
+    {
+      "title": "Replit tests how multiple coding agents scale on a NumPy task",
+      "date": "2026-11-19",
+      "source": "https://frontier.replit.com/throwing-headcount-at-the-problem/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Replit reports greater throughput with more agents on one time-limited NumPy experiment. The result is specific to that workload and setup."
+    },
+    {
+      "title": "Ampersand lists an SF product engineer opening for AI agents",
+      "date": "2026-11-19",
+      "source": "https://roleweek.com/job/product-engineer-ai-agents-ampersand-san-francisco-bay-area-8186844b/",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Ampersand’s hybrid SF opening covers customer-facing AI agents and the infrastructure that helps keep them reliable in production."
+    },
+    {
+      "title": "UK financial regulators propose cyber-resilience guidance and publish AI practices",
+      "date": "2026-11-19",
+      "source": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "UK financial regulators opened consultation on cyber-resilience guidance through February 26, 2027 and separately published defensive practices for AI and quantum risks. The proposal is not a new binding rule."
     },
     {
       "title": "House lawmakers seek records on the Megaspeed AI-chip inquiry",
@@ -1281,6 +1337,30 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
+    },
+    {
+      "title": "Amazon signs deal for Decart optimization technology and team",
+      "date": "2026-11-18",
+      "source": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "On November 23 Amazon confirmed it signed for the technology behind the Decart Optimization Stack and plans to bring over its three co-founders and AI researchers and engineers. The deal is pending close, and Amazon did not disclose the price."
+    },
+    {
+      "title": "Cloudflare’s Workers AI research team releases two open-weight extraction models",
+      "date": "2026-11-18",
+      "source": "https://blog.cloudflare.com/open-clairic/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Cloudflare’s Workers AI Superintelligence team published open weights for the 27B Clairic and 9B Clairic-flash document-extraction models, both also available on Workers AI."
+    },
+    {
+      "title": "JEDEC previews draft DDR6 memory specifications",
+      "date": "2026-11-18",
+      "source": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-11-18-jedec-previews-next-generation-ddr6-dram-higher-performance-greater-capacity-improved-power-efficiency-and-data-center-class-reliability",
+      "category": "Compute",
+      "status": "Preview",
+      "summary": "JEDEC previewed its in-development DDR6 main-memory standard, targeting an initial 12.8 GT/s for registered DIMMs and a narrower module design for denser server memory. The draft is not a final standard or a hardware launch."
     },
     {
       "title": "Privacy watchdog appointed in Character.AI’s bankruptcy",
@@ -1921,86 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Vals AI published a new version of its Vibe Code Bench results."
-    },
-    {
-      "title": "Baseten model inference launches in Microsoft Foundry public preview",
-      "date": "2026-11-17",
-      "source": "https://www.baseten.co/blog/baseten-is-now-available-on-microsoft-foundry/",
-      "category": "Compute",
-      "status": "Preview",
-      "summary": "Baseten announced a public preview that brings its model inference to Microsoft Foundry."
-    },
-    {
-      "title": "Tencent releases Hy4 flash open weights",
-      "date": "2026-11-17",
-      "source": "https://github.com/Tencent-Hunyuan/Hy4-flash",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Tencent published the model weights in its official GitHub repository."
-    },
-    {
-      "title": "Jasjeet Sekhon moves from Google DeepMind to Anthropic",
-      "date": "2026-11-16",
-      "source": "https://www.explainx.ai/blog/jasjeet-sekhon-anthropic-claude-epistemic-rigor-november-2026",
-      "category": "People",
-      "status": "Reported",
-      "summary": "The Information reported the move; the former DeepMind chief strategy officer said he will work on how Claude handles knowledge and uncertainty."
-    },
-    {
-      "title": "Traces team joins Vercel",
-      "date": "2026-11-16",
-      "source": "https://traces.com/blog/traces-vercel",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Traces said its team is joining Vercel."
-    },
-    {
-      "title": "Defensive AI lab Corma announces $125M Series A",
-      "date": "2026-11-16",
-      "source": "https://www.corma.ai/blog/three-months-in",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Corma announced a $125 million round for its defensive AI work."
-    },
-    {
-      "title": "Google acquires AI scheduling startup Howie",
-      "date": "2026-11-16",
-      "source": "https://www.geekwire.com/2026/google-acquires-seattle-startup-howie-and-its-ai-scheduling-assistant/",
-      "category": "Deals",
-      "status": "Reported",
-      "summary": "GeekWire reported that Google acquired the Seattle startup behind an AI scheduling assistant."
-    },
-    {
-      "title": "BIS announces rule on remote access to advanced US chips",
-      "date": "2026-11-16",
-      "source": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "The Bureau of Industry and Security announced a rule addressing remote access to advanced US AI chips."
-    },
-    {
-      "title": "Applied Compute completes Delegate acquisition",
-      "date": "2026-11-12",
-      "source": "https://appliedcompute.network/company/delegate",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "Applied Compute said it completed its acquisition of Delegate."
-    },
-    {
-      "title": "NVIDIA names Colette Kress interim CEO after Jensen Huang resigns",
-      "date": "2026-11-11",
-      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
-      "category": "People",
-      "status": "Announced",
-      "summary": "NVIDIA’s filing says CFO Colette Kress will serve as interim CEO while the board searches for a successor."
-    },
-    {
-      "title": "Applied Compute raises $350M and reports $100M revenue run rate",
-      "date": "2026-11-02",
-      "source": "https://www.appliedcompute.com/company/100m-run-rate-fundraise",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company announced a $350 million raise and reported a $100 million revenue run rate."
     }
   ]
 }
