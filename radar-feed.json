@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T01:03:40.876Z",
+  "publishedAt": "2026-11-24T03:03:06.160Z",
   "stories": [
+    {
+      "title": "New court filing adds allegations in OpenAI office-recording case",
+      "date": "2026-11-23",
+      "source": "https://fourweekmba.com/ai-us-says-ex-openai-engineer-likely-took-trade-secrets-via-bug/",
+      "category": "Security",
+      "status": "Reported",
+      "summary": "Bloomberg and The New York Times reported that prosecutors say recordings recovered from a former OpenAI engineer may contain confidential material. He pleaded not guilty to the interception charge; the reports do not establish that he shared the recordings."
+    },
+    {
+      "title": "Anthropic opens Enterprise Frontier Safeguards to public beta",
+      "date": "2026-11-23",
+      "source": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "category": "Security",
+      "status": "Preview",
+      "summary": "Eligible enterprise customers keep prompts and responses in storage they control while automated monitoring checks for misuse across requests. Anthropic says it does not retain those prompts or responses."
+    },
     {
       "title": "Anthropic launches Claude Ship for GitHub pull requests",
       "date": "2026-11-23",
@@ -1985,22 +2001,6 @@
       "category": "Deals",
       "status": "Completed",
       "summary": "AMD said it completed the acquisition to expand its AI inference work."
-    },
-    {
-      "title": "Remanence raises $30M seed for customer-owned specialized models",
-      "date": "2026-11-17",
-      "source": "https://firstmark.com/story/intelligence-that-compounds-why-we-co-led-remanences-30m-seed/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company announced financing for specialized models customers can own."
-    },
-    {
-      "title": "Microsoft unveils seven in-house AI models at Ignite",
-      "date": "2026-11-17",
-      "source": "https://microsoft.ai/news/microsoft-ignite-2026/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Microsoft announced seven models from its own AI teams at Ignite."
     }
   ]
 }
