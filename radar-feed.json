@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T21:03:36.387Z",
+  "publishedAt": "2026-11-24T23:03:15.361Z",
   "stories": [
+    {
+      "title": "Dell reports a $132.3B AI backlog and $60.2B in orders",
+      "date": "2026-11-24",
+      "source": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Dell says it ended its fiscal third quarter with a $132.3 billion AI backlog after booking $60.2 billion of AI orders. The backlog is not recognized revenue."
+    },
+    {
+      "title": "PrismML releases its 5.9 GB Bonsai 2.5 coding model",
+      "date": "2026-11-24",
+      "source": "https://prismml.com/news/bonsai-2-5-27b",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "PrismML released a 27B model for local coding and tool use that retains its predecessor’s 5.9 GB model footprint. The company reports 75.6 on SWE-bench Verified, up from 60.8 for Bonsai 2."
+    },
+    {
+      "title": "TSMC seeks incentives for a proposed $22.6B Texas chip fab",
+      "date": "2026-11-23",
+      "source": "https://assets.comptroller.texas.gov/open-data/jeti/J0055/J0055-tsmcarizona-collegestation-app.pdf",
+      "category": "Compute",
+      "status": "Proposed",
+      "summary": "TSMC’s Texas tax-incentive application describes a proposed advanced-chip campus in Brazos County with $22.6 billion in projected investment. Texas is not selected; Arizona remains an alternative."
+    },
     {
       "title": "Esuna Labs tests AI agents on production circuit-board layouts",
       "date": "2026-11-24",
@@ -1977,30 +2001,6 @@
       "category": "Security",
       "status": "Announced",
       "summary": "The startup announced seed funding for its AI security engineering work."
-    },
-    {
-      "title": "Disseqt AI raises $8M for enterprise agent assurance",
-      "date": "2026-11-18",
-      "source": "https://greshamhouseventures.com/disseqt-ai-raises-8mn-to-build-the-ai-governance-and-assurance-layer-for-enterprise-ai-agents-and-workflows-in-a-round-led-by-gresham-house-ventures/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Gresham House Ventures led the round for the company's enterprise agent governance and assurance platform."
-    },
-    {
-      "title": "each::labs raises $7M seed",
-      "date": "2026-11-18",
-      "source": "https://www.eachlabs.ai/blog/each-labs-raises-7m-seed",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The team announced seed funding for its AI workflow and model infrastructure."
-    },
-    {
-      "title": "Linq raises $90M for agent communications infrastructure",
-      "date": "2026-11-18",
-      "source": "https://www.prnewswire.com/news-releases/linq-raises-90-million-in-new-funding-led-by-andreessen-horowitz-to-build-the-infrastructure-platform-for-ai-agents-302944728.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The round led by Andreessen Horowitz funds infrastructure for agents to communicate over messaging channels."
     }
   ]
 }
