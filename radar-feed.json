@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T15:03:37.372Z",
+  "publishedAt": "2026-11-24T17:04:43.240Z",
   "stories": [
+    {
+      "title": "AidenAI raises $32M for enterprise AI deployment",
+      "date": "2026-11-24",
+      "source": "https://www.prnewswire.com/news-releases/aidenai-raises-32m-series-a-from-a91-partners-to-build-and-deploy-ai-at-enterprise-scale-302949458.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "AidenAI announced a $32 million Series A led by A91 Partners and said it plans to build a team of more than 1,000 AI engineers through its academy in Princeton and Hyderabad. That is a team-building target, not a count of open roles."
+    },
+    {
+      "title": "TIDAL will remove fully AI-generated music",
+      "date": "2026-11-24",
+      "source": "https://ra.co/news/86467",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "TIDAL said it will begin removing wholly AI-generated tracks on December 9, extending a June policy that labeled and demonetized them. This does not announce a ban on all AI-assisted music."
+    },
     {
       "title": "Zipher raises $45M Series A for agent-run data infrastructure",
       "date": "2026-11-24",
@@ -161,6 +177,30 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
+    },
+    {
+      "title": "Yuxiong He joins Liquid AI as VP of Engineering",
+      "date": "2026-11-23",
+      "source": "https://de.linkedin.com/company/liquid-ai-inc",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Liquid AI says former Snowflake AI research leader and DeepSpeed co-founder Yuxiong He joined as VP of Engineering. She will lead expansion of engineering across foundation models and AI systems for on-device deployment."
+    },
+    {
+      "title": "OpenAI posts early Mid-Market Applied AI Engineering role",
+      "date": "2026-11-23",
+      "source": "https://openai.com/careers/applied-ai-engineer-mid-market-enterprise-san-francisco-2/",
+      "category": "People",
+      "status": "Opening",
+      "summary": "OpenAI posted an Applied AI Engineer opening as an early hire for a new mid-market enterprise segment. The description lists hybrid roles in San Francisco or New York and describes hands-on customer deployments."
+    },
+    {
+      "title": "Anthropic posts SF role for model behavior and evals",
+      "date": "2026-11-23",
+      "source": "https://www.anthropic.com/careers/jobs?office=4006509008",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Anthropic lists a San Francisco software engineering opening for model behavior, product eval infrastructure and harness improvements, with a $320,000–$485,000 salary range."
     },
     {
       "title": "UK AISI finds synthetic tests can overstate AI monitor reliability",
@@ -1961,46 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "The finance software company announced a $280 million round at a $2 billion valuation."
-    },
-    {
-      "title": "BrightAI announces $97M investment",
-      "date": "2026-11-18",
-      "source": "https://www.businesswire.com/news/home/20261118838405/en/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company said it raised $97 million in investment."
-    },
-    {
-      "title": "OpenAI reports progress on agents completing internal research tasks",
-      "date": "2026-11-18",
-      "source": "https://openai.com/index/research-acceleration-jagged-frontier/",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "OpenAI published internal research-task evaluations that examine where agents can speed up research."
-    },
-    {
-      "title": "GitHub CLI previews waiting for pull-request events without polling",
-      "date": "2026-11-18",
-      "source": "https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli/",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "The CLI preview lets developers wait for pull request events without repeatedly polling."
-    },
-    {
-      "title": "OpenAI describes its safeguards across the frontier model lifecycle",
-      "date": "2026-11-18",
-      "source": "https://openai.com/index/managing-frontier-ai-risk/",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "OpenAI outlined how it evaluates and manages risk across frontier model development and deployment."
-    },
-    {
-      "title": "Boltz raises $110M Series A",
-      "date": "2026-11-18",
-      "source": "https://www.boltz.com/series-a",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Boltz announced a $110 million round to develop AI tools for biology and drug discovery."
     }
   ]
 }
