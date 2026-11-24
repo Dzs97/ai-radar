@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T13:03:48.815Z",
+  "publishedAt": "2026-11-24T15:03:37.372Z",
   "stories": [
+    {
+      "title": "Zipher raises $45M Series A for agent-run data infrastructure",
+      "date": "2026-11-24",
+      "source": "https://www.calcalistech.com/ctechnews/article/bkreuwq1xg",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Zipher disclosed $53 million across its seed and Series A, including a $45 million Series A reported by Calcalist. Its software allocates cloud resources for enterprise data workloads, and the funding supports R&D and U.S. enterprise sales."
+    },
+    {
+      "title": "Nuro, Lucid and Uber start driverless testing on Bay Area roads",
+      "date": "2026-11-24",
+      "source": "https://www.nuro.ai/blog/nuro-lucid-uber-begin-driverless-testing-on-public-roads",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "Nuro, Lucid and Uber announced fully driverless testing in four South Bay cities. Employee rides are next and public service is targeted for Q1 2027; the service has not launched."
+    },
+    {
+      "title": "Anthropic trades below its $83 IPO price",
+      "date": "2026-11-24",
+      "source": "https://www.investing.com/news/economy-news/anthropic-breaks-below-83-ipo-price-as-debut-rally-unravels-5047654",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Anthropic fell below its $83 initial public offering price in Tuesday premarket trading, days after its Nasdaq debut. That was an intraday move, not a closing price."
+    },
+    {
+      "title": "Cloudera announces sovereign AI offering with integrated Mistral models",
+      "date": "2026-11-24",
+      "source": "https://www.cloudera.com/about/news-and-blogs/press-releases/2026-11-24-cloudera-launches-digital-sovereignty-solution-that-gives-enterprises-control-of-data-and-ai-across-the-entire-lifecycle.html",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Cloudera announced a digital sovereignty offering that integrates Mistral open-weight models and Mistral Forge across sovereign clouds, private data centers and air-gapped environments. It builds on the September partnership, rather than announcing a new partnership."
+    },
+    {
+      "title": "Arken Labs launches Move for infrastructure permitting",
+      "date": "2026-11-24",
+      "source": "https://arkenlabs.de/en",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Berlin startup Arken Labs launched Move to help infrastructure operators review project documentation and prepare permitting work. The launch was previewed by Handelsblatt the previous day."
+    },
+    {
+      "title": "Leash Biosciences announces $11M for scientific AI data",
+      "date": "2026-11-24",
+      "source": "https://directoriosonline.marketminute.com/article/bizwire-2026-11-24-leash-biosciences-raises-11m-to-build-training-environments-for-scientific-ai",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Leash Biosciences announced $11 million in financing co-led by Innovation Endeavors and Insight Partners to expand experimental data and evaluation resources for scientific AI."
+    },
     {
       "title": "AOI discloses $2.2B in minimum hyperscaler optics purchases",
       "date": "2026-11-24",
@@ -979,6 +1027,14 @@
       "summary": "European stocks opened lower after losses in Asia. In early trading the STOXX Europe 600 was down about 1%, with ASML and Infineon falling more. These are not closing prices."
     },
     {
+      "title": "LiveChain confirms acquisition of Humanyze workforce analytics assets",
+      "date": "2026-11-19",
+      "source": "https://directoriosonline.marketminute.com/article/bizwire-2026-11-24-livechain-completes-acquisition-of-mit-originated-humanyze-assets-positioning-it-for-the-next-frontier-of-enterprise-ai",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "LiveChain disclosed that its acquisition of Humanyze workforce intelligence assets closed November 19. The transaction involved business assets, and the company did not announce a new AI product."
+    },
+    {
       "title": "University of California expands ChatGPT and Codex access",
       "date": "2026-11-19",
       "source": "https://www.universityofcalifornia.edu/press-room/uc-expands-collaboration-openai-offering-free-access-students-faculty-and-staff-secure",
@@ -1945,62 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Boltz announced a $110 million round to develop AI tools for biology and drug discovery."
-    },
-    {
-      "title": "Palo Alto Networks agrees to acquire Applied Compute for $4.5B",
-      "date": "2026-11-18",
-      "source": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
-      "category": "Deals",
-      "status": "Proposed",
-      "summary": "The companies announced a definitive agreement valued at $4.5 billion; that announcement is not a close."
-    },
-    {
-      "title": "Endeem raises $2.5M pre-seed and exits stealth",
-      "date": "2026-11-18",
-      "source": "https://www.betaboom.com/magazine/article/endeem-pre-seed-ai-agent-security",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Beta Boom announced the startup's pre-seed financing and emergence from stealth."
-    },
-    {
-      "title": "Bajaj Finserv invests in Soket AI",
-      "date": "2026-11-18",
-      "source": "https://www.aboutbajajfinserv.com/bfsl/financial-results/press-release/fy-2026-27/Bajaj_Finserv_Intelligence_invests_in_Soket_AI",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Bajaj Finserv disclosed an investment in the Indian AI startup."
-    },
-    {
-      "title": "Google opens Stitch Loop waitlist",
-      "date": "2026-11-18",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Google opened a waitlist for Stitch Loop, a design experiment from Google Labs."
-    },
-    {
-      "title": "Maritime announces a managed cloud for production AI agents",
-      "date": "2026-11-18",
-      "source": "https://news.ycombinator.com/item?id=50549188",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "Maritime's founders announced a managed cloud for running agents in production."
-    },
-    {
-      "title": "Unsiloed AI raises $7.5M seed",
-      "date": "2026-11-18",
-      "source": "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company is building tooling to make complex business documents usable by AI agents."
-    },
-    {
-      "title": "Google DeepMind launches Gemini 4 Neon",
-      "date": "2026-11-18",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Google announced Gemini 4 Neon as part of its model lineup."
     }
   ]
 }
