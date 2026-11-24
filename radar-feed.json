@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T03:03:06.160Z",
+  "publishedAt": "2026-11-24T05:02:24.310Z",
   "stories": [
+    {
+      "title": "Asian chip stocks rally after Nvidia CEO reinstatement",
+      "date": "2026-11-24",
+      "source": "https://apnews.com/article/feec0e25b9994b1c86b16329cf770192",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
+    },
+    {
+      "title": "vLLM benchmark finds SSD cache can match DRAM throughput on agent workloads",
+      "date": "2026-11-23",
+      "source": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
+      "category": "Compute",
+      "status": "Published",
+      "summary": "AMD and Embedded LLM tested equal-sized SSD and DRAM caches on Kimi-K3 using vLLM. Throughput was within about 1% in the tested setups, though the SSD configuration still used a small DRAM buffer and sustained writes can wear out drives."
+    },
     {
       "title": "New court filing adds allegations in OpenAI office-recording case",
       "date": "2026-11-23",
@@ -1985,22 +2001,6 @@
       "category": "People",
       "status": "Announced",
       "summary": "Sanders announced joining the Seattle-based team as a technical co-founder."
-    },
-    {
-      "title": "MongoDB acquires Firebolt",
-      "date": "2026-11-17",
-      "source": "https://www.mongodb.com/company/blog/news/mongodb-acquires-firebolt",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "MongoDB announced it acquired Firebolt."
-    },
-    {
-      "title": "AMD completes acquisition of Taalas",
-      "date": "2026-11-17",
-      "source": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "AMD said it completed the acquisition to expand its AI inference work."
     }
   ]
 }
