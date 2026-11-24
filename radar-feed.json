@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T05:02:24.310Z",
+  "publishedAt": "2026-11-24T07:02:06.750Z",
   "stories": [
+    {
+      "title": "DXC launches managed Claude Mythos code security service",
+      "date": "2026-11-24",
+      "source": "https://dxc.com/newsroom/11242026-dxc-introduces-frontier-code-assurance-a-managed-code-security-service-built-on-claude-mythos",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "DXC now offers a managed service in which Claude Mythos identifies potential code vulnerabilities and DXC security specialists validate findings and prioritize fixes."
+    },
+    {
+      "title": "ByteDance opens invite-only beta for Xiaodou AI assistant",
+      "date": "2026-11-24",
+      "source": "https://www.nbd.com.cn/articles/2026-11-24/4656943.html",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "ByteDance’s Doubao team told National Business Daily that Xiaodou entered an invite-only beta. The assistant can follow up on tasks in the background, and the team plans to bring capabilities into the main Doubao app."
+    },
     {
       "title": "Asian chip stocks rally after Nvidia CEO reinstatement",
       "date": "2026-11-24",
@@ -9,6 +25,30 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
+    },
+    {
+      "title": "AWS launches Amazon Bedrock Trusted Access API",
+      "date": "2026-11-23",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Amazon Bedrock now offers one API for discovering, requesting and enrolling in model providers’ trusted access programs. Anthropic’s two enterprise data and safety programs are the first offerings, both in public preview."
+    },
+    {
+      "title": "OpenCode adds built-in desktop browser and automations",
+      "date": "2026-11-23",
+      "source": "https://github.com/anomalyco/opencode/releases/tag/v2.4.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "OpenCode 2.4.0 adds a persistent desktop browser the coding agent can use, plus automations triggered by timers, schedules or MCP server events."
+    },
+    {
+      "title": "Google rolls out opt-in Wallet data for Search AI Mode",
+      "date": "2026-11-23",
+      "source": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Google began rolling out an opt-in Wallet connection to personalize AI Mode responses with spending data. Access is read-only; Google says Drive and Gemini app connections will follow in the coming weeks."
     },
     {
       "title": "vLLM benchmark finds SSD cache can match DRAM throughput on agent workloads",
@@ -1961,46 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Pretxt announced a $5M seed and early access to software for supervising enterprise AI agents as they run."
-    },
-    {
-      "title": "Isomorphic Labs announces $5B Series C",
-      "date": "2026-11-17",
-      "source": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company plans to scale its AI drug-design engine and expand its therapeutic candidate pipeline."
-    },
-    {
-      "title": "Talan appoints Laurent Peirone Group Chief AI Officer",
-      "date": "2026-11-17",
-      "source": "https://www.talan.com/uk/en/talan-appoints-laurent-peirone-group-chief-ai-officer",
-      "category": "People",
-      "status": "Announced",
-      "summary": "The former Airbus digital operations vice president takes a newly created AI leadership role."
-    },
-    {
-      "title": "Jason Wei joins Mercor as Chief Scientist",
-      "date": "2026-11-17",
-      "source": "https://gm.linkedin.com/company/mercor-ai",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Mercor announced that Wei will help build its research team and shape its work on data and evaluations."
-    },
-    {
-      "title": "Ryutaro Tanno becomes Pathos Chief AI Officer",
-      "date": "2026-11-17",
-      "source": "https://www.pathos.com/about-us",
-      "category": "People",
-      "status": "Published",
-      "summary": "Pathos lists Tanno as Chief AI Officer on its leadership page."
-    },
-    {
-      "title": "Caer Mistral Sanders joins Glacis as technical co-founder",
-      "date": "2026-11-17",
-      "source": "https://www.linkedin.com/feed/update/urn:li:activity:7528489693768962049/",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Sanders announced joining the Seattle-based team as a technical co-founder."
     }
   ]
 }
