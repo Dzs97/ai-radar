@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-23T23:06:29.051Z",
+  "publishedAt": "2026-11-24T01:03:40.876Z",
   "stories": [
+    {
+      "title": "Anthropic launches Claude Ship for GitHub pull requests",
+      "date": "2026-11-23",
+      "source": "https://claude.com/resources/articles/introducing-claude-ship",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Claude Ship adds beta tools that can attempt pull-request fixes and approve routine changes under a team’s policy. Existing branch protections still apply."
+    },
+    {
+      "title": "OpenAI and Cisco open-source Shirudo for protecting running Linux systems",
+      "date": "2026-11-23",
+      "source": "https://openai.com/index/introducing-shirudo/",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Shirudo helps operators apply temporary protections to running Linux systems while they prepare permanent patches. Security teams decide what gets deployed."
+    },
+    {
+      "title": "HPE reports $8.8B in quarterly server revenue, up 94.7%",
+      "date": "2026-11-23",
+      "source": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-press-release.pdf",
+      "category": "Compute",
+      "status": "Published",
+      "summary": "HPE’s broader Cloud & AI segment grew 68.6% year over year to $11.3B. The server revenue figure is not limited to AI hardware."
+    },
     {
       "title": "U.S. adds seven entities, including Megaspeed companies, to Entity List",
       "date": "2026-11-23",
@@ -1977,30 +2001,6 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "Microsoft announced seven models from its own AI teams at Ignite."
-    },
-    {
-      "title": "Genesis AI announces $500M Series A",
-      "date": "2026-11-17",
-      "source": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The robotics company announced a $500 million round at a $3.5 billion valuation."
-    },
-    {
-      "title": "Mass General Brigham spinout Aevius launches with $22M",
-      "date": "2026-11-17",
-      "source": "https://www.biospace.com/press-releases/aevius-launches-with-22-million-in-funding-to-make-medicine-computable",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "The spinout announced a $22 million launch focused on making medical data computable."
-    },
-    {
-      "title": "OpenAI releases GPT-6.2 Astra and Sol",
-      "date": "2026-11-17",
-      "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "OpenAI announced new Astra and Sol models in the GPT-6.2 family."
     }
   ]
 }
