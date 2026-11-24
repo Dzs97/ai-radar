@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T09:02:30.271Z",
+  "publishedAt": "2026-11-24T11:03:18.773Z",
   "stories": [
+    {
+      "title": "Axios reports model-release safety concerns inside OpenAI and Anthropic",
+      "date": "2026-11-24",
+      "source": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
+      "category": "Security",
+      "status": "Reported",
+      "summary": "Axios, citing more than two dozen sources familiar with internal debates, reports that employees at OpenAI and Anthropic question whether some unreleased models can be safely released. OpenAI told Axios it adopted new safety requirements that could slow releases; the report does not establish a public release freeze."
+    },
+    {
+      "title": "Reversa raises €750K for regulatory compliance agents",
+      "date": "2026-11-24",
+      "source": "https://reversa.ai/news/reversa-pre-seed-round-itnig",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Madrid-based Reversa announced a €750,000 pre-seed round led by Itnig to build AI agents for regulatory work at businesses and public institutions."
+    },
+    {
+      "title": "Trustly discloses $60M shareholder raise for AI payments products",
+      "date": "2026-11-24",
+      "source": "https://www.unite.ai/trustly-raises-60m-in-equity-to-accelerate-ai-product-development/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Trustly disclosed that its shareholder capital raise totaled approximately $60 million to accelerate AI-powered product development. This is the final outcome of the raise for which it disclosed more than $40 million in commitments in October, not a separate round."
+    },
     {
       "title": "CommerzVentures launches €50M fund for early AI and fintech",
       "date": "2026-11-24",
@@ -41,6 +65,30 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
+    },
+    {
+      "title": "Anthropic study finds reduced hiring more common than AI-driven layoffs among customers interviewed",
+      "date": "2026-11-23",
+      "source": "https://www.anthropic.com/research/working-with-ai",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Anthropic conducted 66 interviews with 58 enterprise customers. About two-thirds of companies interviewed reported less hiring because of AI, while few reported domestic layoffs from automation; the customer sample is not representative of the broader economy."
+    },
+    {
+      "title": "Playbook announces €8M for AI workflows in regulated industries",
+      "date": "2026-11-23",
+      "source": "https://schwartzpr.de/newsroom/bayern-kapital/infrastruktur-fuer-den-einsatz-von-ki-fuer-unternehmen-in-stark-regulierten-branchen-bayern-kapital-beteiligt-sich-erstmals-an-playbook/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Munich-based Playbook raised €8 million led by Heal Capital, with Bayern Kapital and Capnamic participating. It builds software that gives users and AI agents access to approved work instructions and quality requirements in regulated industries."
+    },
+    {
+      "title": "DeepMind uses Gemini agents and formal proofs to improve quantum algorithms",
+      "date": "2026-11-23",
+      "source": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Google DeepMind and Google Quantum AI used Gemini 4 agents and the Lean proof assistant to improve selected quantum circuits, releasing their verification library. The results are mathematical improvements, not demonstrations on production quantum hardware."
     },
     {
       "title": "Meta launches its Muse personal AI agent in the UK",
@@ -1953,54 +2001,6 @@
       "category": "Models & tools",
       "status": "Preview",
       "summary": "Mastra announced previews of its Factory app, including Slack workflows."
-    },
-    {
-      "title": "Rockwell Automation signs agreement to acquire AGILOX",
-      "date": "2026-11-18",
-      "source": "https://www.rockwellautomation.com/en-nz/company/news/press-releases/Rockwell-Automation-Signs-Definitive-Agreement-to-Acquire-AGILOX.html",
-      "category": "Robotics",
-      "status": "Proposed",
-      "summary": "Rockwell signed a definitive agreement to acquire the autonomous mobile robot company; the announcement did not say the deal had closed."
-    },
-    {
-      "title": "NVIDIA RTX Spark compact desktops become available",
-      "date": "2026-11-18",
-      "source": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "NVIDIA announced general availability of smaller RTX Spark Windows desktops designed for local AI workloads."
-    },
-    {
-      "title": "AWS launches managed distributed KV caching for self-hosted LLM inference",
-      "date": "2026-11-18",
-      "source": "https://aws.amazon.com/blogs/database/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "AWS made managed, distributed KV caching available on ElastiCache for Valkey for teams serving their own LLMs."
-    },
-    {
-      "title": "Rohan Varma joins Greptile as Head of Product",
-      "date": "2026-11-18",
-      "source": "https://teapaw.org/TheRohanVarma/status/2123112987523502279",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Varma announced he has joined Greptile as Head of Product after leaving OpenAI, where he worked on Codex."
-    },
-    {
-      "title": "GitHub previews adaptive effort and cross-repo context for Copilot review",
-      "date": "2026-11-17",
-      "source": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more/",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "The optional Adaptive preview picks review depth based on PR complexity and risk; Balanced is still the default. Related-repository context is in preview for public repositories, and code review for Azure Repos is generally available."
-    },
-    {
-      "title": "MountAIn raises €7.3M for low-power edge AI",
-      "date": "2026-11-17",
-      "source": "https://www.mountainedge.ai/blog-posts/mountain-raises-7-3-million-seed-funding-ai-low-cost-chips",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company says the seed round will support AI applications on inexpensive, ultra-low-power processors. Investors include 360 Capital and Supernova Invest."
     }
   ]
 }
