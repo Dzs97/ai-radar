@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T07:02:06.750Z",
+  "publishedAt": "2026-11-24T09:02:30.271Z",
   "stories": [
+    {
+      "title": "CommerzVentures launches €50M fund for early AI and fintech",
+      "date": "2026-11-24",
+      "source": "https://techfundingnews.com/commerzventures-launches-50m-fund-iv-ai-fintech/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Commerzbank anchors the new fund, which targets seed and early Series A startups at the intersection of AI and financial services, primarily in Europe. First investments are planned for early 2027."
+    },
+    {
+      "title": "Australia’s P3 State raises A$9.5M for more efficient AI models",
+      "date": "2026-11-24",
+      "source": "https://p3state.ai/news/p3-state-raise",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The Adelaide research spinout plans to expand its Australian research and engineering team and test a new approach to reducing model training and inference costs. Main Sequence led the pre-seed with participation from DCVC."
+    },
     {
       "title": "DXC launches managed Claude Mythos code security service",
       "date": "2026-11-24",
@@ -25,6 +41,14 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
+    },
+    {
+      "title": "Meta launches its Muse personal AI agent in the UK",
+      "date": "2026-11-23",
+      "source": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Meta says Muse is now available to UK adults on mobile, the web and WhatsApp. The rollout includes local retail and travel integrations, with user approval required before actions such as sending email or buying something."
     },
     {
       "title": "AWS launches Amazon Bedrock Trusted Access API",
@@ -273,6 +297,14 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "The toolchain combines AI agents and deterministic automation for automotive manufacturers developing and validating software-defined vehicles."
+    },
+    {
+      "title": "India’s Sarvam releases updated open weights for its 105B model",
+      "date": "2026-11-22",
+      "source": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Sarvam released BF16 and quantized weights for its updated 105B model, aimed at tool use, voice agents and Indian-language tasks. It cut its hosted blended price from $0.44 to $0.15 per million tokens, according to the company."
     },
     {
       "title": "Andy Arditi joins Thinking Machines Lab’s safety team",
@@ -1969,38 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "The company says the seed round will support AI applications on inexpensive, ultra-low-power processors. Investors include 360 Capital and Supernova Invest."
-    },
-    {
-      "title": "Pedestal AI comes out of stealth with $4.7M seed",
-      "date": "2026-11-17",
-      "source": "https://www.prnewswire.com/news-releases/pedestal-ai-emerges-from-stealth-to-bring-ai-agents-into-real-world-supply-chain-and-logistics-operations-302941966.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Eclipse led the round for a startup developing AI agents for supply-chain and logistics operations."
-    },
-    {
-      "title": "Argentum AI and Kyndryl sign $630M data-center collaboration",
-      "date": "2026-11-17",
-      "source": "https://www.kyndryl.com/us/en/about-us/news/2026/11/argentum-ai-deal",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "The partners announced a 20-year, $630M collaboration starting with 10 MW of capacity at Kyndryl’s Boulder facility for Nvidia GPUs."
-    },
-    {
-      "title": "Arva AI raises $20M Series A for banking operations",
-      "date": "2026-11-17",
-      "source": "https://arva.ai/blog/arva-ai-raises-20m-series-a",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Arthur Ventures led the round, with YC and Gradient participating. Arva says it is building AI for bank operations and is hiring."
-    },
-    {
-      "title": "Pretxt emerges from stealth with $5M for AI agent oversight",
-      "date": "2026-11-17",
-      "source": "https://www.streetinsider.com/Business%2BWire/Pretxt%2BEmerges%2Bfrom%2BStealth%2Bto%2BPioneer%2BAI%2BSupervision%2C%2Ba%2BNew%2BCategory%2Bfor%2BEnterprise%2BAI/27358513.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Pretxt announced a $5M seed and early access to software for supervising enterprise AI agents as they run."
     }
   ]
 }
