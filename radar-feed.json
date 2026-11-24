@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T19:02:14.994Z",
+  "publishedAt": "2026-11-24T21:03:36.387Z",
   "stories": [
+    {
+      "title": "Esuna Labs tests AI agents on production circuit-board layouts",
+      "date": "2026-11-24",
+      "source": "https://www.esunalabs.com/realpcb/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "RealPCB grades agents against 53 held-out production boards. Esuna reports that 52 of 55 failures by its three strongest tested models still passed KiCad’s standard rule check but missed the benchmark’s tighter quality criteria."
+    },
     {
       "title": "Three xAI founding members launch Epochal",
       "date": "2026-11-24",
@@ -1993,14 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "The round led by Andreessen Horowitz funds infrastructure for agents to communicate over messaging channels."
-    },
-    {
-      "title": "OpenAI reports design improvements on AMD flagship GPU blocks",
-      "date": "2026-11-18",
-      "source": "https://openai.com/index/advancing-chip-design-with-our-models/",
-      "category": "Compute",
-      "status": "Published",
-      "summary": "OpenAI reported model-assisted improvements to parts of an AMD GPU design."
     }
   ]
 }
