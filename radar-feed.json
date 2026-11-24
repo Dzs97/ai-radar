@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T17:04:43.240Z",
+  "publishedAt": "2026-11-24T19:02:14.994Z",
   "stories": [
+    {
+      "title": "Three xAI founding members launch Epochal",
+      "date": "2026-11-24",
+      "source": "https://www.llms.blog/posts/three-xai-founders-launch-epochal-with-a-100-million-personal-bet-on-predicting-the-future",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Guodong Zhang, Zihang Dai and Manuel Kroiss unveiled a startup building tools to test AI forecasts against historical web snapshots. Bloomberg reported that Zhang committed $100 million personally; Epochal did not confirm the funding."
+    },
+    {
+      "title": "Hatchet releases Brickie for self-hosted agent sandboxes",
+      "date": "2026-11-24",
+      "source": "https://github.com/hatchet-dev/brickie",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Hatchet released an open-source tool for running persistent agent sandboxes in a customer's own cloud. The initial focus is on Amazon EKS, with filesystem snapshots, pause and resume."
+    },
     {
       "title": "AidenAI raises $32M for enterprise AI deployment",
       "date": "2026-11-24",
@@ -1985,22 +2001,6 @@
       "category": "Compute",
       "status": "Published",
       "summary": "OpenAI reported model-assisted improvements to parts of an AMD GPU design."
-    },
-    {
-      "title": "Anthropic closes IPO at $93.5B gross",
-      "date": "2026-11-18",
-      "source": "https://www.anthropic.com/news/ipo-close",
-      "category": "Markets",
-      "status": "Completed",
-      "summary": "Anthropic priced its IPO at $83; shares opened at $111.50 and closed at $97.17 on Nov 19. The company confirmed the offering closed Nov 20 at $93.5 billion gross, with $91.6 billion going to Anthropic, plus a separate $26 billion private placement."
-    },
-    {
-      "title": "Payhawk raises $280M Series C at $2B valuation",
-      "date": "2026-11-18",
-      "source": "https://payhawk.com/en-us/blog/payhawk-series-c-280m-funding",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The finance software company announced a $280 million round at a $2 billion valuation."
     }
   ]
 }
