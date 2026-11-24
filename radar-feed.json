@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T11:03:18.773Z",
+  "publishedAt": "2026-11-24T13:03:48.815Z",
   "stories": [
+    {
+      "title": "AOI discloses $2.2B in minimum hyperscaler optics purchases",
+      "date": "2026-11-24",
+      "source": "https://newsroom.ao-inc.com/news-releases/aoi-announces-multi-year-long-term-agreement-with-tier-1-hyperscale-datacenter-customer/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Applied Optoelectronics signed a supply agreement with an unnamed existing hyperscaler covering about $1.5 billion in 800G transceivers in 2027 and $700 million in laser diodes in 2028–29. Demand above those minimums is not committed."
+    },
+    {
+      "title": "Avicena discloses $100M-plus round and names Kevin Pope as next CEO",
+      "date": "2026-11-24",
+      "source": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Avicena disclosed more than $100 million in Series C funding led by InterVest to commercialize optical interconnects for AI infrastructure. The company said Kevin Pope will succeed Marco Chisari as CEO; the effective date was not confirmed."
+    },
+    {
+      "title": "FrenchFry signs SPAC deal with Tavia at $500M enterprise value",
+      "date": "2026-11-24",
+      "source": "https://www.globenewswire.com/news-release/2026/11/24/3409074/0/en/frenchfry-holdings-an-ai-native-holding-company-and-tavia-acquisition-corp-announce-proposed-business-combination.html",
+      "category": "Deals",
+      "status": "Proposed",
+      "summary": "FrenchFry, which operates an AI sales automation platform, signed a merger agreement with Tavia that values it at $500 million. The proposed listing awaits approvals and other closing conditions, with a Q1 2027 target."
+    },
+    {
+      "title": "UK FCA clarifies when financial AI agents may require authorization",
+      "date": "2026-11-24",
+      "source": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "The UK Financial Conduct Authority said providers may need authorization if their AI agents carry out regulated financial activities, potentially from launch. It encourages early engagement and consumer safeguards under existing rules, rather than setting a blanket licensing requirement."
+    },
+    {
+      "title": "Exein launches Ray beta for firmware vulnerability triage",
+      "date": "2026-11-24",
+      "source": "https://www.exein.io/blog/triage-firmware-vulnerabilities-faster-with-with-exein-ray",
+      "category": "Security",
+      "status": "Preview",
+      "summary": "Exein added an AI assistant to its Analyzer firmware security product. Existing customers can use it in beta at no extra cost to understand scan findings and prioritize investigation, with approval required for changes it proposes."
+    },
+    {
+      "title": "ILS raises $11M for private-fund legal workflows and U.S. expansion",
+      "date": "2026-11-24",
+      "source": "https://www.nonbillable.co.uk/news/ils-series-a-fundraise",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "London-based Intelligent Legal Solutions raised $11 million in a Series A co-led by Aquiline and BlackFin. It uses AI in parts of its legal workflow software and plans to open its first U.S. offices."
+    },
     {
       "title": "Axios reports model-release safety concerns inside OpenAI and Anthropic",
       "date": "2026-11-24",
@@ -65,6 +113,22 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
+    },
+    {
+      "title": "UK AISI finds synthetic tests can overstate AI monitor reliability",
+      "date": "2026-11-23",
+      "source": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+      "category": "Security",
+      "status": "Published",
+      "summary": "The UK AI Security Institute found that the measured miss rate of a retired monitor varied widely with how researchers built its test examples. It cautioned against relying on synthetic tests alone as proof of real-world safety; this was a case study, not a current production audit."
+    },
+    {
+      "title": "Former HashiCorp engineers formally launch Miren deployment platform",
+      "date": "2026-11-23",
+      "source": "https://www.globenewswire.com/news-release/2026/11/23/3408775/0/en/with-a-founding-team-of-former-hashicorp-infrastructure-experts-miren-launches-with-the-most-flexible-platform-for-developers-to-run-applications-in-the-agentic-era.html",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Miren formally launched its application deployment platform, combining an open-source runtime with optional managed services and AI-assisted operations. The company’s $3 million financing had already been announced in January 2025."
     },
     {
       "title": "Anthropic study finds reduced hiring more common than AI-driven layoffs among customers interviewed",
@@ -1937,70 +2001,6 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "Google announced Gemini 4 Neon as part of its model lineup."
-    },
-    {
-      "title": "Stitch launches AI agent platform for banking operations",
-      "date": "2026-11-18",
-      "source": "https://www.prnewswire.com/ae/news-releases/stitch-launches-stitch-ai-bringing-agentic-ai-directly-into-banking-operations-302943496.html",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "The company announced an agent platform for banking operations."
-    },
-    {
-      "title": "CodeRabbit launches Verify in public beta",
-      "date": "2026-11-18",
-      "source": "https://www.coderabbit.ai/blog/introducing-coderabbit-verify",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "CodeRabbit announced a public beta of Verify."
-    },
-    {
-      "title": "MegaRobo announces nearly US$200M in funding",
-      "date": "2026-11-18",
-      "source": "https://www.prnewswire.com/news-releases/megarobo-raises-nearly-us200-million-in-new-funding-to-build-intelligence-infrastructure-for-the-physical-world-302944651.html",
-      "category": "Robotics",
-      "status": "Announced",
-      "summary": "The company announced nearly $200 million in funding for robotics and physical-world AI infrastructure."
-    },
-    {
-      "title": "Reson8 releases open Rumble-2-Flash speech model",
-      "date": "2026-11-18",
-      "source": "https://huggingface.co/blog/rumble-2-flash",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Reson8 published Rumble-2-Flash, an open speech model."
-    },
-    {
-      "title": "Google rolls out Genie 4 in Project Genie",
-      "date": "2026-11-18",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Google announced that Genie 4 is available in Project Genie."
-    },
-    {
-      "title": "Architect Labs publishes Frostbite AI-designed CPU research",
-      "date": "2026-11-18",
-      "source": "https://architectlabs.com/blog/frostbite",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Architect Labs published research on an AI-designed CPU prototype."
-    },
-    {
-      "title": "Snap releases Easy Lens CLI for AI coding assistants",
-      "date": "2026-11-18",
-      "source": "https://newsroom.snap.com/introducing-easy-lens-cli",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Snap announced a command-line tool for building Lens experiences with AI coding assistants."
-    },
-    {
-      "title": "Mastra announces Factory app previews and Slack workflows",
-      "date": "2026-11-18",
-      "source": "https://mastra.ai/blog/announcing-new-capabilities-in-mastra-factory",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Mastra announced previews of its Factory app, including Slack workflows."
     }
   ]
 }
