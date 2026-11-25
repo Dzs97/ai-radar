@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-25T01:03:26.658Z",
+  "publishedAt": "2026-11-25T03:02:08.767Z",
   "stories": [
+    {
+      "title": "Baidu releases ERNIE 5.5 Flash Preview weights under Apache 2.0",
+      "date": "2026-11-23",
+      "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Baidu published the preview weights under Apache 2.0. The intermediate checkpoint has 280B parameters, 14B active per token and a 1M-token context window; the older Base model uses its own license."
+    },
     {
       "title": "Automation Anywhere completes its Boost.ai acquisition",
       "date": "2026-11-24",
@@ -1993,14 +2001,6 @@
       "category": "People",
       "status": "Announced",
       "summary": "The AI advisory firm appointed former PA Consulting partner Gilbert as CEO and former Accenture executive Lacy as chair."
-    },
-    {
-      "title": "Shreyas Hariharan joins Baseten",
-      "date": "2026-11-18",
-      "source": "https://www.sotwe.com/HelloShreyas",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Hariharan announced his move to Baseten and discussed open-weight AI and reliable compute infrastructure; no title was disclosed."
     }
   ]
 }
