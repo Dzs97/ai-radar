@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-25T03:02:08.767Z",
+  "publishedAt": "2026-11-25T05:05:04.149Z",
   "stories": [
+    {
+      "title": "ShellBench’s best-tested model completes 62.5% of everyday agent tasks",
+      "date": "2026-11-24",
+      "source": "https://openclaw.ai/blog/shellbench",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "ShellBench tested 12 models on 100 everyday tasks across five agent harnesses. Its top model completed 62.5% of attempts under the benchmark’s grading rules."
+    },
+    {
+      "title": "U.S. jury convicts Huawei on trade-secret and fraud counts",
+      "date": "2026-11-24",
+      "source": "https://www.justice.gov/usao-edny/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted-sanctions",
+      "category": "Policy",
+      "status": "Completed",
+      "summary": "A federal jury returned guilty verdicts against Huawei and three subsidiaries in a case involving trade-secret theft conspiracy, fraud and sanctions violations. The verdict is separate from U.S. AI chip export rules."
+    },
     {
       "title": "Baidu releases ERNIE 5.5 Flash Preview weights under Apache 2.0",
       "date": "2026-11-23",
@@ -1985,22 +2001,6 @@
       "category": "People",
       "status": "Announced",
       "summary": "Lange announced the move after leading commercial collaborations at Poolside and AWS."
-    },
-    {
-      "title": "H2O.ai appoints Steven Vattuone as CFO",
-      "date": "2026-11-18",
-      "source": "https://h2o.ai/company/press-media/2026/h2o-ai-appoints-steven-vattuone-cfo",
-      "category": "People",
-      "status": "Announced",
-      "summary": "The former ON24 CFO will oversee finance, accounting, tax and treasury."
-    },
-    {
-      "title": "EBM appoints Johnny Gilbert as CEO and Peter Lacy as chair",
-      "date": "2026-11-18",
-      "source": "https://www.cityam.com/uk-ai-firm-ebm-appoints-new-chairman-and-ceo/",
-      "category": "People",
-      "status": "Announced",
-      "summary": "The AI advisory firm appointed former PA Consulting partner Gilbert as CEO and former Accenture executive Lacy as chair."
     }
   ]
 }
