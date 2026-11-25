@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-25T21:03:08.200Z",
+  "publishedAt": "2026-11-25T23:09:11.230Z",
   "stories": [
+    {
+      "title": "New York signs a five-year moratorium on AI chatbot toys",
+      "date": "2026-11-24",
+      "source": "https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Gov. Kathy Hochul signed a measure covering the manufacture, distribution and sale of children’s toys with integrated AI companions in New York. It’s a targeted law, not a ban on all chatbots."
+    },
     {
       "title": "FCC gives SpaceX conditional approval for orbital data centers",
       "date": "2026-11-25",
@@ -768,7 +776,7 @@
       "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
       "category": "People",
       "status": "Announced",
-      "summary": "Nvidia announced November 23 that its board unanimously reinstated Jensen Huang as president, CEO and director, effective November 22. Interim CEO Colette Kress continues as CFO, and the separate board investigation is continuing."
+      "summary": "Nvidia announced November 23 that its board unanimously reinstated Jensen Huang as president, CEO and director, effective November 22. Interim CEO Colette Kress continues as CFO, and the separate board investigation is continuing. On November 25, Vice President JD Vance said Huang was not under investigation; Reuters separately reported that DOJ did not formally investigate Huang before reinstatement."
     },
     {
       "title": "Rafael Rafailov says he left Thinking Machines and joined Google DeepMind",
@@ -1200,7 +1208,7 @@
       "source": "https://math.mit.edu/~drew/grh/",
       "category": "Models & tools",
       "status": "Published",
-      "summary": "In a November 21 update, MIT mathematician Andrew Sutherland reported that independent checkers accepted Levent Alpöge’s Claude-assisted formal proof and matched its theorem statements. This covers the classical Riemann Hypothesis and the generalized version for Dirichlet L-functions, not a prize decision or broader L-function claims."
+      "summary": "In a November 21 update, MIT mathematician Andrew Sutherland reported that independent checkers accepted Levent Alpöge’s Claude-assisted formal proof and matched its theorem statements. This covers the classical Riemann Hypothesis and the generalized version for Dirichlet L-functions, not a prize decision or broader L-function claims. On November 25, Luke Sernau released a compact, roughly 76,000-line Lean version with colleagues at Anthropic and Claude; the authors report machine checks, not human review of the new version."
     },
     {
       "title": "Hoplite raises $5.5M for cloud coding agents",
@@ -1993,14 +2001,6 @@
       "category": "Compute",
       "status": "Preview",
       "summary": "JEDEC previewed its in-development DDR6 main-memory standard, targeting an initial 12.8 GT/s for registered DIMMs and a narrower module design for denser server memory. The draft is not a final standard or a hardware launch."
-    },
-    {
-      "title": "Privacy watchdog appointed in Character.AI’s bankruptcy",
-      "date": "2026-11-18",
-      "source": "https://www.ag.state.mn.us/Office/Communications/2026/11/20_CharacterAI.asp",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "The U.S. Trustee appointed a consumer privacy ombudsman to advise the bankruptcy court on proposed sales that could involve Character.AI accounts or chat data. The appointment does not approve a sale or transfer."
     }
   ]
 }
