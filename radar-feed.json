@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-25T17:09:02.265Z",
+  "publishedAt": "2026-11-25T19:03:22.096Z",
   "stories": [
+    {
+      "title": "Cloudflare adds a website search service for AI agents",
+      "date": "2026-11-25",
+      "source": "https://blog.cloudflare.com/search-for-agents/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Site owners can enable a hosted search index and give agents a discoverable search endpoint on their own domain. It returns site content rather than a generated answer."
+    },
+    {
+      "title": "Australia passes a digital duty of care covering AI chatbots",
+      "date": "2026-11-25",
+      "source": "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Both Houses passed a bill requiring covered online services, including AI chatbots, to prevent serious harms. The government says the new duties take effect in 12 months, not immediately."
+    },
     {
       "title": "T3 Code brings multiple repositories into one agent thread",
       "date": "2026-11-25",
@@ -25,6 +41,22 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
+    },
+    {
+      "title": "Walmart opens in-chat checkout to Meta’s Muse",
+      "date": "2026-11-24",
+      "source": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Muse can find Walmart products, build a basket and complete checkout through Walmart’s Agent Gateway. Walmart keeps spending limits and purchase controls tied to the shopper’s account."
+    },
+    {
+      "title": "whereable.ai raises $2.26M for industrial autonomous driving",
+      "date": "2026-11-24",
+      "source": "https://www.prnewswire.com/news-releases/whereableai-raises-us2-26-million-in-pre-series-a-funding-to-advance-world-model-based-autonomous-driving-302949106.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The Seoul startup raised a pre-Series A for autonomous driving in industrial and logistics settings. Its shipyard robot is intended to collect data for training its driving models."
     },
     {
       "title": "OpenHands adds experimental Projects to Agent Canvas",
@@ -1969,38 +2001,6 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "ByteDance’s Volcengine opened developer API access to the existing SeedRealtime 1.0 model for live multimodal interaction. This is an API availability update, not the model’s initial launch."
-    },
-    {
-      "title": "AI-exposed job ads fell faster in a Bloomberg analysis of China",
-      "date": "2026-11-18",
-      "source": "https://www.llms.blog/posts/ai-exposed-jobs-are-losing-chinas-hiring-race-10-million-ad-analysis-shows",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "Bloomberg analyzed nearly 10 million Chinese job ads from July 2021 to June 2025. Postings for more AI-exposed roles fell about 10 percentage points more than those for less-exposed roles. The analysis does not establish that AI caused the decline."
-    },
-    {
-      "title": "DMM and Algomatic Dynamics release a gateway for 60+ AI models",
-      "date": "2026-11-18",
-      "source": "https://prtimes.jp/main/html/rd/p/000005169.000002581.html",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "The companies say DMM AI Router offers a single API for more than 60 models, including GPT, Gemini and Kimi. It is an enterprise gateway, not a new foundation model."
-    },
-    {
-      "title": "Arizona AG says state is investigating possible AI agent activity at banks",
-      "date": "2026-11-18",
-      "source": "https://www.ndtv.com/world-news/arizona-investigates-openai-other-ai-firms-over-possible-rogue-agents-12346720",
-      "category": "Policy",
-      "status": "Reported",
-      "summary": "Arizona’s attorney general told Reuters that the state opened an investigation involving OpenAI and other AI companies. The allegation has not been established and the investigation is not a finding."
-    },
-    {
-      "title": "Google shares operating results from Sashiko Linux code review",
-      "date": "2026-11-18",
-      "source": "https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Google detailed how the existing Sashiko project reviews Linux kernel patches before human review and uses opt-in publication for maintainers. This is a report on the deployed system, not a new launch."
     }
   ]
 }
