@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T23:03:15.361Z",
+  "publishedAt": "2026-11-25T01:03:26.658Z",
   "stories": [
+    {
+      "title": "Automation Anywhere completes its Boost.ai acquisition",
+      "date": "2026-11-24",
+      "source": "https://www.prnewswire.com/news-releases/automation-anywhere-completes-boostai-acquisition-challenges-saas-giants-in-the-race-for-autonomous-customer-service-operations-302949013.html",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Automation Anywhere says it completed its purchase of Boost.ai, a provider of voice and chat AI for regulated industries. The companies announced the agreement on October 7 and did not disclose financial terms."
+    },
     {
       "title": "Dell reports a $132.3B AI backlog and $60.2B in orders",
       "date": "2026-11-24",
@@ -83,12 +91,12 @@
       "summary": "Nuro, Lucid and Uber announced fully driverless testing in four South Bay cities. Employee rides are next and public service is targeted for Q1 2027; the service has not launched."
     },
     {
-      "title": "Anthropic trades below its $83 IPO price",
+      "title": "Anthropic closes at $81.91, below its $83 IPO price",
       "date": "2026-11-24",
-      "source": "https://www.investing.com/news/economy-news/anthropic-breaks-below-83-ipo-price-as-debut-rally-unravels-5047654",
+      "source": "https://www.axios.com/2026/11/24/anthropic-stock-ipo-banks",
       "category": "Markets",
       "status": "Published",
-      "summary": "Anthropic fell below its $83 initial public offering price in Tuesday premarket trading, days after its Nasdaq debut. That was an intraday move, not a closing price."
+      "summary": "Anthropic shares closed at $81.91 on November 24, down 6.5% that day and below the $83 IPO price, Axios reported."
     },
     {
       "title": "Cloudera announces sovereign AI offering with integrated Mistral models",
@@ -1993,14 +2001,6 @@
       "category": "People",
       "status": "Announced",
       "summary": "Hariharan announced his move to Baseten and discussed open-weight AI and reliable compute infrastructure; no title was disclosed."
-    },
-    {
-      "title": "Vero Security raises $11M seed",
-      "date": "2026-11-18",
-      "source": "https://www.prnewswire.com/news-releases/vero-security-raises-11m-to-shape-how-ai-security-engineering-is-done-302943685.html",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "The startup announced seed funding for its AI security engineering work."
     }
   ]
 }
