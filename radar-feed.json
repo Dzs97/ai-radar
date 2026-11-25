@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-25T05:05:04.149Z",
+  "publishedAt": "2026-11-25T17:09:02.265Z",
   "stories": [
+    {
+      "title": "T3 Code brings multiple repositories into one agent thread",
+      "date": "2026-11-25",
+      "source": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.12",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The stable release adds multi-repository projects and worktrees in one agent thread. Scheduled and webhook-triggered workflows with human approvals are in beta."
+    },
+    {
+      "title": "Sequent announces $2.2M for AI-assisted formal verification",
+      "date": "2026-11-25",
+      "source": "https://siliconangle.com/2026/11/25/formal-verification-startup-sequent-raises-2-2m-to-prove-code-obeys-its-safety-rules/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Frachtis and Metaplanet Holdings OÜ co-led the pre-seed. Sequent’s Alan tool proposes mathematical proofs for specified software properties, then an independent proof checker verifies them."
+    },
+    {
+      "title": "Google Research posts six Cogentic-generated mathematics papers",
+      "date": "2026-11-25",
+      "source": "https://github.com/google-research/google-research/commit/4a7bc8ab0bc770e71a259b7966c500496b99010a",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
+    },
+    {
+      "title": "OpenHands adds experimental Projects to Agent Canvas",
+      "date": "2026-11-24",
+      "source": "https://github.com/OpenHands/OpenHands/releases/tag/v1.45.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Version 1.45.0 places related conversations, files and pull requests in Agent Canvas and nests subagent conversations under their parent. Projects remains experimental."
+    },
+    {
+      "title": "Anthropic adds Siren to pre-deployment agent safety tests",
+      "date": "2026-11-24",
+      "source": "https://safeguards.anthropic.com/2026/siren/",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Anthropic evaluates new Claude models for unauthorized actions in simulated isolation failures. Newer models behaved more reliably in the company’s tests, which are not a guarantee about deployed systems."
+    },
+    {
+      "title": "Google DeepMind launches Humanity’s First Exam",
+      "date": "2026-11-24",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The benchmark uses 544 everyday text and image prompts to measure consistency across runs and prompt variants. The associated Kaggle competition runs through December 15."
+    },
+    {
+      "title": "MCP maintainers report more than 700M SDK downloads in 30 days",
+      "date": "2026-11-24",
+      "source": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "The protocol’s maintainers reported the download total for the 30 days ending November 23 and more than 2,500 unique contributors over two years. Downloads do not measure unique users or deployments."
+    },
+    {
+      "title": "Maple AI announces $5.3M seed for privacy-focused agents",
+      "date": "2026-11-24",
+      "source": "https://maple.ai/blog/maple-ai-seed-round",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "EPIC Ventures led the round. Maple says it will hire across engineering, growth and operations while building AI tools that process data in verifiable secure enclaves."
+    },
+    {
+      "title": "Tencent releases three Hy-MT3 translation models",
+      "date": "2026-11-24",
+      "source": "https://huggingface.co/collections/tencent/hy-mt3",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Tencent published three translation models and its TransRubric evaluation suite. The largest model card lists Apache 2.0."
+    },
+    {
+      "title": "Dante Security exits stealth with a reported $10M seed",
+      "date": "2026-11-24",
+      "source": "https://thenextweb.com/news/dante-security-10m-ai-agent-accountability",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "The Next Web and Axios report that NFX led the round, joined by Alpha Drive and Inovia. Dante is building software to discover enterprise AI agents and assign human ownership."
+    },
     {
       "title": "ShellBench’s best-tested model completes 62.5% of everyday agent tasks",
       "date": "2026-11-24",
@@ -17,14 +97,6 @@
       "category": "Policy",
       "status": "Completed",
       "summary": "A federal jury returned guilty verdicts against Huawei and three subsidiaries in a case involving trade-secret theft conspiracy, fraud and sanctions violations. The verdict is separate from U.S. AI chip export rules."
-    },
-    {
-      "title": "Baidu releases ERNIE 5.5 Flash Preview weights under Apache 2.0",
-      "date": "2026-11-23",
-      "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Baidu published the preview weights under Apache 2.0. The intermediate checkpoint has 280B parameters, 14B active per token and a 1M-token context window; the older Base model uses its own license."
     },
     {
       "title": "Automation Anywhere completes its Boost.ai acquisition",
@@ -49,14 +121,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "PrismML released a 27B model for local coding and tool use that retains its predecessor’s 5.9 GB model footprint. The company reports 75.6 on SWE-bench Verified, up from 60.8 for Bonsai 2."
-    },
-    {
-      "title": "TSMC seeks incentives for a proposed $22.6B Texas chip fab",
-      "date": "2026-11-23",
-      "source": "https://assets.comptroller.texas.gov/open-data/jeti/J0055/J0055-tsmcarizona-collegestation-app.pdf",
-      "category": "Compute",
-      "status": "Proposed",
-      "summary": "TSMC’s Texas tax-incentive application describes a proposed advanced-chip campus in Brazos County with $22.6 billion in projected investment. Texas is not selected; Arizona remains an alternative."
     },
     {
       "title": "Esuna Labs tests AI agents on production circuit-board layouts",
@@ -257,6 +321,46 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
+    },
+    {
+      "title": "Figma makes its agent generally available in FigJam and Slides",
+      "date": "2026-11-23",
+      "source": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The agent is available on paid plans with attachments and select connectors. It can summarize board feedback into a spec or turn source material into a draft presentation."
+    },
+    {
+      "title": "JetBrains Kotlin Benchmark 2.0 adds private multi-file tasks",
+      "date": "2026-11-23",
+      "source": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-benchmark-2-0-how-ai-coding-agents-handle-harder-tasks-and-closed-source-code/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The benchmark has 70 tasks from public repositories and 30 from private projects, with separate scores. Public tasks restrict network access to prevent solution lookup."
+    },
+    {
+      "title": "China Telecom opens Xing4.1-Preview weights",
+      "date": "2026-11-23",
+      "source": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "The Apache 2.0 model card reports a one-million-token context window and training on Huawei Ascend accelerators with MindSpore. The downloaded weights use a converted PyTorch format."
+    },
+    {
+      "title": "Baidu releases ERNIE 5.5 Flash Preview weights under Apache 2.0",
+      "date": "2026-11-23",
+      "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Baidu published the preview weights under Apache 2.0. The intermediate checkpoint has 280B parameters, 14B active per token and a 1M-token context window; the older Base model uses its own license."
+    },
+    {
+      "title": "TSMC seeks incentives for a proposed $22.6B Texas chip fab",
+      "date": "2026-11-23",
+      "source": "https://assets.comptroller.texas.gov/open-data/jeti/J0055/J0055-tsmcarizona-collegestation-app.pdf",
+      "category": "Compute",
+      "status": "Proposed",
+      "summary": "TSMC’s Texas tax-incentive application describes a proposed advanced-chip campus in Brazos County with $22.6 billion in projected investment. Texas is not selected; Arizona remains an alternative."
     },
     {
       "title": "Yuxiong He joins Liquid AI as VP of Engineering",
@@ -1897,110 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Google detailed how the existing Sashiko project reviews Linux kernel patches before human review and uses opt-in publication for maintainers. This is a report on the deployed system, not a new launch."
-    },
-    {
-      "title": "Sierra announces $1.75B Series F at a $30B valuation",
-      "date": "2026-11-18",
-      "source": "https://sierra.ai/blog/series-f-30b",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "On November 23 Sierra announced that it is raising $1.75 billion in a Series F led by Greenoaks and Lightspeed. It did not say the financing had closed."
-    },
-    {
-      "title": "Singapore plans a sandbox for agent payments and treasury",
-      "date": "2026-11-18",
-      "source": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-future-of-finance-institute-set-out-initiatives-in-support-of-national-ai-missions",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "MAS and the Future of Finance Institute announced plans to test digital-money transactions by agents within defined limits. MAS followed with a proposal for verifying an agent’s identity and authority; the sandbox is not an unrestricted rollout."
-    },
-    {
-      "title": "Perry AI raises $2.2M for legal workflows in private capital",
-      "date": "2026-11-18",
-      "source": "https://useperry.com/news/seed-round/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The London-based company announced a Haatch-led seed round for AI legal workflows used by private capital funds and their law firms."
-    },
-    {
-      "title": "Xlue reportedly raises $35M seed for clinical AI research",
-      "date": "2026-11-18",
-      "source": "https://www.unite.ai/carnegie-mellon-researcher-raises-35m-for-clinical-intelligence-work/",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "Forbes reported a Conviction-led $35M seed for the Carnegie Mellon spinout. Xlue also published a technical report on its approach to modeling patient health over time."
-    },
-    {
-      "title": "Yelp discloses a workforce reduction affecting nearly 5%",
-      "date": "2026-11-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Yelp says it notified workers of a reduction expected to affect nearly 5% of full-time staff. The company plans to reinvest most of the savings and lists AI-powered offerings among its priorities; it did not identify affected teams."
-    },
-    {
-      "title": "ChronoScale and STN close Odessa AI campus joint venture",
-      "date": "2026-11-18",
-      "source": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226053103/form8-ka.htm",
-      "category": "Compute",
-      "status": "Completed",
-      "summary": "An SEC filing confirms the joint-venture contribution and a $153M equity placement closed. The announced financing package is up to $750M, not cash already raised."
-    },
-    {
-      "title": "Agility Robotics appoints three executives",
-      "date": "2026-11-18",
-      "source": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-evolves-executive-leadership-team-support-next",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Agility named Daniel Diez president, Christopher Sullivan chief product officer, and Ana Lang chief administrative officer."
-    },
-    {
-      "title": "Terminal 3 and Affinidi announce TENON for cross-company AI agents",
-      "date": "2026-11-18",
-      "source": "https://www.prnewswire.com/apac/news-releases/terminal-3-and-affinidi-partner-to-launch-tenon-a-public-trust-layer-to-verify-and-secure-ai-agents-302946231.html",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "The companies announced a project to verify agents’ identities and authority across organizations, starting with financial services. A widely deployed network was not announced."
-    },
-    {
-      "title": "Workday announces intent to acquire Honeydew",
-      "date": "2026-11-18",
-      "source": "https://newsroom.workday.com/2026-11-18-Workday-Announces-Intent-to-Acquire-Honeydew,-a-Semantic-Layer-for-AI-and-Business-Intelligence",
-      "category": "Deals",
-      "status": "Proposed",
-      "summary": "Honeydew builds a semantic layer for AI and business intelligence. This is an announced intent, not a completed acquisition."
-    },
-    {
-      "title": "Vercel opens a no-equity accelerator for AI founders",
-      "date": "2026-11-18",
-      "source": "https://vercel.com/blog/vercel-x",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "Vercel X will host a cohort of 40 teams for a six-week program in San Francisco."
-    },
-    {
-      "title": "Humyn Labs announces $47M Series A",
-      "date": "2026-11-18",
-      "source": "https://humynlabs.ai/blog/humyn-labs-raises-usd-47m-in-series-a",
-      "category": "Robotics",
-      "status": "Announced",
-      "summary": "Humyn Labs plans to expand its research and deployment work on physical AI."
-    },
-    {
-      "title": "StepSecurity announces $20M Series A",
-      "date": "2026-11-18",
-      "source": "https://www.stepsecurity.io/blog/stepsecurity-20-million-series-a",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "The funding will expand software supply-chain defenses, including for agent sandboxes."
-    },
-    {
-      "title": "François Lange joins Hugging Face",
-      "date": "2026-11-18",
-      "source": "https://pushinweight.ai/posts/2123087471345037752/?lang=en",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Lange announced the move after leading commercial collaborations at Poolside and AWS."
     }
   ]
 }
