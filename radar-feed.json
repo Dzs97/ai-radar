@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-25T19:03:22.096Z",
+  "publishedAt": "2026-11-25T21:03:08.200Z",
   "stories": [
+    {
+      "title": "FCC gives SpaceX conditional approval for orbital data centers",
+      "date": "2026-11-25",
+      "source": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt3284fad4ee39d97e/6b071287af911015536d731d/FCC_Authorizes_1_Million_Satellites_for_Data_Centers_in_Space_PR_11-25-2026.pdf",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The FCC granted conditional authority for up to one million Starmind satellites. That is a regulatory ceiling, not satellites launched or AI compute available today."
+    },
+    {
+      "title": "OpenAI posts math preprints on linear programming and polytope geometry",
+      "date": "2026-11-24",
+      "source": "https://github.com/openai/math/commit/3344da59991ed94f9ba711217b29c1d760badfa6",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The batch claims a counterexample to the polynomial Hirsch conjecture and a strongly polynomial algorithm for linear programming, with Lean materials linked for that family of results. The publication is verified; the claims still need independent scrutiny."
+    },
+    {
+      "title": "ElevenLabs reportedly discusses a 2027 round at a $33B target",
+      "date": "2026-11-25",
+      "source": "https://www.llms.blog/posts/elevenlabs-eyes-a-33-billion-valuation-in-early-talks-for-a-2027-round",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Bloomberg reports preliminary discussions around a valuation of about $33 billion. No financing has been announced or confirmed as signed."
+    },
+    {
+      "title": "Mechademy discloses a $9.5M Series A for power-plant analytics",
+      "date": "2026-11-25",
+      "source": "https://www.mechademy.com/resources/mechademy-raises-9-5-million-series-a",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Silverton Partners led the round, which the Houston startup says closed earlier this year. The money supports expansion of physics-based machinery monitoring into power generation."
+    },
     {
       "title": "Cloudflare adds a website search service for AI agents",
       "date": "2026-11-25",
@@ -1969,38 +2001,6 @@
       "category": "Policy",
       "status": "Announced",
       "summary": "The U.S. Trustee appointed a consumer privacy ombudsman to advise the bankruptcy court on proposed sales that could involve Character.AI accounts or chat data. The appointment does not approve a sale or transfer."
-    },
-    {
-      "title": "Edison Scientific hires a former Palantir lead to run forward-deployed engineering",
-      "date": "2026-11-18",
-      "source": "https://www.businesswire.com/news/home/20261118846302/en/Edison-Scientific-Hires-Former-Palantir-Healthcare-Leader-Lewis-Woolfson-as-Head-of-Forward-Deployed-Engineering",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Lewis Woolfson, formerly Palantir’s healthcare lead, will head Edison Scientific’s forward-deployed engineering team and lead its NY office."
-    },
-    {
-      "title": "Neysa brings an AMD MI350X GPU cluster online in Mumbai",
-      "date": "2026-11-18",
-      "source": "https://neysa.ai/press-release/neysa-amd-mi350x-gpu-cluster-india/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Neysa says its Mumbai cluster is operational, offering AMD Instinct MI350X capacity for AI training, fine-tuning and inference. AMD independently confirms its own participation."
-    },
-    {
-      "title": "Nvidia-linked financing initiative reportedly has not deployed capital",
-      "date": "2026-11-18",
-      "source": "https://www.benzinga.com/markets/prediction-markets/26/11/63427829/nvidia-financing-plan",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "The Wall Street Journal reported that the initiative aiming to mobilize roughly $500 billion in third-party financing for Nvidia chip customers had not deployed capital as of its reporting. That does not mean the initiative was canceled or that other Nvidia-related investments stopped."
-    },
-    {
-      "title": "Volcengine opens the Doubao SeedRealtime 1.0 API",
-      "date": "2026-11-18",
-      "source": "https://www.ithome.com/1/029/406.htm",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "ByteDance’s Volcengine opened developer API access to the existing SeedRealtime 1.0 model for live multimodal interaction. This is an API availability update, not the model’s initial launch."
     }
   ]
 }
