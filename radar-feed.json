@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-26T21:02:23.334Z",
+  "publishedAt": "2026-11-26T23:01:04.195Z",
   "stories": [
+    {
+      "title": "TrustedRouter says it routes more than 6 billion tokens daily",
+      "date": "2026-11-26",
+      "source": "https://www.llms.blog/posts/six-billion-encrypted-tokens-a-day-and-the-router-says-it-cannot-read-a-single-one",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "TrustedRouter told Bloomberg it now routes more than 6 billion tokens a day, up from roughly 1 billion in late August. The figures are company-reported, not audited."
+    },
+    {
+      "title": "Magnitude preserves reasoning and cached context across tool calls",
+      "date": "2026-11-26",
+      "source": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev%2Fcli%400.3.5",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Magnitude CLI 0.3.5 preserves reasoning history and the KV prefix cache across multi-turn tool loops. The release also fixes verification outputs on Apple M5."
+    },
     {
       "title": "SAP reportedly weighs cutting at least 10,000 jobs",
       "date": "2026-11-26",
@@ -81,6 +97,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Four instances of a shared small model solved 26 of 32 held-out tasks in an experiment with deliberately split information. Token savings were measured on training batches, not held-out runs."
+    },
+    {
+      "title": "TSMC plans December 4 groundbreaking for another Phoenix fab",
+      "date": "2026-11-25",
+      "source": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The Associated Press says TSMC and the White House confirmed a December 4 groundbreaking at the Phoenix expansion. It is a construction milestone, not new production capacity or a decision on the separate proposed Texas fab."
     },
     {
       "title": "Claude Duet’s waitlist expands beyond the U.S.",
@@ -377,6 +401,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
+    },
+    {
+      "title": "Sand AI launches MAGI-2 for synchronized video and audio",
+      "date": "2026-11-24",
+      "source": "https://sand.ai/blog/magi-2/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Sand AI says its 480B-parameter flagship generates up to 30 seconds of synchronized 1080p video and audio. The company says open-source releases will follow; it has not released the flagship weights in this announcement."
     },
     {
       "title": "Google rolls out managed Workspace tools for AI agents",
@@ -1969,38 +2001,6 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "At its Paris summit, OVHcloud announced B300 GPU offerings, AI Fabric for training jobs, and an Olala compact model family. Availability varies by product."
-    },
-    {
-      "title": "Nscale’s ByteDance GPU deal faces scrutiny under US rules",
-      "date": "2026-11-19",
-      "source": "https://dataphoenix.info/news/nscale-bytedance-remote-compute-chip-curbs",
-      "category": "Policy",
-      "status": "Reported",
-      "summary": "Bloomberg reports the agreement to provide AI compute faces scrutiny under the US remote-compute rule effective Nov 19. Public records do not establish a deal-specific licensing determination or any change in service."
-    },
-    {
-      "title": "Samsung puts HBM veteran Sang Joon Hwang in charge of memory",
-      "date": "2026-11-19",
-      "source": "https://9to5google.com/2026/11/19/samsung-mobile-division-lead-choi-won-joon/",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Samsung named former memory development lead Sang Joon Hwang to run its memory business and Won-Joon Choi to lead mobile. Both co-CEOs remain in place."
-    },
-    {
-      "title": "Intuit agrees to sell Mailchimp to Bending Spoons for $3.68B",
-      "date": "2026-11-19",
-      "source": "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "The deal includes about $3.31B in cash and $368M of Bending Spoons stock. Intuit says the sale sharpens its focus on AI-native small-business tools. It expects an early 2027 close, subject to approvals."
-    },
-    {
-      "title": "House lawmakers launch bipartisan AI Safety and Innovation Caucus",
-      "date": "2026-11-19",
-      "source": "https://whitesides.house.gov/2026/11/19/reps-whitesides-moran-and-beyer-launch-first-congressional-caucus-focused-on-ai-safety-and-innovation/",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "Reps. George Whitesides, Nathaniel Moran and Don Beyer launched a bipartisan caucus to study AI security risks and develop targeted safeguards. The launch is not legislation or a rule change."
     }
   ]
 }
