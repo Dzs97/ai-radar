@@ -187,7 +187,7 @@ function dayKey(row) {
 const displayDay = key => key ? dayLabel.format(new Date(key + 'T12:00:00Z')) : 'Date not recorded';
 
 function link(text, href) {
-  return href ? '<a class="source" href="' + e(href) + '">' + e(text) + ' ↗</a>' : '';
+  return href ? '<a class="source" href="' + e(href) + '" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">' + e(text) + ' ↗</a>' : '';
 }
 
 function source(row) {
