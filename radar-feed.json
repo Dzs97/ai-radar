@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-26T00:58:51.802Z",
+  "publishedAt": "2026-11-26T01:44:58.230Z",
   "stories": [
+    {
+      "title": "Anthropic details its Messages API migration from Python to Rust",
+      "date": "2026-11-25",
+      "source": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Anthropic says the Rust service uses about 70% less CPU per request and cuts median time to first token by about 20%. Engineers used the existing Python service and shadowed production traffic to check behavior during the Claude-assisted migration."
+    },
+    {
+      "title": "Pentagon reportedly weighed wartime law before Nvidia reinstated Jensen Huang",
+      "date": "2026-11-25",
+      "source": "https://www.washingtonpost.com/technology/2026/11/25/hegseth-pentagon-officials-floated-using-wartime-law-reappoint-nvidia-ceo/",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "The Washington Post reports that officials discussed using the Defense Production Act to pressure Nvidia to bring back Huang. The law was discussed, not invoked, and this is not a new leadership change. The full report may require a subscription."
+    },
+    {
+      "title": "Neuralink says FDA cleared it to start a pivotal ALS study",
+      "date": "2026-11-25",
+      "source": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "Neuralink says it can launch its LINK pivotal trial to study whether its implanted interface helps restore communication for people with ALS. The authorization is for the study, not commercial approval."
+    },
     {
       "title": "Coforge pairs AI remediation agents with forward-deployed engineers",
       "date": "2026-11-25",
@@ -97,6 +121,30 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
+    },
+    {
+      "title": "42 attorneys general oppose Character.AI’s planned asset and data sale",
+      "date": "2026-11-24",
+      "source": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "A bipartisan coalition objected to a bankruptcy auction scheduled for December 1. California’s attorney general says the sale would include private chats and data from more than 21 million U.S. accounts, including more than 2.1 million registered to minors."
+    },
+    {
+      "title": "Transluce co-founder Sarah Schwettmann says she’s joining Thinking Machines Lab",
+      "date": "2026-11-24",
+      "source": "https://talent.dinq.me/?region=us",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Schwettmann publicly said she is joining Thinking Machines Lab to work on model behavior, alignment and character, after co-founding and serving as chief scientist at Transluce. She did not specify a job title. AI Scout links her original announcement."
+    },
+    {
+      "title": "YC’s Versine launches an MCP for agent-assisted payments",
+      "date": "2026-11-24",
+      "source": "https://news.ycombinator.com/item?id=50634426",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "The Fall 2026 YC startup launched a tool for agents to send and request money. Payments require the user’s approval by default, with limited standing permissions for trusted contacts."
     },
     {
       "title": "New York signs a five-year moratorium on AI chatbot toys",
@@ -425,6 +473,14 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
+    },
+    {
+      "title": "Agentic Algorithm Engineering team shares an agent skill for code optimization",
+      "date": "2026-11-23",
+      "source": "https://news.ycombinator.com/item?id=50611593",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The research team’s Show HN describes a tool that tests explicit performance hypotheses against benchmarks and correctness checks, then produces patches for review. Its published speedups apply to the examples tested."
     },
     {
       "title": "Figma makes its agent generally available in FigJam and Slides",
@@ -1945,62 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Langfuse published guidance on evaluating agents that decide when to act, not just how to respond."
-    },
-    {
-      "title": "Alibaba reports 53% growth in AI Cloud and Compute Services",
-      "date": "2026-11-19",
-      "source": "https://www.alibabagroup.com/en-US/document-2060147792046718976",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "Alibaba reported 53% growth in its AI Cloud and Compute Services business."
-    },
-    {
-      "title": "House lawmakers release outline of forthcoming SAFE AI Act",
-      "date": "2026-11-19",
-      "source": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9310",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "Lawmakers released a legislative outline; it is not an enacted AI law."
-    },
-    {
-      "title": "Deutsche Telekom’s T.Capital discloses €100M investment in Mistral",
-      "date": "2026-11-19",
-      "source": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/deutsche-telekom-advances-sovereign-ai-in-germany",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The telecommunications group disclosed an investment by T.Capital as part of its sovereign-AI push."
-    },
-    {
-      "title": "Modern Industrials raises $6M seed for industrial AI deployments",
-      "date": "2026-11-19",
-      "source": "https://www.globenewswire.com/news-release/2026/11/19/3406448/0/en/modern-industrials-raises-6m-to-deploy-custom-ai-solutions-to-manufacturers-and-distributors.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company announced funding to help manufacturers and distributors deploy AI systems."
-    },
-    {
-      "title": "Onlook announces its rebuilt agentic visual editor on Launch HN",
-      "date": "2026-11-19",
-      "source": "https://news.ycombinator.com/item?id=50562320",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "The founders announced a rebuilt visual editor for designing and editing interfaces with agents."
-    },
-    {
-      "title": "Valkey 9.2 adds forkless snapshots, compressed replication and ACL roles",
-      "date": "2026-11-19",
-      "source": "https://valkey.io/blog/valkey-9.2-release/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "The open-source data store adds forkless snapshots, compressed replication and access-control roles."
-    },
-    {
-      "title": "Together AI announces distributed storage accelerator",
-      "date": "2026-11-19",
-      "source": "https://www.together.ai/blog/introducing-together-storage-accelerator",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Together AI announced a storage accelerator for distributed AI workloads."
     }
   ]
 }
