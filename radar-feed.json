@@ -1,14 +1,38 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-25T23:09:11.230Z",
+  "publishedAt": "2026-11-26T00:58:51.802Z",
   "stories": [
     {
-      "title": "New York signs a five-year moratorium on AI chatbot toys",
-      "date": "2026-11-24",
-      "source": "https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A",
-      "category": "Policy",
+      "title": "Coforge pairs AI remediation agents with forward-deployed engineers",
+      "date": "2026-11-25",
+      "source": "https://nsearchives.nseindia.in/corporate/COFORGE_25112026134625_SignedIntimationofPressReleasellNovember252026.pdf",
+      "category": "Security",
       "status": "Announced",
-      "summary": "Gov. Kathy Hochul signed a measure covering the manufacture, distribution and sale of children’s toys with integrated AI companions in New York. It’s a targeted law, not a ban on all chatbots."
+      "summary": "Coforge expanded its Nuuron security service to pair AI agents with forward-deployed engineers and human approval checkpoints. It is a deployment model, not a hiring announcement."
+    },
+    {
+      "title": "GitLab adds Gemini 4 Neon to Duo Agent Platform",
+      "date": "2026-11-25",
+      "source": "https://about.gitlab.com/blog/gemini-4-neon-on-gitlab/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "GitLab added Google’s model to its agent platform for multi-file changes. On GitLab’s own test, it opened merge requests for every task and passed the tests on 76.7%; those results are not a guarantee for production code."
+    },
+    {
+      "title": "Every raises $17.5M for AI tools, education and consulting",
+      "date": "2026-11-25",
+      "source": "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "IA Ventures led the Series A at a $110M post-money valuation. Every says it turns experiments with frontier models into software, training and advice for teams adopting AI."
+    },
+    {
+      "title": "Andreessen Horowitz reportedly discusses raising about $20B",
+      "date": "2026-11-25",
+      "source": "https://www.axios.com/pro/all-deals/2026/11/25/andreessen-horowitz-20b-fundraise",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Axios Pro reports that Andreessen Horowitz is in talks to raise about $20B across its next set of funds. That is a reported fundraising target, not capital already raised or committed to AI. The full Axios Pro article requires a subscription."
     },
     {
       "title": "FCC gives SpaceX conditional approval for orbital data centers",
@@ -17,14 +41,6 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "The FCC granted conditional authority for up to one million Starmind satellites. That is a regulatory ceiling, not satellites launched or AI compute available today."
-    },
-    {
-      "title": "OpenAI posts math preprints on linear programming and polytope geometry",
-      "date": "2026-11-24",
-      "source": "https://github.com/openai/math/commit/3344da59991ed94f9ba711217b29c1d760badfa6",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The batch claims a counterexample to the polynomial Hirsch conjecture and a strongly polynomial algorithm for linear programming, with Lean materials linked for that family of results. The publication is verified; the claims still need independent scrutiny."
     },
     {
       "title": "ElevenLabs reportedly discusses a 2027 round at a $33B target",
@@ -81,6 +97,22 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
+    },
+    {
+      "title": "New York signs a five-year moratorium on AI chatbot toys",
+      "date": "2026-11-24",
+      "source": "https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Gov. Kathy Hochul signed a measure covering the manufacture, distribution and sale of children’s toys with integrated AI companions in New York. It’s a targeted law, not a ban on all chatbots."
+    },
+    {
+      "title": "OpenAI posts math preprints on linear programming and polytope geometry",
+      "date": "2026-11-24",
+      "source": "https://github.com/openai/math/commit/3344da59991ed94f9ba711217b29c1d760badfa6",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The batch claims a counterexample to the polynomial Hirsch conjecture and a strongly polynomial algorithm for linear programming, with Lean materials linked for that family of results. The publication is verified; the claims still need independent scrutiny."
     },
     {
       "title": "Walmart opens in-chat checkout to Meta’s Muse",
@@ -1969,38 +2001,6 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "Together AI announced a storage accelerator for distributed AI workloads."
-    },
-    {
-      "title": "AWS Cognito adds registration and metadata support for agent clients",
-      "date": "2026-11-19",
-      "source": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-dynamic-client-registration/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "AWS announced dynamic client registration and client metadata for agent-facing integrations."
-    },
-    {
-      "title": "Amazon signs deal for Decart optimization technology and team",
-      "date": "2026-11-18",
-      "source": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "On November 23 Amazon confirmed it signed for the technology behind the Decart Optimization Stack and plans to bring over its three co-founders and AI researchers and engineers. The deal is pending close, and Amazon did not disclose the price."
-    },
-    {
-      "title": "Cloudflare’s Workers AI research team releases two open-weight extraction models",
-      "date": "2026-11-18",
-      "source": "https://blog.cloudflare.com/open-clairic/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Cloudflare’s Workers AI Superintelligence team published open weights for the 27B Clairic and 9B Clairic-flash document-extraction models, both also available on Workers AI."
-    },
-    {
-      "title": "JEDEC previews draft DDR6 memory specifications",
-      "date": "2026-11-18",
-      "source": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-11-18-jedec-previews-next-generation-ddr6-dram-higher-performance-greater-capacity-improved-power-efficiency-and-data-center-class-reliability",
-      "category": "Compute",
-      "status": "Preview",
-      "summary": "JEDEC previewed its in-development DDR6 main-memory standard, targeting an initial 12.8 GT/s for registered DIMMs and a narrower module design for denser server memory. The draft is not a final standard or a hardware launch."
     }
   ]
 }
