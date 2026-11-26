@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-26T01:44:58.230Z",
+  "publishedAt": "2026-11-26T03:04:06.616Z",
   "stories": [
+    {
+      "title": "Entire previews India-hosted AI code review with Sarvam",
+      "date": "2026-11-25",
+      "source": "https://entire.com/blog/introducing-sarvam-ai-for-a-sovereign-software-loop-in-india",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Entire already hosted Git in India. The new preview lets teams with India as their primary region run Sarvam models for code review there too, keeping code, review runs and model inference in-country, according to Entire."
+    },
+    {
+      "title": "CBS traces Nvidia’s advanced-chip sales through Chinese-owned U.S. companies",
+      "date": "2026-11-25",
+      "source": "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "CBS News found at least two California buyers of advanced Nvidia chips with Chinese parent companies. It reported that some chips were sold or leased onward in Asia. The reporting does not establish that Nvidia violated export controls."
+    },
+    {
+      "title": "Zed previews per-thread settings for coding agents",
+      "date": "2026-11-25",
+      "source": "https://zed.dev/releases/preview/1.31.0",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Version 1.31.0 Preview lets users change the model, profile and thinking effort per thread without changing defaults. It also adds remote project skills and shows subagents in ACP sessions."
+    },
+    {
+      "title": "1Password discloses customer contact-data exposure; says vaults were unaffected",
+      "date": "2026-11-25",
+      "source": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "1Password says an attacker copied names and email addresses for some customers after an employee’s GitHub account was compromised. The company says vault contents and the keys that protect them were not accessed."
+    },
+    {
+      "title": "Chip curbs reportedly slow financing for Asian AI data centers",
+      "date": "2026-11-25",
+      "source": "https://ca.finance.yahoo.com/news/billions-data-center-deals-grind-160100809.html/",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "Bloomberg reports that lenders paused or slowed deals tied to Chinese tech companies, including work on a proposed $6.6B loan to Bridge Data Centres. The financing has not been reported canceled."
+    },
     {
       "title": "Anthropic details its Messages API migration from Python to Rust",
       "date": "2026-11-25",
@@ -121,6 +161,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
+    },
+    {
+      "title": "Apple confirms worldwide removal of MiniMax’s Talkie app",
+      "date": "2026-11-24",
+      "source": "https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children",
+      "category": "Policy",
+      "status": "Completed",
+      "summary": "The Bureau and ABC reported that Apple confirmed the worldwide removal of the AI companion app after the outlets shared child-safety findings. The Bureau said it was still available on Google Play when it published."
     },
     {
       "title": "42 attorneys general oppose Character.AI’s planned asset and data sale",
@@ -1953,54 +2001,6 @@
       "category": "Deals",
       "status": "Announced",
       "summary": "The companies announced a strategic drug-discovery research collaboration."
-    },
-    {
-      "title": "ADP completes acquisition of ZenBusiness",
-      "date": "2026-11-19",
-      "source": "https://mediacenter.adp.com/2026-11-19-ADP-Acquires-ZenBusiness",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "ADP announced that it acquired the small-business formation platform."
-    },
-    {
-      "title": "Mastra launches a gateway for 500+ models",
-      "date": "2026-11-19",
-      "source": "https://mastra.ai/blog/announcing-mastra-gateway",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Mastra announced a single gateway that gives developers access to more than 500 models."
-    },
-    {
-      "title": "LATO raises $4.7M seed for AI-led due diligence interviews",
-      "date": "2026-11-19",
-      "source": "https://www.smok.vc/why-we-invested-in-lato-labs/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The startup is building AI-led diligence interviews for investment teams."
-    },
-    {
-      "title": "Koch tests HappyRobot agents for HR and recruiting workflows",
-      "date": "2026-11-19",
-      "source": "https://www.prnewswire.com/news-releases/koch-and-happyrobot-reimagining-hr-with-ai-agents-302945800.html",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "The companies said they are testing AI agents for HR and recruiting workflows."
-    },
-    {
-      "title": "LangChain launches LangSmith Tool Gateway in public beta",
-      "date": "2026-11-19",
-      "source": "https://www.langchain.com/blog/langsmith-tool-gateway",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "The public beta brings tool access and management to teams building agents with LangSmith."
-    },
-    {
-      "title": "Langfuse publishes guidance on evaluating proactive agents",
-      "date": "2026-11-19",
-      "source": "https://langfuse.com/blog/2026-11-19-evaluating-proactive-agents",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Langfuse published guidance on evaluating agents that decide when to act, not just how to respond."
     }
   ]
 }
