@@ -636,8 +636,9 @@ function sourceDirectory() {
 }
 
 export function render({ rows, checked, more }, config) {
-  const latest = rows.slice(0, 5);
-  const earlier = Object.groupBy(rows.slice(5), dayKey);
+  const latestCount = 8;
+  const latest = rows.slice(0, latestCount);
+  const earlier = Object.groupBy(rows.slice(latestCount), dayKey);
   const counts = new Map();
   for (const { category } of rows) if (category) counts.set(category, (counts.get(category) ?? 0) + 1);
   const categories = [...counts.keys()].sort();
@@ -656,7 +657,7 @@ export function render({ rows, checked, more }, config) {
     + '<a class="skip" href="#latest">Skip to latest stories</a><header class="wrap top"><div class="intro">'
     + '<span class="tag"><i class="dot" aria-hidden="true"></i> ' + (config.publicFeed ? 'Public-source feed' : 'Private feed') + '</span>'
     + '<button class="theme-switch" id="theme-switch" type="button" aria-pressed="false" hidden>Dark mode</button></div>'
-    + mast(latest) + '<div class="navigation"><nav aria-label="Sections"><a href="#latest">Latest stories</a><a href="#archive">Archive</a>'
+    + mast(latest.slice(0, BLIP_POSITIONS.length)) + '<div class="navigation"><nav aria-label="Sections"><a href="#latest">Latest stories</a><a href="#archive">Archive</a>'
     + (categories.includes('People') ? '<a id="talent-news" href="#latest" hidden>Talent news</a>' : '')
     + '<a href="#sources">Sources</a></nav>'
     + '<form class="search" id="search" role="search"><label class="sr-only" for="q">Find stories</label><input id="q" type="search" autocomplete="off" placeholder="Search stories">'
