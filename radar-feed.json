@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-26T03:04:06.616Z",
+  "publishedAt": "2026-11-26T04:59:30.105Z",
   "stories": [
+    {
+      "title": "OpenAI starts merging Chat and Work for a small group of users",
+      "date": "2026-11-25",
+      "source": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "TechCrunch reports that OpenAI has begun merging Chat and Work for a small group of users. OpenAI says a shared ChatGPT and Codex allowance will roll out more broadly in December for Plus, Pro and Business; Instant chat won’t count against it."
+    },
+    {
+      "title": "AI-focused Situational Awareness reportedly lost 65% in Q3",
+      "date": "2026-11-25",
+      "source": "https://ca.marketscreener.com/news/situational-awareness-lost-65-after-fees-in-third-quarter-wsj-reports-ce7851d8dc8bf021",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "The Wall Street Journal, citing a letter to investors, reports that Leopold Aschenbrenner’s hedge fund fell 65% after fees in Q3 but was still up 88.5% for the year through September. Those are fund returns, not a measure of the broader AI market."
+    },
     {
       "title": "Entire previews India-hosted AI code review with Sarvam",
       "date": "2026-11-25",
@@ -1985,22 +2001,6 @@
       "category": "Compute",
       "status": "Proposed",
       "summary": "The companies filed a proposed transmission project to unlock additional power capacity in the Columbus area."
-    },
-    {
-      "title": "Natural launches Accept for agent card payments",
-      "date": "2026-11-19",
-      "source": "https://www.prnewswire.com/news-releases/natural-launches-accept-to-allow-ai-agents-to-take-card-payments-302945809.html",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Accept lets businesses take card payments initiated by AI agents."
-    },
-    {
-      "title": "Merck and Isomorphic Labs announce strategic research collaboration",
-      "date": "2026-11-19",
-      "source": "https://www.merck.com/news/merck-and-isomorphic-labs-enter-strategic-research-collaboration/",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "The companies announced a strategic drug-discovery research collaboration."
     }
   ]
 }
