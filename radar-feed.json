@@ -1,7 +1,111 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-26T04:59:30.105Z",
+  "publishedAt": "2026-11-26T17:02:47.530Z",
   "stories": [
+    {
+      "title": "Nvidia reportedly pauses AI server shipments to four Southeast Asian countries",
+      "date": "2026-11-26",
+      "source": "https://www.freemalaysiatoday.com/category/highlight/2026/11/26/nvidia-halts-chip-shipments-to-southeast-asia-ft-reports",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "The Financial Times says Nvidia told partners to halt shipments to Malaysia, Singapore, Thailand and Indonesia amid tighter U.S. export controls. It’s unclear how long the pause will last."
+    },
+    {
+      "title": "Z.ai’s next flagship reportedly slips",
+      "date": "2026-11-26",
+      "source": "https://www.devdiscourse.com/article/international/4012458-exclusive-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say",
+      "category": "Models & tools",
+      "status": "Reported",
+      "summary": "Reuters says GLM-5.5 missed an internal November goal and could arrive in Q1 2027 or later. Z.ai hasn’t confirmed a launch date."
+    },
+    {
+      "title": "Dutch government pushes back on proposed ASML export curbs",
+      "date": "2026-11-26",
+      "source": "https://nltimes.nl/2026/11/26/netherlands-draws-line-us-plan-restrict-asml-exports-china",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "The trade minister told Parliament that the Netherlands is working to remove the MATCH Act from the U.S. defense bill. The proposal could restrict ASML’s China business further; it hasn’t passed."
+    },
+    {
+      "title": "Together AI is hiring an applied AI FDE in SF",
+      "date": "2026-11-26",
+      "source": "https://job-boards.greenhouse.io/togetherai/jobs/5302781007",
+      "category": "People",
+      "status": "Opening",
+      "summary": "The early hire on its Applied AI Inference team takes customers from proof of concept to production, including model selection, evals and coding-agent integrations. This is an opening, not a hire."
+    },
+    {
+      "title": "Dubai’s XEBO.ai announces a $10.5M Series A",
+      "date": "2026-11-26",
+      "source": "https://www.prnewswire.com/news-releases/xeboai-raises-10-5-million-in-series-a-funding-from-emirates-growth-fund-302951035.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Emirates Growth Fund is the customer-feedback analytics startup’s first institutional investor. XEBO.ai says it plans to expand in the Gulf and U.S. and hire senior leaders; it hasn’t announced specific openings."
+    },
+    {
+      "title": "Hugging Face publishes a small-model multi-agent training experiment",
+      "date": "2026-11-26",
+      "source": "https://huggingface.co/blog/training-swarms",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Four instances of a shared small model solved 26 of 32 held-out tasks in an experiment with deliberately split information. Token savings were measured on training batches, not held-out runs."
+    },
+    {
+      "title": "Former Claude Code engineer Thariq Shihipar joins OpenAI",
+      "date": "2026-11-25",
+      "source": "https://runtimewire.com/article/thariq-shihipar-confirms-he-joined-openai-after-leaving-anthropic",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Shihipar announced that he joined OpenAI after leaving Anthropic, where he worked on Claude Code. He hasn’t announced his new role or team."
+    },
+    {
+      "title": "Monzo cofounder Tom Blomfield reportedly leaves Anthropic",
+      "date": "2026-11-25",
+      "source": "https://tech.eu/2026/11/25/tom-blomfield-leaves-anthropic-after-less-than-six-months/",
+      "category": "People",
+      "status": "Reported",
+      "summary": "Tech.eu reports he left the compute team less than six months after joining from Y Combinator. Anthropic declined to comment; his next role isn’t confirmed."
+    },
+    {
+      "title": "OpenAI corrects GPT-6.2 usage undercount",
+      "date": "2026-11-25",
+      "source": "https://maccus.fr/en/gpt-6-2-usage-limits/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "OpenAI says most accounts had usage undercounted at launch. Compared with last week, users can hit limits 40% faster on Astra and 25% faster on Sol. No retroactive charges; OpenAI announced one extra usage reset."
+    },
+    {
+      "title": "GitHub changes who pays for Copilot code review by default",
+      "date": "2026-11-25",
+      "source": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "From December 30, reviews by licensed Business and Enterprise members default to the eligible repo-owning organization if no preference is saved. Existing choices and the separate unlicensed-user setting stay intact."
+    },
+    {
+      "title": "OpenHands lets teams sync workflows without activating them elsewhere",
+      "date": "2026-11-25",
+      "source": "https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "OpenHands v1.46.0 lets teams version workflows via Git Sync while keeping activation local. It also adds organization controls to discover and revoke shared conversations."
+    },
+    {
+      "title": "Command Code announces MOAT pricing on selected models",
+      "date": "2026-11-25",
+      "source": "https://commandcode.ai/docs/moat",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Command Code offers a personal membership at an advertised $5 per month billed annually, with discounts on selected models. It supports OpenAI- and Anthropic-compatible APIs."
+    },
+    {
+      "title": "Microsoft reports wider threat-group adoption of ARTEX",
+      "date": "2026-11-25",
+      "source": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Microsoft reports observing additional state-linked and financially motivated actors using ARTEX, including Salt Typhoon. It recommends securing credentials and monitoring behavior."
+    },
     {
       "title": "OpenAI starts merging Chat and Work for a small group of users",
       "date": "2026-11-25",
@@ -177,6 +281,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
+    },
+    {
+      "title": "Nvidia publishes research-only Nemotron-Labs-Image weights",
+      "date": "2026-11-24",
+      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Nvidia released the autoregressive image generator with its tokenizer and inference code for noncommercial research and evaluation. The broader VisualCreation system is not included."
     },
     {
       "title": "Apple confirms worldwide removal of MiniMax’s Talkie app",
@@ -981,10 +1093,10 @@
     {
       "title": "OpenRouter removes three inference providers after privacy findings",
       "date": "2026-11-21",
-      "source": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "source": "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087",
       "category": "Security",
       "status": "Announced",
-      "summary": "OpenRouter reported provider-side data processing issues and removed three providers. It withdrew zero-data-retention eligibility from 125 endpoints, including precautionary removals."
+      "summary": "OpenRouter removed three providers after reporting inference data-handling problems. In a November 26 update, a Dragos researcher identified MiniMax to Reuters; MiniMax says its security system stored and opened some links but denies retaining full conversations or finding evidence of third-party disclosure in the traffic reviewed."
     },
     {
       "title": "Together AI discloses exposure of some serverless inference requests",
@@ -1889,118 +2001,6 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "NVIDIA says the companies are expanding access to Azure virtual machines powered by Vera Rubin NVL72, adding more NVIDIA models and customization tools to Microsoft Foundry, and extending options for running AI at the edge."
-    },
-    {
-      "title": "Everful announces $48.5M Series A",
-      "date": "2026-11-19",
-      "source": "https://www.prnewswire.com/news-releases/everful-raises-48-5-million-series-a-to-build-the-ai-infrastructure-layer-for-global-commerce-302945945.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company plans to expand its AI-powered retail sourcing business in the US and Europe."
-    },
-    {
-      "title": "Gemini API previews on-demand tool schemas",
-      "date": "2026-11-19",
-      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Tool Retrieval lets agents request tool definitions as needed rather than passing a full catalog in the prompt. It supports remote MCP servers."
-    },
-    {
-      "title": "House committee publishes data on past AI-chip licenses",
-      "date": "2026-11-19",
-      "source": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "The committee reported more than 879,000 approvals against about 3.4 million requested chips. The figures count approvals, not shipments."
-    },
-    {
-      "title": "Gemini rolls out computer use on Mac",
-      "date": "2026-11-19",
-      "source": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Google’s Mac release lets Gemini use apps, files, and the web to automate tasks."
-    },
-    {
-      "title": "Fujitsu expands its Google Cloud AI partnership",
-      "date": "2026-11-19",
-      "source": "https://global.fujitsu/en-global/pr/news/2026/11/19-01",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "The companies expanded their partnership to help customers deploy AI."
-    },
-    {
-      "title": "Google selects Blue Origin for Project Suncatcher",
-      "date": "2026-11-19",
-      "source": "https://www.blueorigin.com/news/google-selects-new-glenn-for-project-suncatcher",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "The research satellite mission, targeted for Q1 2029, will explore space-based machine learning compute."
-    },
-    {
-      "title": "Google details a simulated web for testing browser agents",
-      "date": "2026-11-19",
-      "source": "https://blog.google/security/mirror-dimension-for-agents/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Google described how Chrome can test agents against realistic browser workflows isolated from the live web."
-    },
-    {
-      "title": "Mayank Kishore joins Antioch’s Deployments & Strategy team",
-      "date": "2026-11-19",
-      "source": "https://pushinweight.ai/posts/2123438274207219802/?lang=en",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Antioch announced that Kishore joined its Deployments & Strategy team after helping build Harvey Vault."
-    },
-    {
-      "title": "Dru Rai joins Botcopy as strategic advisor",
-      "date": "2026-11-19",
-      "source": "https://www.prnewswire.com/news-releases/former-new-york-state-cio-dru-rai-joins-botcopy-to-redefine-the-ai-front-door-for-public-services-302944669.html",
-      "category": "People",
-      "status": "Announced",
-      "summary": "The former New York State CIO will advise the board and leadership on public-sector growth."
-    },
-    {
-      "title": "Jonas Wiedermann-Möller joins Hugging Face’s Open Alignment team",
-      "date": "2026-11-19",
-      "source": "https://jowimo.com/cv",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Wiedermann-Möller says his work focuses on AI agent swarms and incident reproduction."
-    },
-    {
-      "title": "Microsoft previews running one local AI model across USB4-connected Windows PCs",
-      "date": "2026-11-19",
-      "source": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602",
-      "category": "Compute",
-      "status": "Preview",
-      "summary": "The Windows preview uses RDMA over USB4 to connect PCs and run a larger local model across them."
-    },
-    {
-      "title": "Canva adds generative AI opt-out controls",
-      "date": "2026-11-19",
-      "source": "https://www.canva.com/newsroom/news/ai-controls-canva/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Canva says the controls let users opt out of generative AI features."
-    },
-    {
-      "title": "Wilgot raises $3M seed for product discovery in AI shopping",
-      "date": "2026-11-19",
-      "source": "https://industrifonden.com/news-insights/wilgot-raises-3-million-seed-round-to-increase-product-visibility-in-shoppers-ai-search-results",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Industrifonden announced a seed round for tools that help products show up in AI-assisted shopping searches."
-    },
-    {
-      "title": "Google and Ohio Power file proposed Columbus transmission upgrade",
-      "date": "2026-11-19",
-      "source": "https://www.googlecloudpresscorner.com/2026-11-19-Google-and-Ohio-Power-Company-Announce-New-Initiative-to-Unlock-New-Capacity-with-Advanced-Transmission-Technology",
-      "category": "Compute",
-      "status": "Proposed",
-      "summary": "The companies filed a proposed transmission project to unlock additional power capacity in the Columbus area."
     }
   ]
 }
