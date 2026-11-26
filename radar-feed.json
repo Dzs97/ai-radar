@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-26T17:02:47.530Z",
+  "publishedAt": "2026-11-26T19:07:50.540Z",
   "stories": [
+    {
+      "title": "SAP reportedly weighs cutting at least 10,000 jobs",
+      "date": "2026-11-26",
+      "source": "https://thenextweb.com/news/sap-job-cuts-10000-ai-restructuring-bloomberg",
+      "category": "People",
+      "status": "Reported",
+      "summary": "Bloomberg reports that SAP is considering cuts of about 9% of its workforce, with product, engineering and sales in focus. The plan is not final, and SAP did not confirm cuts."
+    },
+    {
+      "title": "Bank of England flags risks in AI financing",
+      "date": "2026-11-26",
+      "source": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "The Bank estimates hyperscalers’ total potential exposure at just over $4 trillion, including debt and off-balance-sheet commitments. It warns that circular financing can obscure who bears the risk."
+    },
+    {
+      "title": "Altair raises $100M for low-power connectivity chips",
+      "date": "2026-11-26",
+      "source": "https://www.calcalistech.com/ctechnews/article/m3h4xzamw",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The Israeli Sony spinout raised a Series A led by Maverick Silicon. It plans to use the money to bring a low-power modem for wearables and industrial devices into production in 2027."
+    },
+    {
+      "title": "WaterSense raises €5.75M for water-quality monitoring",
+      "date": "2026-11-26",
+      "source": "https://www.startup.eu/investments/watersense-5-75-m-pre-seed-11-2026",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The Warsaw startup plans to expand a network that combines autonomous sensors with forecasting software. b2venture and Movens Capital co-led the pre-seed."
+    },
     {
       "title": "Nvidia reportedly pauses AI server shipments to four Southeast Asian countries",
       "date": "2026-11-26",
@@ -49,6 +81,46 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Four instances of a shared small model solved 26 of 32 held-out tasks in an experiment with deliberately split information. Token savings were measured on training batches, not held-out runs."
+    },
+    {
+      "title": "Cognition brings Devin Bots into one dashboard",
+      "date": "2026-11-25",
+      "source": "https://docs.devin.ai/work-with-devin/bots/all-bots",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Devin’s new Org Charts view lets teams see running sessions and spot tasks that need human attention. Canvas, list and gallery views organize the same bots."
+    },
+    {
+      "title": "Pydantic introduces Pax, a modular terminal coding agent",
+      "date": "2026-11-25",
+      "source": "https://pydantic.dev/articles/pax-harness-beta",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Pax ships in beta with swappable models and plugins, including its coding agent. Developers can also run their own Pydantic AI agent in the terminal interface."
+    },
+    {
+      "title": "S&P puts Nvidia’s AA credit rating on negative watch",
+      "date": "2026-11-25",
+      "source": "https://www.investing.com/news/stock-market-news/sp-global-places-nvidia-rating-on-creditwatch-negative-on-rising-management-and-governance-risks-5051352",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "The agency cited governance and board-oversight concerns after Jensen Huang’s reinstatement. The AA rating has not been downgraded."
+    },
+    {
+      "title": "Artificial Analysis tests language models on a simulated humanoid",
+      "date": "2026-11-25",
+      "source": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+      "category": "Robotics",
+      "status": "Preview",
+      "summary": "GPT-6.2 Astra led with 71.0 points and completed 61 of 100 episodes. No tested model reliably loaded the dishwasher; none put a piece of laundry in the machine. These were simulated tasks."
+    },
+    {
+      "title": "EU proposes a sovereign tech equity fund alongside the Quantum Act",
+      "date": "2026-11-25",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "The European Commission proposed the Quantum Act and laid groundwork for a Sovereign Tech Equity Fund. The proposal does not establish a fixed budget or make funds available."
     },
     {
       "title": "Former Claude Code engineer Thariq Shihipar joins OpenAI",
@@ -1929,78 +2001,6 @@
       "category": "People",
       "status": "Opening",
       "summary": "Avora’s in-person SF role covers evals, inference pipelines and agent tooling for dental operations. The listing was active Nov 19; its original posting date was not verified."
-    },
-    {
-      "title": "Dutch privacy watchdog advises against buying AI camera glasses",
-      "date": "2026-11-19",
-      "source": "https://live.euronext.com/en/financial-news/dutch-privacy-watchdog-ap-advises-consumers-not-purchase-smart-glasses",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "The Dutch privacy watchdog advised consumers not to buy AI camera glasses after examining six models and identifying privacy and safety concerns. This is advice, not a ban."
-    },
-    {
-      "title": "Nodal Networks raises $11.3M for port and rail AI",
-      "date": "2026-11-19",
-      "source": "https://www.streetinsider.com/Business%2BWire/Nodal%2BNetworks%2BRaises%2B%2411.3%2BMillion%2Bto%2BTackle%2BGlobal%2BShipping%2BBottlenecks%2Bwith%2BAI-Powered%2BDecision%2BIntelligence/27373989.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Nodal announced an $11.3M seed led by Eniac Ventures to build AI decision tools for container terminals. It says the funding will expand engineering, deployment and commercial work."
-    },
-    {
-      "title": "Mindgruve names Steve Terjeson VP of Technology",
-      "date": "2026-11-19",
-      "source": "https://www.prnewswire.com/news-releases/mindgruve-appoints-former-wpp-executive-steve-terjeson-as-vice-president-of-technology-302946026.html",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Mindgruve says the former WPP Choreograph executive will lead software and data engineering and guide the company’s AI strategy."
-    },
-    {
-      "title": "Google opens Genie 4 to developers in the Gemini API",
-      "date": "2026-11-19",
-      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Google says developers can access the world model through the Interactions API and AI Studio, following the Project Genie rollout."
-    },
-    {
-      "title": "Sentry lists an SF Forward Deployed Engineer opening",
-      "date": "2026-11-19",
-      "source": "https://sentry.io/careers/9b759583-60d2-4673-9da6-026731956300/",
-      "category": "People",
-      "status": "Opening",
-      "summary": "Sentry says the hybrid SF role helps build its forward-deployed function and ships integrations in customer codebases. The listing was active on Nov 19; the posting date was not verified."
-    },
-    {
-      "title": "DeepMind Institute publishes an essay on possible paths beyond AGI",
-      "date": "2026-11-19",
-      "source": "https://institute.deepmind.com/essays/what-comes-after-agi/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Tim Genewein considers scaling, new learning methods and coordination as possible paths. This is an essay, not a capability or policy announcement."
-    },
-    {
-      "title": "AWS details cross-Region routing for SageMaker inference",
-      "date": "2026-11-19",
-      "source": "https://aws.amazon.com/blogs/machine-learning/keep-inference-running-through-regional-capacity-shortfalls-with-cross-region-inference-routing-in-amazon-sagemaker-ai/",
-      "category": "Compute",
-      "status": "Published",
-      "summary": "AWS describes using endpoints across Regions to keep inference running when a destination lacks capacity."
-    },
-    {
-      "title": "NVIDIA reportedly nears deal for Inception",
-      "date": "2026-11-19",
-      "source": "https://www.llms.blog/posts/nvidia-is-in-advanced-talks-to-buy-inception-the-diffusion-llm-lab-that-just-closed-its-doors",
-      "category": "Deals",
-      "status": "Reported",
-      "summary": "The Information reported talks for a deal worth more than $500M. Inception develops diffusion language models; the deal is not confirmed."
-    },
-    {
-      "title": "NVIDIA and Microsoft expand their AI infrastructure partnership",
-      "date": "2026-11-19",
-      "source": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "NVIDIA says the companies are expanding access to Azure virtual machines powered by Vera Rubin NVL72, adding more NVIDIA models and customization tools to Microsoft Foundry, and extending options for running AI at the edge."
     }
   ]
 }
