@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-27T03:01:15.888Z",
+  "publishedAt": "2026-11-27T05:06:24.468Z",
   "stories": [
+    {
+      "title": "JERA reportedly in talks with Anthropic and Meta over data centers near Tokyo",
+      "date": "2026-11-27",
+      "source": "https://www.channelnewsasia.com/business/japans-jera-enters-talks-anthropic-meta-build-data-centres-nikkei-reports-6586021",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "Nikkei reports that Japan’s largest power generator is talking to Anthropic, Meta and other U.S. tech companies about building data centers beside its power plants. No customer deal was announced."
+    },
     {
       "title": "Korben raises €10.2M for AI software that runs service robots",
       "date": "2026-11-26",
@@ -1993,14 +2001,6 @@
       "category": "Robotics",
       "status": "Announced",
       "summary": "The partners agreed to study a platform for critical infrastructure, initially exploring drones for power-line inspection. They have not announced an operational deployment."
-    },
-    {
-      "title": "Xi and Trump discuss AI safety at Shenzhen meeting",
-      "date": "2026-11-19",
-      "source": "https://www.mfa.gov.cn/mfa_eng/xw/zyxw/202611/t20261119_12063139.html",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "China’s readout says Xi called for coordination on AI security risks and keeping AI under human control. Reuters reported Trump supported reasonable safety rules. No new binding AI agreement was confirmed."
     }
   ]
 }
