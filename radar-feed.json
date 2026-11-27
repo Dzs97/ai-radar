@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-26T23:01:04.195Z",
+  "publishedAt": "2026-11-27T00:58:19.495Z",
   "stories": [
     {
       "title": "TrustedRouter says it routes more than 6 billion tokens daily",
@@ -97,6 +97,22 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Four instances of a shared small model solved 26 of 32 held-out tasks in an experiment with deliberately split information. Token savings were measured on training batches, not held-out runs."
+    },
+    {
+      "title": "Lute announces $20M in funding for robots that learn from touch",
+      "date": "2026-11-25",
+      "source": "https://www.lute.one/news/seed",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The $20M includes both seed and pre-seed funding. The Warsaw and Bay Area startup builds tactile foundation models for robots used in retail and logistics."
+    },
+    {
+      "title": "Synature reaches a CHF 5M first close for acoustic AI",
+      "date": "2026-11-25",
+      "source": "https://synature.ai/press",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The Swiss EPFL spinout plans to scale its field microphones and train acoustic foundation models that identify animal species and behavior from sound. Anaïs Ventures led the first close of its seed round."
     },
     {
       "title": "TSMC plans December 4 groundbreaking for another Phoenix fab",
@@ -401,6 +417,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
+    },
+    {
+      "title": "VirtualBrain raises €4M for AI agents built around consulting workflows",
+      "date": "2026-11-24",
+      "source": "https://www.parisbusinessangels.com/actualites/paris-business-angels-investit-dans-virtualbrain/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Odyssée Venture led the Series A. VirtualBrain helps consultancies turn their own methods and knowledge into AI apps and agents while retaining human review."
     },
     {
       "title": "Sand AI launches MAGI-2 for synchronized video and audio",
@@ -1977,30 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "OpenAI says the voice model improves multilingual transcription and accent consistency. A standby mode for WebRTC pauses inference during silence at a lower rate and is available for both GPT-Live versions."
-    },
-    {
-      "title": "Metano comes out of stealth with a $12M seed",
-      "date": "2026-11-19",
-      "source": "https://metano.ai/resources/metano-emerges-from-stealth",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Sierra Ventures led the round. Metano says its software helps enterprises inventory AI agents, monitor their use and enforce security controls."
-    },
-    {
-      "title": "LG names leaders for AI cooling and physical AI partnerships",
-      "date": "2026-11-19",
-      "source": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-announces-2027-organizational-changes-and-executive-appointments/",
-      "category": "People",
-      "status": "Announced",
-      "summary": "LG named Lee Jae-hyun to lead a new AI data-center cooling unit and Chung Sue-hyun to lead its physical AI partnership center. The organizational changes take effect Dec 1."
-    },
-    {
-      "title": "OVHcloud details AI infrastructure and model lineup",
-      "date": "2026-11-19",
-      "source": "https://blog.ovhcloud.com/en/posts/ai-summit-2026-announcements/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "At its Paris summit, OVHcloud announced B300 GPU offerings, AI Fabric for training jobs, and an Olala compact model family. Availability varies by product."
     }
   ]
 }
