@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-27T05:06:24.468Z",
+  "publishedAt": "2026-11-27T17:06:19.983Z",
   "stories": [
+    {
+      "title": "Bloomberg finds Nvidia Blackwell hardware at a Shanghai data center",
+      "date": "2026-11-27",
+      "source": "https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "Bloomberg reviewed Chinese regulator filings showing restricted Nvidia hardware installed at a facility it links to Megaspeed. The documents do not show how the chips got there or who authorized shipment."
+    },
+    {
+      "title": "SciML uses agents to review changes but keeps people in charge of high-risk merges",
+      "date": "2026-11-27",
+      "source": "https://discourse.julialang.org/t/the-sciml-factory-a-new-approach-to-agentic-open-source-maintenance/143251",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Maintainer Chris Rackauckas describes how SciML delegates lower-risk pull requests to agents while requiring a human decision on higher-risk changes. This is one project’s workflow, not a benchmark."
+    },
+    {
+      "title": "Meituan says its AI workbench has served more than 2M merchants",
+      "date": "2026-11-27",
+      "source": "https://eu.36kr.com/en/p/4087776169711234",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "Meituan disclosed the cumulative merchant count alongside its third-quarter results. It did not report how many merchants actively use the tools or how much revenue they generate."
+    },
+    {
+      "title": "South Korea plans a phased December launch for AI for All",
+      "date": "2026-11-27",
+      "source": "https://biz.heraldcorp.com/article/10951401",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "The Herald Business quotes South Korea’s AI secretary saying three groups are preparing a consumer service built on domestic models. The plan starts in December; the service is not yet live."
+    },
+    {
+      "title": "Foreign selling of Taiwan stocks reaches a November record so far",
+      "date": "2026-11-27",
+      "source": "https://www.moneycontrol.com/world/foreign-funds-on-pace-for-record-taiwan-stock-exodus-in-ai-rout-article-14090136.html",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "Bloomberg calculated NT$1.09T ($33.1B) in net foreign sales so far in November amid a broader tech selloff and concern over AI valuations. That is not a final monthly total."
+    },
     {
       "title": "JERA reportedly in talks with Anthropic and Meta over data centers near Tokyo",
       "date": "2026-11-27",
@@ -9,6 +49,62 @@
       "category": "Compute",
       "status": "Reported",
       "summary": "Nikkei reports that Japan’s largest power generator is talking to Anthropic, Meta and other U.S. tech companies about building data centers beside its power plants. No customer deal was announced."
+    },
+    {
+      "title": "Qwen Code adds a Harness-based CLI and drops built-in loop detection",
+      "date": "2026-11-26",
+      "source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Qwen Code 0.28.7 makes the CLI available on its Harness runtime with usage statistics off by default. The release removes automatic model-loop detection and tool-call count caps but still describes rejections of repeated calls."
+    },
+    {
+      "title": "OpenCode 2.4.2 makes web approvals site-specific",
+      "date": "2026-11-26",
+      "source": "https://github.com/anomalyco/opencode/releases/tag/v2.4.2",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "New persistent web-fetch approvals apply only to the approved site. A failed automation run no longer prevents the next scheduled one from running."
+    },
+    {
+      "title": "Audun raises $3M pre-seed for AI-assisted debt collection",
+      "date": "2026-11-26",
+      "source": "https://www.shifter.no/nyheter/audun-henter-30-millioner-til-ai-drevet-inkasso/484106",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Alliance VC and YC are among investors backing the Oslo startup, which is building software to handle routine debt collection cases."
+    },
+    {
+      "title": "Moonshot opens Kimi for Science research support program",
+      "date": "2026-11-26",
+      "source": "https://www.kimi.ai/news/kimi-for-science-program",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Selected research teams can receive model-usage credits and technical support, not cash funding. The first application deadline is December 8."
+    },
+    {
+      "title": "BodenAI reportedly raises a Series B for robotics data and testing",
+      "date": "2026-11-26",
+      "source": "https://www.chinaventure.com.cn/news/114-20261126-394213.html",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Chinese trade press reports a round worth hundreds of millions of yuan, without a precise figure. The Ningbo company is expanding physical testing and multimodal data collection."
+    },
+    {
+      "title": "Fitch expects chip curbs to slow Asia-Pacific data-center investment",
+      "date": "2026-11-26",
+      "source": "https://www.investing.com/news/stock-market-news/us-chip-curbs-will-slow-asia-datacenter-investment-fitch-says-5052417",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "Fitch forecasts greater pressure on cloud providers reliant on Chinese customers and advanced U.S. chips. This is a credit outlook, not a new restriction or announced project cancellation."
+    },
+    {
+      "title": "Cournot reports $5M in strategic funding for an AI-native oracle",
+      "date": "2026-11-26",
+      "source": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "The startup says Paper Ventures and Beam Foundation co-led the funding for a service that uses evidence to resolve on-chain questions."
     },
     {
       "title": "Korben raises €10.2M for AI software that runs service robots",
@@ -53,10 +149,10 @@
     {
       "title": "SAP reportedly weighs cutting at least 10,000 jobs",
       "date": "2026-11-26",
-      "source": "https://thenextweb.com/news/sap-job-cuts-10000-ai-restructuring-bloomberg",
+      "source": "https://www.marketscreener.com/news/sap-says-no-decisions-made-on-job-cuts-as-ai-reshapes-landscape-ce7851d9da8cf327",
       "category": "People",
       "status": "Reported",
-      "summary": "Bloomberg reports that SAP is considering cuts of about 9% of its workforce, with product, engineering and sales in focus. The plan is not final, and SAP did not confirm cuts."
+      "summary": "Bloomberg reports that SAP is considering cuts of about 9% of its workforce, with product, engineering and sales in focus. On November 27 a SAP spokesperson told Dow Jones that no decision had been made."
     },
     {
       "title": "Bank of England flags risks in AI financing",
@@ -129,6 +225,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Four instances of a shared small model solved 26 of 32 held-out tasks in an experiment with deliberately split information. Token savings were measured on training batches, not held-out runs."
+    },
+    {
+      "title": "Moonshot opens applications for a 20-person global Kimi cohort",
+      "date": "2026-11-25",
+      "source": "https://www.kimi.ai/news/voyager-program",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Moonshot’s first Voyager cohort advertises full-time and internship tracks in applied AI architecture, developer relations and country launches. These are openings, not hires or verified SF roles."
     },
     {
       "title": "Lute announces $20M in funding for robots that learn from touch",
@@ -449,6 +553,22 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
+    },
+    {
+      "title": "Stav.ai reportedly raises NOK 9M for an AI model gateway",
+      "date": "2026-11-24",
+      "source": "https://dealroom.co/news/176007-jottacloud-founder-raises-nok-9m-for-ai-gateway-startup-stav-ai/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Finansavisen reports the Oslo startup raised NOK 9M. Its gateway handles model routing and data residency."
+    },
+    {
+      "title": "Alois Müller Group invests in Berlin AI automation startup ankerkern",
+      "date": "2026-11-24",
+      "source": "https://alois-mueller.com/2026/11/24/alois-mueller-gruppe-investiert-in-ki-unternehmen-ankerkern/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The industrial customer says it committed a high six-figure amount in ankerkern’s pre-seed round and plans to expand its use of the startup’s SAP-connected agents. It did not disclose the full round size."
     },
     {
       "title": "VirtualBrain raises €4M for AI agents built around consulting workflows",
@@ -1881,126 +2001,6 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "The open-source runtime lets teams run Claude Code, Codex and OpenCode in isolated environments with controls on what they can access."
-    },
-    {
-      "title": "OpenAI details its Codex-powered Performance Factory",
-      "date": "2026-11-19",
-      "source": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "OpenAI described an internal workflow that uses Codex to investigate ChatGPT performance regressions, propose fixes and check recovery after deployment. It is an engineering write-up, not a new customer product."
-    },
-    {
-      "title": "Tinfoil introduces confidential workspaces for AI agents",
-      "date": "2026-11-19",
-      "source": "https://tinfoil.sh/blog/2026-11-19-introducing-tinfoil-bunkers",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Tinfoil announced Bunkers, persistent confidential environments for AI agents and other customized workflows. The design keeps underlying credentials outside the agent runtime."
-    },
-    {
-      "title": "Codex CLI 0.171.0 enables its terminal workspace by default",
-      "date": "2026-11-19",
-      "source": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The release enables searchable document and image previews and subagent transcripts alongside the conversation. Its model catalog adds GPT-6.2 Sol and Astra, with Sol as the default selection."
-    },
-    {
-      "title": "Ryan Brewer says he is leaving OpenAI to build something new",
-      "date": "2026-11-19",
-      "source": "https://www.xitter.gq/ryanbrewer/status/2123650881367482670",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Brewer announced that he is leaving OpenAI after working on financial-services products and ChatGPT integrations for Microsoft Office. He did not name the new venture."
-    },
-    {
-      "title": "John Deere acquires SF-based Orchard AI",
-      "date": "2026-11-19",
-      "source": "https://www.deere.com/en-us/john-deere-news/john-deere-acquires-orchard-ai",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "John Deere said it acquired Orchard Robotics, an SF company operating as Orchard AI that develops crop intelligence for specialty growers. Financial terms were not disclosed."
-    },
-    {
-      "title": "Touchmark raises $3M for its inference-capacity marketplace",
-      "date": "2026-11-19",
-      "source": "https://touchmark.ai/blog/touchmark-raises-3m-to-solve-the-ai-economy/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Touchmark announced a $3 million seed round for a marketplace that helps AI companies reserve and manage inference capacity. Y Combinator and Inception Fund participated."
-    },
-    {
-      "title": "Claude Code 2.1.329 corrects pull-request review scope",
-      "date": "2026-11-19",
-      "source": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Numbered PR reviews now inspect the requested diff or report that they could not retrieve it. On most models, untargeted reviews now compare the whole branch against the default branch."
-    },
-    {
-      "title": "Zijian Wang joins OpenAI’s recursive self-improvement group",
-      "date": "2026-11-19",
-      "source": "https://www.xitter.gq/zijianwang30/status/2123541278562701795",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Wang publicly said he joined OpenAI to work on recursive self-improvement with Lilian Weng. His announcement did not specify an exact job title."
-    },
-    {
-      "title": "Apollo and Goldman Sachs price $44B in SpaceX GPU financing",
-      "date": "2026-11-19",
-      "source": "https://www.apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Apollo and Goldman Sachs said they priced about $44 billion in notes for SpaceX's ground-based GPU buildout on November 20. This is the broader debt package, not an additional $44 billion on top of the earlier reported $32 billion bond sale."
-    },
-    {
-      "title": "Trahan publishes an updated FRONTIER Act outline",
-      "date": "2026-11-19",
-      "source": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3871",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "Rep. Lori Trahan published a revised section-by-section outline covering independent evaluations and enforceable corrective orders for frontier AI developers. Updated full bill text is still to come; the outline is not law."
-    },
-    {
-      "title": "Tencent publishes open weights for flagship Hy4",
-      "date": "2026-11-19",
-      "source": "https://huggingface.co/tencent/Hy4",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Tencent published instruct, FP8 and base checkpoints for its flagship multimodal Hy4 under the Tencent Hy License. This is separate from the earlier Hy4 Flash checkpoint release and the initial flagship announcement."
-    },
-    {
-      "title": "DeepSeek reportedly closes roughly ¥100B funding round",
-      "date": "2026-11-19",
-      "source": "https://finance.eastmoney.com/a/202611193935417520.html",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "Caixin and Chinese business reporting put DeepSeek’s second external round at roughly 100 billion yuan. Registration changes show a new investor partnership with about a 17.3% stake, but do not establish the proceeds or an IPO timetable."
-    },
-    {
-      "title": "SK hynix plans bond conversion for 14.1% indirect Kioxia stake",
-      "date": "2026-11-19",
-      "source": "https://en.yna.co.kr/view/AEN20261120005051320",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "SK hynix says converting bonds and buying additional shares in the investment vehicle would give it roughly 14.1% indirect ownership of the Japanese NAND maker. The reported filing is not evidence that the transaction is complete."
-    },
-    {
-      "title": "AWS adds PolyAI’s voice model to SageMaker JumpStart",
-      "date": "2026-11-19",
-      "source": "https://aws.amazon.com/blogs/machine-learning/polyai-dialog-rsn-1-is-now-on-amazon-sagemaker-jumpstart/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "AWS says Dialog-RSN-1, a model for real-time voice dialogue, is now available through SageMaker JumpStart and AWS Marketplace. This is a new distribution channel, not the original model launch."
-    },
-    {
-      "title": "J-POWER, Hitachi and Macnica plan a physical AI study",
-      "date": "2026-11-19",
-      "source": "https://www.macnica.co.jp/en/public-relations/news/2026/150808/",
-      "category": "Robotics",
-      "status": "Announced",
-      "summary": "The partners agreed to study a platform for critical infrastructure, initially exploring drones for power-line inspection. They have not announced an operational deployment."
     }
   ]
 }
