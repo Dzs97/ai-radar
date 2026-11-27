@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-27T00:58:19.495Z",
+  "publishedAt": "2026-11-27T03:01:15.888Z",
   "stories": [
+    {
+      "title": "Korben raises €10.2M for AI software that runs service robots",
+      "date": "2026-11-26",
+      "source": "https://www.korbenforpeople.com/assets/presse/cp/2026-11-26-korben-levee-de-fonds-en.pdf",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The Paris startup says it plans to recruit 35 technical hires, followed by 35 in sales, marketing and operations. Those are hiring plans, not filled positions."
+    },
+    {
+      "title": "Nextesy closes $10.4M for AI bookkeeping and admin",
+      "date": "2026-11-26",
+      "source": "https://ventures.swisscom.com/nextesy-closes-usd-10-4-million-seed-round-swisscom-ventures-leads-financing-of-zurich-ai-startup/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Swisscom Ventures led the Zurich startup’s seed round. The company plans to expand Swiss sales and marketing, develop its accounting agents, and enter international markets in 2027."
+    },
+    {
+      "title": "China publishes a 2030 telecom plan designed around AI",
+      "date": "2026-11-26",
+      "source": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_4638b2ae59814b7fafda3c31d8febb9d.html",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Three agencies published a roadmap calling for stronger connections between compute and communications networks and trials of network infrastructure for AI agents. It is a plan, not a deployment."
+    },
     {
       "title": "TrustedRouter says it routes more than 6 billion tokens daily",
       "date": "2026-11-26",
@@ -1977,30 +2001,6 @@
       "category": "Policy",
       "status": "Announced",
       "summary": "China’s readout says Xi called for coordination on AI security risks and keeping AI under human control. Reuters reported Trump supported reasonable safety rules. No new binding AI agreement was confirmed."
-    },
-    {
-      "title": "AWS Marketplace adds AgentCore payments for select listings",
-      "date": "2026-11-19",
-      "source": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "AWS says agents can purchase supported per-use marketplace products through AgentCore and put eligible charges on the existing AWS bill. This is a new Marketplace integration, not the first release of AgentCore Payments."
-    },
-    {
-      "title": "DayOne reportedly puts planned US IPO on hold",
-      "date": "2026-11-19",
-      "source": "https://www.straitstimes.com/business/singapore-based-dayone-is-said-to-pause-us-ipo-plans-on-data-centre-market-concerns",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "Bloomberg reports the Singapore-based operator has put its planned US listing on hold amid AI infrastructure valuation concerns. It had aimed to raise up to $5B and is weighing a delay or smaller offering; no cancellation has been confirmed."
-    },
-    {
-      "title": "OpenAI adds GPT-Live-1.1 to its API",
-      "date": "2026-11-19",
-      "source": "https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "OpenAI says the voice model improves multilingual transcription and accent consistency. A standby mode for WebRTC pauses inference during silence at a lower rate and is available for both GPT-Live versions."
     }
   ]
 }
