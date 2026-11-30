@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-30T17:07:05.186Z",
+  "publishedAt": "2026-11-30T19:05:12.313Z",
   "stories": [
+    {
+      "title": "Nvidia and partners plan more than 200,000 GPUs in Israel",
+      "date": "2026-11-30",
+      "source": "https://nvidianews.nvidia.com/_gallery/download_pdf/6b0dabcc3d6332e1bed5fa0f/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Crusoe, Highrise AI, Nebius and SDS AI plan to bring Blackwell and Rubin capacity online in phases through 2030. The buildout is underway, not fully deployed."
+    },
+    {
+      "title": "OpenAI says it paused advanced model work in September",
+      "date": "2026-11-30",
+      "source": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Sam Altman and Greg Brockman say OpenAI paused training and evaluation of its most capable models in September for safety and security work. They now propose common safeguards at successive capability thresholds. The disclosure is new; the pause was in September."
+    },
+    {
+      "title": "Google separates Search history from AI training",
+      "date": "2026-11-30",
+      "source": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Users will be able to keep Search Services History on while opting out of generative AI training on future activity. Google says the separate control will roll out globally over the coming months."
+    },
+    {
+      "title": "China sets export controls on some legged robots",
+      "date": "2026-11-30",
+      "source": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "China’s commerce ministry says licensing requirements for certain legged robots and related items take effect Dec 29. The notice does not announce a blanket export ban."
+    },
+    {
+      "title": "Caelus Space raises $3M to monitor infrastructure from orbit",
+      "date": "2026-11-30",
+      "source": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "TechCrunch reports Verdict Capital backed the Israeli startup’s pre-seed. Caelus uses satellite imagery to look for signs of structural movement; its cited examples are retrospective, not proven real-time predictions."
+    },
     {
       "title": "Anthropic delays its next major training run and shifts more staff to safety",
       "date": "2026-11-30",
@@ -51,12 +91,12 @@
       "summary": "The prime minister announced a dedicated AI Cabinet committee and pitched a Manchester Compact on frontier safety, including independent evaluation and incident reporting. The compact is a proposal, not an agreed rule."
     },
     {
-      "title": "Nuvacore reportedly finalizing more than $200M Series A",
+      "title": "Nuvacore confirms it is finalizing a $200M-plus Series A",
       "date": "2026-11-30",
-      "source": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm",
+      "source": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
       "category": "Funding",
-      "status": "Reported",
-      "summary": "Axios says the Santa Clara CPU startup founded by former Apple chip engineers is finalizing more than $200 million at about $2 billion pre-money. The round was not confirmed closed."
+      "status": "Proposed",
+      "summary": "Nuvacore says Coatue is leading the planned financing, with planned strategic participation from Arm. The startup is targeting a valuation above $2.2 billion at closing; the round is not yet closed."
     },
     {
       "title": "Belfort Labs opens Bel-0 encrypted-inference research preview",
@@ -1961,46 +2001,6 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "Oracle says its existing financing covers the OpenAI contract without further vendor deals. It also says its Shackelford campus has all permits and Nvidia Vera Rubin rack handovers are on track."
-    },
-    {
-      "title": "House committee chairs urge limits on China-developed open-weight models",
-      "date": "2026-11-20",
-      "source": "https://chinaselectcommittee.house.gov/media/press-releases/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "A joint House report recommends restricting the models in federal systems, federal contracts and high-risk critical infrastructure. It does not enact a ban."
-    },
-    {
-      "title": "KKR’s Helix reportedly in talks for a majority stake in EdgeCore",
-      "date": "2026-11-20",
-      "source": "https://www.llms.blog/posts/kkr-helix-is-in-talks-to-buy-edgecore-at-an-8-to-10-billion-dollar-valuation",
-      "category": "Deals",
-      "status": "Reported",
-      "summary": "Bloomberg reports the talks could value the data center operator at $8B–$10B. No deal is confirmed."
-    },
-    {
-      "title": "Nasdaq Composite closes down 5.28% as tech shares sell off",
-      "date": "2026-11-20",
-      "source": "https://live.euronext.com/en/financial-news/tech-leads-global-stocks-rout-treasury-yields-fall",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "The Nasdaq Composite closed at 22,617.73, down 5.28%. Reuters reported that U.S. chipmaker shares fell 10.7% on the day."
-    },
-    {
-      "title": "Tokyo’s Origin Frame raises a pre-seed for AI character creation",
-      "date": "2026-11-20",
-      "source": "https://prtimes.jp/main/html/rd/p/000000002.000194439.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Z Venture Capital and East Ventures backed the startup’s anime-style 3D character tools. The amount wasn’t disclosed; the company also says it’s recruiting AI engineers."
-    },
-    {
-      "title": "Databricks reportedly in early funding talks at a $225B valuation",
-      "date": "2026-11-20",
-      "source": "https://www.investing.com/news/stock-market-news/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-wsj-reports-5042898",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "The Wall Street Journal reported that Databricks is in early talks to raise several billion dollars at about a $225 billion valuation, up from $190 billion in August. No financing has been announced."
     }
   ]
 }
