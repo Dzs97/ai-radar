@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-01T17:02:21.876Z",
+  "publishedAt": "2026-12-01T19:18:03.711Z",
   "stories": [
+    {
+      "title": "Amazon releases Ergo and previews faster inference hardware",
+      "date": "2026-12-01",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Amazon says its first open-weight model costs $1 per million input tokens and $3 per million output tokens on Bedrock. Its separate Trainium3SR turbo mode is in limited preview; turbo pricing is not set."
+    },
+    {
+      "title": "OpenAI and AWS will deploy engineers together",
+      "date": "2026-12-01",
+      "source": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "AWS, OpenAI and OpenAI Deployment Company will place forward-deployed engineers in customer AWS environments. Bedrock Managed Agents for OpenAI also entered public preview."
+    },
+    {
+      "title": "Waymo selects AMD chips for onboard driving compute",
+      "date": "2026-12-01",
+      "source": "https://waymo.com/blog/2026/12/waymoxamd/",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "Under a multiyear agreement, AMD embedded processors will support perception, planning and vehicle controls in Waymo’s autonomous platform. The companies didn’t disclose deal terms."
+    },
+    {
+      "title": "Eon raises $250M at a $7B valuation",
+      "date": "2026-12-01",
+      "source": "https://en.globes.co.il/en/article-cloud-backup-co-eon-raises-250m-at-7b-valuation-1001565782",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Georgian led the Series E for the cloud backup company. Eon is extending that data infrastructure into test environments for enterprise AI agents."
+    },
+    {
+      "title": "Astral releases ty 1.0 for Python",
+      "date": "2026-12-01",
+      "source": "https://astral.sh/blog/ty-1.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Astral’s Python type checker and language server reached 1.0, with improved type inference and diagnostics. It gives both developers and coding agents a way to check typed Python without relying on model judgment."
+    },
+    {
+      "title": "Petual raises $25M for AI-assisted audit work",
+      "date": "2026-12-01",
+      "source": "https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Fortune reports that ICONIQ led the Series A, bringing total funding to $45M. Petual is building tools for evidence collection and testing in Sarbanes–Oxley compliance workflows."
+    },
+    {
+      "title": "French app publisher MWM secures $150M in financing",
+      "date": "2026-12-01",
+      "source": "https://www.startup.eu/investments/mwm-150-m-12-2026",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "The financing from Agila Capital and bank partners supports app acquisitions and development of MWM’s AI platform for app builders. It is not presented as a standard named venture round."
+    },
     {
       "title": "Tacit unveils silent-speech headphones and discloses $93.5M raised",
       "date": "2026-12-01",
@@ -1945,62 +2001,6 @@
       "category": "Policy",
       "status": "Proposed",
       "summary": "Jakub Pachocki published historical pretraining loss measurements and proposed shared limits on frontier model training until safety milestones are met. No agreement or regulation was announced."
-    },
-    {
-      "title": "U.S. governors propose federal and state roles for AI oversight",
-      "date": "2026-11-22",
-      "source": "https://www.nga.org/news/press-releases/governors-call-for-ai-action/",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "The governors’ group wants federal oversight of national and international risks during development while preserving state flexibility on consumer protection and deployment. The proposal is not enacted."
-    },
-    {
-      "title": "Ant Group leads $100M Simplexity Robotics pre-Series A",
-      "date": "2026-11-22",
-      "source": "https://www.llms.blog/posts/ant-group-leads-a-100-million-round-for-a-humanoid-startup-16-months-old",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Co-founder Wang Kai told Bloomberg the Chinese humanoid robotics company raised $100 million at a $1.6 billion valuation. Ant Group led the round, and returning investors included Tencent."
-    },
-    {
-      "title": "Imprint describes a week of 115 merged PRs with AI coding",
-      "date": "2026-11-22",
-      "source": "https://lethain.com/passing-100-prs-in-a-week/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Will Larson reported 115 merged pull requests in the week of November 9 and described how the team made verification easier to review. This is one team’s account, not a general productivity benchmark."
-    },
-    {
-      "title": "Alex Price joins Cognition and describes its SF onboarding",
-      "date": "2026-11-21",
-      "source": "https://x.com/AlexPriceAI/status/2124266492896129368",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Price said he joined Cognition and attended a new-hire week in SF with about 25 new teammates from multiple countries. The headcount is Price’s account, not a company total."
-    },
-    {
-      "title": "OpenRouter removes three inference providers after privacy findings",
-      "date": "2026-11-21",
-      "source": "https://www.investing.com/news/economy-news/exclusivedata-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-5052087",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "OpenRouter removed three providers after reporting inference data-handling problems. In a November 26 update, a Dragos researcher identified MiniMax to Reuters; MiniMax says its security system stored and opened some links but denies retaining full conversations or finding evidence of third-party disclosure in the traffic reviewed."
-    },
-    {
-      "title": "Together AI discloses exposure of some serverless inference requests",
-      "date": "2026-11-21",
-      "source": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "Together AI says an unauthorized party downloaded stored samples of some June and July serverless requests. The company says it is still reviewing the scope."
-    },
-    {
-      "title": "Tasklet posts SF product and AI infrastructure engineering openings",
-      "date": "2026-11-21",
-      "source": "https://tasklet.ai/careers",
-      "category": "People",
-      "status": "Opening",
-      "summary": "Tasklet is advertising full-time, in-person San Francisco engineering openings spanning product and agent infrastructure. These are openings, not announced hires."
     }
   ]
 }
