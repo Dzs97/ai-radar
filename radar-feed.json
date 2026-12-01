@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-01T03:07:48.753Z",
+  "publishedAt": "2026-12-01T04:56:44.465Z",
   "stories": [
+    {
+      "title": "Accenture agrees to buy 70% of IAV for an AI engineering venture",
+      "date": "2026-11-30",
+      "source": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "Volkswagen will retain 30% and stay an anchor client. The companies plan to apply AI across embedded-systems and software-defined product engineering; closing still requires regulatory approval."
+    },
     {
       "title": "Nvidia expands export checks and clarifies compliance reporting",
       "date": "2026-11-30",
@@ -321,6 +329,14 @@
       "category": "Models & tools",
       "status": "Preview",
       "summary": "The project streams mixture-of-experts model weights from SSD. Its maintainer reports improvement over their baseline on an 8 GB M1; results are not an independent benchmark."
+    },
+    {
+      "title": "Queensland pauses decision on Anthropic-backed data center",
+      "date": "2026-11-27",
+      "source": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Queensland directed the local council to defer a decision for 60 business days on the proposed Western Downs campus, where Anthropic is the anchor tenant. The state can still take over the review; the application has not been rejected."
     },
     {
       "title": "OpenAI files counterclaims against Apple",
@@ -1985,22 +2001,6 @@
       "category": "Startups",
       "status": "Announced",
       "summary": "Anshuman Singh and Naman Bhalla publicly launched Arcfront, which turns examples of how experts work into training environments and evaluations for AI labs. Arcfront says it is hiring domain experts, researchers and engineers in San Francisco and Bengaluru."
-    },
-    {
-      "title": "Buckmaster and Alpöge post an AI-assisted Navier–Stokes proof claim",
-      "date": "2026-11-20",
-      "source": "https://github.com/tristanbuckmaster/navier-stokes/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The authors claim finite-time blow-up for the unforced three-dimensional incompressible equations. The public Lean package omits the numerical certificate and its verifying computation; the claim remains unverified."
-    },
-    {
-      "title": "Zscaler details enterprise AI security work with Anthropic and Mistral",
-      "date": "2026-11-20",
-      "source": "https://ir.zscaler.com/node/16796/pdf",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "Zscaler announced work with Anthropic and Mistral on enterprise AI security. It described a planned limited preview for part of its Anthropic integration and a Mistral integration aimed at European customers."
     }
   ]
 }
