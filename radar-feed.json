@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-01T21:03:22.064Z",
+  "publishedAt": "2026-12-01T23:03:13.859Z",
   "stories": [
+    {
+      "title": "Kernel raises $60M to build browser infrastructure for AI agents",
+      "date": "2026-12-01",
+      "source": "https://www.kernel.sh/blog/series-b-announcement",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Lightspeed led the Series B at a $600M valuation. Kernel is expanding browser sessions, identity, authentication and payments for agents, and says it plans to hire across engineering, product and go-to-market."
+    },
+    {
+      "title": "AWS previews Greenlight to enforce rules on AI agents",
+      "date": "2026-12-01",
+      "source": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Greenlight translates approved business rules into formal logic and checks agent actions against them before execution. What it can enforce depends on the rules people define."
+    },
+    {
+      "title": "Marvell reports record $3.16B quarter and eyes an earlier Lumentum close",
+      "date": "2026-12-01",
+      "source": "https://investor.marvell.com/_assets/_31e263373cb81aaa44b876594988ce59/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+      "category": "Compute",
+      "status": "Published",
+      "summary": "Revenue rose 52% year over year, with data-center revenue up 75%. Marvell is targeting a Lumentum close by the end of 2027, earlier than its original first-half 2028 expectation. The deal has not closed."
+    },
+    {
+      "title": "AWS previews DuckDB-powered Athena",
+      "date": "2026-12-01",
+      "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "AWS is adding the open-source analytics engine to its serverless query service, with Apache Arrow streaming for applications and agents. Athena is the first AWS analytics service in the rollout."
+    },
+    {
+      "title": "Google starts reporting clicks from AI Search in Search Console",
+      "date": "2026-12-01",
+      "source": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Publishers can now track clicks and click-through rates from generative AI features in Search and Discover. Google is also gradually rolling out grouped queries and impression share to a subset of properties."
+    },
     {
       "title": "TerraFirma raises $290M for robotic construction",
       "date": "2026-12-01",
@@ -1961,46 +2001,6 @@
       "category": "People",
       "status": "Announced",
       "summary": "Arm says Haas will remain CEO under an agreement through 2033 and also become SoftBank Group vice chairman on December 1."
-    },
-    {
-      "title": "Z.ai introduces GLM-5.4 with a Loop Transformer for coding",
-      "date": "2026-11-23",
-      "source": "https://z.ai/blog/glm-5.4",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Z.ai introduced a coding model that runs selected layers twice with shared weights. Reported performance claims are the developer’s own."
-    },
-    {
-      "title": "Virginia and Oregon sue over Grok safeguards",
-      "date": "2026-11-23",
-      "source": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "The states filed separate suits alleging inadequate safeguards against nonconsensual sexualized images and misleading safety assurances. The allegations have not been adjudicated."
-    },
-    {
-      "title": "LTN Compute announces an additional Nvidia B300 deployment order in Chennai",
-      "date": "2026-11-23",
-      "source": "https://nse-bse-announcements.s3.ap-south-1.amazonaws.com/lt/PAM_23112026093338_PressRelease23112026.pdf",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Larsen & Toubro announced a multiyear engagement to add Nvidia B300 GPUs at its Chennai data center as part of a planned 10,000-GPU cluster. The customer was not disclosed."
-    },
-    {
-      "title": "Waymo starts temporary Bay Area service pause for severe weather",
-      "date": "2026-11-23",
-      "source": "https://waymo.com/blog/shorts/sfbasevereweather/",
-      "category": "Robotics",
-      "status": "Announced",
-      "summary": "Waymo announced a Bay Area ride-hailing pause from 4 a.m. Pacific on November 23 due to storms and high tides. It said it would restart gradually as road conditions improve."
-    },
-    {
-      "title": "coprod raises $6M pre-seed for modular robotics hardware",
-      "date": "2026-11-23",
-      "source": "https://tech.eu/2026/11/23/swiss-startup-coprod-raises-6m-to-make-building-robot-hardware-as-simple-as-developing-software/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Founderful and PROTOTYPE led the pre-seed round. The Swiss startup plans to fund a modular component line and a prototyping facility in Lausanne."
     }
   ]
 }
