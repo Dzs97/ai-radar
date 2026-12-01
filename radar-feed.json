@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-01T19:18:03.711Z",
+  "publishedAt": "2026-12-01T21:03:22.064Z",
   "stories": [
+    {
+      "title": "TerraFirma raises $290M for robotic construction",
+      "date": "2026-12-01",
+      "source": "https://mtrustcompany.marketminute.com/article/bizwire-2026-12-1-terrafirma-raises-290-million-series-b-led-by-felicis-to-grow-its-robotic-construction-operations",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Felicis led the Series B at a $2.9B valuation. TerraFirma says its Texas crews remotely operate heavy equipment on active construction sites and that its team has more than tripled since June."
+    },
+    {
+      "title": "OpenAI reportedly expects $45B in 2026 cash burn",
+      "date": "2026-12-01",
+      "source": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "The Information reports that OpenAI expects $45B in cash burn and $35B in revenue for 2026. Those are reported projections, not finalized results. The full article requires a subscription."
+    },
+    {
+      "title": "UK AISI says two Astra models solved its hardest cyber test",
+      "date": "2026-12-01",
+      "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "category": "Security",
+      "status": "Published",
+      "summary": "GPT-6 Astra and GPT-6.2 Astra completed the independent institute’s simulated network test with deployment safeguards disabled. This was a controlled evaluation, not a breach of a live network."
+    },
+    {
+      "title": "AWS plans to deploy 2M more Nvidia GPUs by end of 2028",
+      "date": "2026-12-01",
+      "source": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "AWS says it plans to deploy the GPUs across 2027 and 2028 and that EC2 P7-Rubin instances are generally available. The 2M figure is a deployment plan, not installed capacity."
+    },
+    {
+      "title": "Google DeepMind releases CellGemma for cancer research",
+      "date": "2026-12-01",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "CellGemma predicts how human cells respond to candidate treatments. DeepMind says academic partners validated a prediction in the lab involving treatment-resistant tumor cells. That is not a clinical result."
+    },
+    {
+      "title": "Draftmux gives coding agents a human editing step",
+      "date": "2026-12-01",
+      "source": "https://news.ycombinator.com/item?id=50713581",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The developer showed an editor that opens drafts from Claude Code or pi for editing and preview. The reviewed text then goes back to the agent."
+    },
     {
       "title": "Amazon releases Ergo and previews faster inference hardware",
       "date": "2026-12-01",
@@ -139,12 +187,12 @@
       "summary": "Preliminary government figures put semiconductors at 51.8% of November goods exports. The ministry cited continuing AI data-center demand."
     },
     {
-      "title": "Reonic reportedly raises more than €40M for energy installer software",
+      "title": "Reonic confirms €40M for AI software for energy installers",
       "date": "2026-12-01",
-      "source": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
+      "source": "https://reonic.com/de-de/news/reonic-raises-40-million-series-b/",
       "category": "Funding",
-      "status": "Reported",
-      "summary": "Tech.eu reports a Series B backing the Berlin startup’s software for renewable-energy installers, including AI-assisted quoting and planning."
+      "status": "Announced",
+      "summary": "Lazard Elaia Capital led the Series B. The German startup plans to expand its AI tools for quoting, technical design and back-office work, and enter new markets."
     },
     {
       "title": "Soket AI reports $27M in seed backing led by IndiaAI Mission",
@@ -1953,54 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Founderful and PROTOTYPE led the pre-seed round. The Swiss startup plans to fund a modular component line and a prototyping facility in Lausanne."
-    },
-    {
-      "title": "L&T Technology Services launches SDVault.ai for vehicle engineering",
-      "date": "2026-11-23",
-      "source": "https://nsearchives.nseindia.com/corporate/LTTS_23112026085541_23112026LTTSPRessreleasesd.pdf",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "The toolchain combines AI agents and deterministic automation for automotive manufacturers developing and validating software-defined vehicles."
-    },
-    {
-      "title": "India’s Sarvam releases updated open weights for its 105B model",
-      "date": "2026-11-22",
-      "source": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Sarvam released BF16 and quantized weights for its updated 105B model, aimed at tool use, voice agents and Indian-language tasks. It cut its hosted blended price from $0.44 to $0.15 per million tokens, according to the company."
-    },
-    {
-      "title": "Andy Arditi joins Thinking Machines Lab’s safety team",
-      "date": "2026-11-22",
-      "source": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Arditi says he recently joined to work on model safety and alignment. He did not give an exact start date."
-    },
-    {
-      "title": "Nvidia reinstates Jensen Huang as president, CEO and board director",
-      "date": "2026-11-22",
-      "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Nvidia announced November 23 that its board unanimously reinstated Jensen Huang as president, CEO and director, effective November 22. Interim CEO Colette Kress continues as CFO, and the separate board investigation is continuing. On November 25, Vice President JD Vance said Huang was not under investigation; Reuters separately reported that DOJ did not formally investigate Huang before reinstatement."
-    },
-    {
-      "title": "Rafael Rafailov says he left Thinking Machines and joined Google DeepMind",
-      "date": "2026-11-22",
-      "source": "https://agihunt.info/en/p/1a20559033136a53dd3a3867a92",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Rafailov says he left Thinking Machines earlier this year after helping build Tinker and joined Google DeepMind a few months before his November announcement. He is working on reinforcement learning scaling for Gemini."
-    },
-    {
-      "title": "OpenAI chief scientist proposes shared limits on frontier training",
-      "date": "2026-11-22",
-      "source": "https://openai.com/index/perplexity-and-intelligence/",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "Jakub Pachocki published historical pretraining loss measurements and proposed shared limits on frontier model training until safety milestones are met. No agreement or regulation was announced."
     }
   ]
 }
