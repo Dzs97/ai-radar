@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-30T19:05:12.313Z",
+  "publishedAt": "2026-12-01T03:07:48.753Z",
   "stories": [
+    {
+      "title": "Nvidia expands export checks and clarifies compliance reporting",
+      "date": "2026-11-30",
+      "source": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Nvidia will require Fleet Intelligence for non-U.S. neoclouds. The chief compliance officer it is seeking will report to the CEO and the board, rather than solely to a board committee as announced on November 23."
+    },
+    {
+      "title": "New Lantern raises $55M for AI radiology workflows",
+      "date": "2026-11-30",
+      "source": "https://www.bvp.com/news/partnering-with-new-lantern-to-solve-radiology-s-capacity-problem",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Bessemer led the Series B. The platform combines an imaging viewer, worklist and reporting tools in one workspace, rather than adding standalone AI tools to legacy systems."
+    },
+    {
+      "title": "Germany’s govdigital selects a consortium that includes deepset",
+      "date": "2026-11-30",
+      "source": "https://govdigital.de/drei-neue-rahmenvertraege-buendeln-leistungen-fuer-cloud-transformation-sicheren-betrieb-und-ki-entwicklung/",
+      "category": "Markets",
+      "status": "Announced",
+      "summary": "Public-sector IT providers can order AI development through a new framework. Berlin-based deepset is supplying Haystack and its enterprise platform so agencies can run traceable agents on their own infrastructure."
+    },
+    {
+      "title": "Alike emerges from stealth with $5.5M for coding-agent coordination",
+      "date": "2026-11-30",
+      "source": "https://www.webwire.com/ViewPressRel.asp?aId=364841",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The startup is building a shared workspace that lets coding agents see one another’s work. Heartcore Capital and a16z Speedrun are among the backers."
+    },
+    {
+      "title": "Mistral releases Clipstral for image, video and text search",
+      "date": "2026-11-30",
+      "source": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Mistral’s 1.2B-parameter Clipstral model supports search across images, video and multilingual text in one embedding space. Its weights and inference code are available under Apache 2.0."
+    },
+    {
+      "title": "Reflection publishes open safety evaluations and two safeguards",
+      "date": "2026-11-30",
+      "source": "https://reflection.ai/blog/iris-safety-release",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Project Iris adds a public benchmark for testing model behavior and tools to monitor agent misuse and review harmful conversations."
+    },
+    {
+      "title": "Denmark’s EIFO backs Granite with a €1.5M growth loan",
+      "date": "2026-11-30",
+      "source": "https://tech.eu/2026/11/30/eifo-backs-granite-with-eur15m-to-build-a-more-resilient-european-ai-infrastructure/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The Danish startup plans to use the debt financing to roll out modular AI infrastructure across Europe. This is a loan, not a new equity round."
+    },
     {
       "title": "Nvidia and partners plan more than 200,000 GPUs in Israel",
       "date": "2026-11-30",
@@ -49,14 +105,6 @@
       "category": "People",
       "status": "Announced",
       "summary": "Dario Amodei says pretraining moved from November to January, at least six weeks, to improve security and alignment. Dozens of technical staff already moved to safety-related work, and more than 100 additional transfers are underway."
-    },
-    {
-      "title": "Nvidia adds export checks for non-U.S. neoclouds",
-      "date": "2026-11-30",
-      "source": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Nvidia will require a tool that verifies chip identity and location for export audits. It also confirmed it’s evaluating external candidates for a new chief compliance officer. No appointment or resumed shipment was announced."
     },
     {
       "title": "AWS Quick adds native Docs, Sheets and Slides",
@@ -1953,54 +2001,6 @@
       "category": "Security",
       "status": "Announced",
       "summary": "Zscaler announced work with Anthropic and Mistral on enterprise AI security. It described a planned limited preview for part of its Anthropic integration and a Mistral integration aimed at European customers."
-    },
-    {
-      "title": "Mistral opens its APAC HQ in Singapore and targets 200 regional staff",
-      "date": "2026-11-20",
-      "source": "https://thenextweb.com/news/mistral-opens-asia-pacific-headquarters-in-singapore-to-build-sovereign-ai",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Mistral opened its regional HQ and science hub. It aims for 200 people across APAC by 2027, including hires in science, engineering, applied AI and robotics."
-    },
-    {
-      "title": "METR finds frontier models still trail experts on judgment-heavy AI research tasks",
-      "date": "2026-11-20",
-      "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "In METR’s tests, frontier models often matched skilled humans on coding and optimization but fell short when tasks required expert judgment without clear feedback."
-    },
-    {
-      "title": "Mastering Emacs author releases DreamCoder",
-      "date": "2026-11-20",
-      "source": "https://www.masteringemacs.org/article/announcing-dreamcoder",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Mickey Petersen released a browser-based coding IDE that tiles agent chats, code review and terminals side by side."
-    },
-    {
-      "title": "SoftBank reportedly explored buying SK Hynix and is no longer pursuing it",
-      "date": "2026-11-20",
-      "source": "https://www.llms.blog/posts/softbanks-son-took-a-1-trillion-sk-hynix-buyout-to-wall-street-then-blinked",
-      "category": "Deals",
-      "status": "Reported",
-      "summary": "The Information reports that Masayoshi Son explored a potential $1 trillion buyout. SoftBank told the outlet it is no longer actively considering it. No acquisition was announced."
-    },
-    {
-      "title": "Persona AI says its welding humanoids are training in South Korea",
-      "date": "2026-11-20",
-      "source": "https://en.sedaily.com/world/2026/11/20/us-robot-maker-sends-welding-humanoids-to-korea-for-training",
-      "category": "Robotics",
-      "status": "Reported",
-      "summary": "Persona AI’s commercial strategy lead told Seoul Economic Daily that the robots are training with welders. The company is targeting a first commercial site by year-end; no deployment was confirmed."
-    },
-    {
-      "title": "Oracle says its OpenAI infrastructure contract is fully funded",
-      "date": "2026-11-20",
-      "source": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Oracle says its existing financing covers the OpenAI contract without further vendor deals. It also says its Shackelford campus has all permits and Nvidia Vera Rubin rack handovers are on track."
     }
   ]
 }
