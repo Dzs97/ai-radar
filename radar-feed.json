@@ -1,7 +1,183 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-01T04:56:44.465Z",
+  "publishedAt": "2026-12-01T17:02:21.876Z",
   "stories": [
+    {
+      "title": "Tacit unveils silent-speech headphones and discloses $93.5M raised",
+      "date": "2026-12-01",
+      "source": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Tacit unveiled headphones that turn silently mouthed words into text or commands. The SF startup disclosed $93.5M in cumulative funding; it opened reservations, not shipments."
+    },
+    {
+      "title": "Nvidia and Cerebras team up on inference for agents",
+      "date": "2026-12-01",
+      "source": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Nvidia will handle prompt processing and Cerebras token generation, with Nvidia’s Dynamo software coordinating the two. The companies say deployment has begun in customer data centers."
+    },
+    {
+      "title": "Apple seeks to expand its OpenAI hardware trade-secret case",
+      "date": "2026-11-30",
+      "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.218.0.pdf",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "Apple sought leave to amend its complaint, alleging at least 481 misappropriated trade secrets. Consent to filing is not an admission, and there is no ruling on the allegations."
+    },
+    {
+      "title": "Reuters documents $13.3B in Megaspeed agreements and transactions",
+      "date": "2026-12-01",
+      "source": "https://www.fidelity.com/news/article/company-news/202612010305RTRSNEWSCOMBINED_KBN3X63OO-OUSBS_1",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "Reuters reviewed records including equipment orders, refundable deposits and data-center agreements. The total does not establish that chips were delivered or export rules were broken."
+    },
+    {
+      "title": "Nvidia expands OpenShell for enterprise agents",
+      "date": "2026-12-01",
+      "source": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Nvidia announced OpenShell work with Anthropic, CrowdStrike, ServiceNow and Palantir and introduced a Vera RTX PRO server for agent workloads."
+    },
+    {
+      "title": "Nvidia previews Nemotron 4 Super and introduces a decision model",
+      "date": "2026-12-01",
+      "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Nvidia is targeting early 2027 for Nemotron 4 Super. It also announced Nemotron 3.5 Decision and a Model Risk Bench with industry partners."
+    },
+    {
+      "title": "Aries Global announces $500M in financing to buy software companies",
+      "date": "2026-12-01",
+      "source": "https://www.prnewswire.com/news-releases/aries-global-raises-500-million-from-general-catalyst-to-acquire-technology-businesses-and-transform-them-with-ai-302952991.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "General Catalyst’s Customer Value Fund led the financing, which will support acquisitions and AI deployment at portfolio companies. This is not a conventional venture equity round."
+    },
+    {
+      "title": "Hetzner launches a paid EU-hosted inference API",
+      "date": "2026-12-01",
+      "source": "https://www.hetzner.com/pressroom/taking-control-of-ai-hetzner-introduces-its-own-inference-api/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Hetzner says the usage-based service runs from EU data centers without retaining prompts or outputs or using customer data for training."
+    },
+    {
+      "title": "Baidu’s Token Exchange no longer lists OpenAI and Gemini models",
+      "date": "2026-11-30",
+      "source": "https://runtimewire.com/article/openai-google-models-vanish-baidu-token-exchange",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "Semafor reports that 26 listings disappeared by Monday and that OpenAI said its listings were unauthorized. The reporting did not establish that the listings were used for distillation."
+    },
+    {
+      "title": "South Korean chip exports reached a record $63B in November",
+      "date": "2026-12-01",
+      "source": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1c518cc2b46be58447d92230951193ec/778bdbf5db9ced7c8fd52756c00bf0cd#page=1",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Preliminary government figures put semiconductors at 51.8% of November goods exports. The ministry cited continuing AI data-center demand."
+    },
+    {
+      "title": "Reonic reportedly raises more than €40M for energy installer software",
+      "date": "2026-12-01",
+      "source": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Tech.eu reports a Series B backing the Berlin startup’s software for renewable-energy installers, including AI-assisted quoting and planning."
+    },
+    {
+      "title": "Soket AI reports $27M in seed backing led by IndiaAI Mission",
+      "date": "2026-12-01",
+      "source": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "TechCrunch reports $21M in government backing, mostly compute and storage, and $6M in private investment. Soket also released weights for Eka-1, its Indian-language model."
+    },
+    {
+      "title": "Nvidia and SpaceX plan to design an orbital computing platform",
+      "date": "2026-12-01",
+      "source": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Kyber Galaxy is a planned space-qualified architecture based on Vera Rubin NVL72. It is a design collaboration, not an operating orbital data center."
+    },
+    {
+      "title": "Nvidia and partners announce US manufacturing and data-center training",
+      "date": "2026-12-01",
+      "source": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The companies announced manufacturing plans and workforce training for data-center installation and infrastructure. Projected jobs are not completed hires."
+    },
+    {
+      "title": "FBI launches a 90-day cyber-defense campaign",
+      "date": "2026-11-30",
+      "source": "https://www.fbi.gov/investigate/cyber/countershift",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Countershift emphasizes machine identities, software supply chains, secure AI deployment and identity verification before granting access, including in remote hiring."
+    },
+    {
+      "title": "Canada reports suspected AI-assisted intrusion into government networks",
+      "date": "2026-11-30",
+      "source": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Canada’s CIO confirmed unauthorized activity; the use of AI-enabled tools remains suspected, not established. Some services could go offline temporarily for patching."
+    },
+    {
+      "title": "Core Scientific discloses a $1.125B data-center bridge facility",
+      "date": "2026-11-23",
+      "source": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/core-20261123.htm",
+      "category": "Funding",
+      "status": "Completed",
+      "summary": "In a November 30 disclosure, Core Scientific said it closed the secured facility November 23 and drew $925M. Its planned project bonds are separate."
+    },
+    {
+      "title": "SpaceX reportedly plans 4.3 GW of fuel cells at Starbase",
+      "date": "2026-11-13",
+      "source": "https://news.bloomberglaw.com/texas-brief/spacex-to-use-bloom-energy-systems-at-huge-texas-data-center-1",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "Bloomberg reported on Nov 30 that a Texas permit application calls for about 4.3 GW of Bloom Energy fuel cells at a proposed Starbase computing facility. It is not operating capacity."
+    },
+    {
+      "title": "Samsung Heavy nears basic design for a floating Texas data center",
+      "date": "2026-11-30",
+      "source": "https://www.straitstimes.com/asia/east-asia/samsung-heavy-aims-for-worlds-first-large-floating-data-centre",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "A Samsung Heavy executive told Bloomberg the project with Mousterian could use two 50 MW units. A final order depends on a tenant agreement; no build order was announced."
+    },
+    {
+      "title": "AWS previews identity controls for agents and workloads",
+      "date": "2026-12-01",
+      "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "AWS is previewing a way to carry agent and workload identity into IAM access policies and CloudTrail audit records."
+    },
+    {
+      "title": "Hut 8 signs an 18-year, $7.2B AI data-center lease",
+      "date": "2026-12-01",
+      "source": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Hut 8 says it signed with an unnamed frontier-model developer and will build out the site itself. It targets Q2 2027 completion, backed by about 200 MW of existing utility capacity."
+    },
+    {
+      "title": "PTC introduces Onshape agents for engineering workflows",
+      "date": "2026-12-01",
+      "source": "https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Onshape announced permissioned agents for tasks such as building and testing custom CAD features, plus new MCP capabilities for drawings, rendering and other engineering data."
+    },
     {
       "title": "Accenture agrees to buy 70% of IAV for an AI engineering venture",
       "date": "2026-11-30",
@@ -1825,182 +2001,6 @@
       "category": "People",
       "status": "Opening",
       "summary": "Tasklet is advertising full-time, in-person San Francisco engineering openings spanning product and agent infrastructure. These are openings, not announced hires."
-    },
-    {
-      "title": "Financial Times reports AI server suppliers are seeking post-signing price increases",
-      "date": "2026-11-21",
-      "source": "https://www.llms.blog/posts/signed-does-not-mean-sold-ai-server-makers-are-repricing-contracts-months-after-buyers-sign",
-      "category": "Compute",
-      "status": "Reported",
-      "summary": "The Financial Times reports that suppliers including Dell, HPE, Lenovo and Supermicro are requesting higher prices on some signed server deals, with increases of up to 45% in some cases."
-    },
-    {
-      "title": "Tesla begins limited supervised FSD v15 rollout",
-      "date": "2026-11-21",
-      "source": "https://www.teslarati.com/tesla-full-self-driving-v15-rollout-begins-full-release-notes-improvements/",
-      "category": "Robotics",
-      "status": "Announced",
-      "summary": "Tesla began a limited rollout of FSD v15. Driver supervision is still required."
-    },
-    {
-      "title": "Tether adds regression checks for recorded agent runs",
-      "date": "2026-11-21",
-      "source": "https://github.com/chizy7/tether/blob/v0.4.0/CHANGELOG.md",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Tether’s versioned release adds checks for recorded agent tool calls and budgets so teams can replay failures. It does not predict performance on unseen tasks."
-    },
-    {
-      "title": "Google commits $5M to IIT Kharagpur for AI research and training",
-      "date": "2026-11-21",
-      "source": "https://blog.google/intl/en-in/company-news/supporting-ai-research-and-talent-development-with-iit-kharagpur/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Google announced $5 million to support advanced AI research, technical talent development and tooling at IIT Kharagpur in India. Priority areas include Indic languages, agriculture and education."
-    },
-    {
-      "title": "Sashiko adds optional Linux kernel performance review",
-      "date": "2026-11-20",
-      "source": "https://github.com/sashiko-dev/sashiko/releases/tag/v.0.9.5",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Sashiko 0.9.5 added a specialized review stage for possible performance regressions in Linux kernel patches."
-    },
-    {
-      "title": "Deepgram adds per-request speech services through AWS",
-      "date": "2026-11-20",
-      "source": "https://developers.deepgram.com/changelog/2026/11/20",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Deepgram announced per-request AWS access for speech transcription and synthesis services including Nova-3, Flux and Aura-2."
-    },
-    {
-      "title": "Agibot and Lens Technology put humanoid robots on phone testing lines",
-      "date": "2026-11-20",
-      "source": "https://m.nbd.com.cn/articles/2026-11-20/4653970.html",
-      "category": "Robotics",
-      "status": "Reported",
-      "summary": "National Business Daily reported that dozens of Agibot Genie G2 units were deployed for phone testing with Lens Technology. Sustained throughput was not independently verified."
-    },
-    {
-      "title": "CtrlS signs Bihar MoU for a planned 150 MW AI data center",
-      "date": "2026-11-20",
-      "source": "https://in.marketscreener.com/news/india-s-ctrls-to-invest-over-1-billion-to-build-data-centre-in-bihar-ce785ed3d88aff23",
-      "category": "Compute",
-      "status": "Proposed",
-      "summary": "CtrlS signed a memorandum of understanding with Bihar for a proposed ₹10,000 crore, 150 MW AI data center, advancing an October letter of intent. The capacity is not yet operational."
-    },
-    {
-      "title": "Observe.AI introduces live contact center agent supervision",
-      "date": "2026-11-20",
-      "source": "https://www.observe.ai/blog/introducing-agent-overwatch-real-time-supervision-for-human-and-ai-agents",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Agent Overwatch monitors live contact-center conversations run by human agents and supported AI systems across vendors. It flags issues for supervisors and lets them intervene or route an AI conversation to a human."
-    },
-    {
-      "title": "Sakana AI starts a security research team in Tokyo",
-      "date": "2026-11-20",
-      "source": "https://sakana.ai/security-research-group/",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Sakana AI launched a Tokyo research group focused on defensive AI and the safety of AI systems, led by Akihiro Umegai and CEO David Ha. It is recruiting a senior researcher to help define the group’s agenda."
-    },
-    {
-      "title": "Adam Presson says he has left Meta",
-      "date": "2026-11-20",
-      "source": "https://pushinweight.ai/posts/2123913023303885159/?lang=en",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Presson said November 20 was his last day at Meta. He worked on design tools and infrastructure used by Threads, Muse and Meta AI; he did not announce a next employer."
-    },
-    {
-      "title": "Maxence Lasbordes joins Liquid AI’s post-training team",
-      "date": "2026-11-20",
-      "source": "https://teapaw.org/liquidai",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Lasbordes said he is starting as a Member of Technical Staff on Liquid AI’s post-training team. Liquid AI shared his announcement."
-    },
-    {
-      "title": "Tenobrus announces joining METR’s capabilities team",
-      "date": "2026-11-20",
-      "source": "https://teapawt.net/tenobrus/status/2123893127119593758",
-      "category": "People",
-      "status": "Announced",
-      "summary": "The researcher publicly known as Tenobrus announced joining METR’s capabilities team. They said the recent capability evaluation report was among their first projects."
-    },
-    {
-      "title": "Perplexity posts an SF engineering manager role for agent verticals",
-      "date": "2026-11-20",
-      "source": "https://roleweek.com/job/engineering-manager-agent-verticals-perplexity-san-francisco-bay-area-bb26adc6/",
-      "category": "People",
-      "status": "Opening",
-      "summary": "Perplexity’s public opening is for an SF engineering manager to lead and grow the team building agent products across finance, go-to-market and coding."
-    },
-    {
-      "title": "Perplexity posts a legal sales director role to build an AE team",
-      "date": "2026-11-20",
-      "source": "https://workog.com/jobs/perplexity-regional-sales-director-legal-179dfb70-1190-4e92-9f9a-a63218d36ca4",
-      "category": "People",
-      "status": "Opening",
-      "summary": "Perplexity is recruiting a regional sales director to hire and lead AEs selling to law firms and in-house legal teams. The posting lists SF, Austin and NY."
-    },
-    {
-      "title": "OpenAI’s prior-review rule for direct model access takes effect",
-      "date": "2026-11-20",
-      "source": "https://openai.com/policies/usage-policies/",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "OpenAI’s updated Usage Policies went into effect on November 20, after an October 21 announcement. Services offering direct third-party access to its models, such as routers and gateways, require prior review and approval. Using OpenAI models to power an application’s own features does not by itself require that approval."
-    },
-    {
-      "title": "AWS makes Textract Insights generally available",
-      "date": "2026-11-20",
-      "source": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "AWS made Textract Insights generally available on November 20. The API turns mixed document packets into structured fields defined in natural language and returns confidence scores and page-level evidence for each extracted value."
-    },
-    {
-      "title": "Etsy reportedly plans to revise AI training terms after seller pushback",
-      "date": "2026-11-20",
-      "source": "https://www.pcgamer.com/software/ai/etsy-sellers-are-closing-their-stores-in-response-to-the-platforms-new-ai-training-policy/",
-      "category": "Policy",
-      "status": "Reported",
-      "summary": "Etsy told The New York Times it intends to revise forthcoming terms that would let it and partners use seller content to train AI. The December 16 terms were still posted; no revised version was verified."
-    },
-    {
-      "title": "Lagarde proposes EU first-loss funding for chip plants and data centers",
-      "date": "2026-11-20",
-      "source": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "ECB President Christine Lagarde proposed EU-level public-private partnerships in which public money could absorb initial losses to draw private investment into chip plants and data centers. No spending or program was approved."
-    },
-    {
-      "title": "Google sets August 2027 date to replace Assistant on home speakers and displays",
-      "date": "2026-11-20",
-      "source": "https://support.google.com/googlehome/answer/18957422?hl=en",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Google will begin discontinuing Assistant on smart speakers and displays on August 2, 2027, in a rollout that may take several weeks. Owners will need to opt into the free Gemini for Home upgrade to keep using voice features."
-    },
-    {
-      "title": "Japan’s Noetra AI project could cost up to ¥800B more, Nikkei reports",
-      "date": "2026-11-20",
-      "source": "https://piqmarkets.com/story/japan-s-noetra-ai-project-costs-may-rise-by-up-to-5bn-nikkei-reports",
-      "category": "Compute",
-      "status": "Reported",
-      "summary": "Nikkei reported that higher chip prices and a weaker yen could add up to ¥800 billion (about $5 billion) to Japan’s Noetra sovereign AI initiative. No additional government spending was announced."
-    },
-    {
-      "title": "Arcfront launches to build expert-work training data and AI evaluations",
-      "date": "2026-11-20",
-      "source": "https://launcharchive.ai/launches/arcfront-launches-with-naman-bhalla--x_2123848140575182946",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "Anshuman Singh and Naman Bhalla publicly launched Arcfront, which turns examples of how experts work into training environments and evaluations for AI labs. Arcfront says it is hiring domain experts, researchers and engineers in San Francisco and Bengaluru."
     }
   ]
 }
