@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-02T00:58:56.684Z",
+  "publishedAt": "2026-12-02T03:02:56.173Z",
   "stories": [
+    {
+      "title": "Jensen Huang finishes a 12-hour House interview on chip export controls",
+      "date": "2026-12-01",
+      "source": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+      "category": "Policy",
+      "status": "Completed",
+      "summary": "The Associated Press reported that Huang told lawmakers Nvidia complied with U.S. export controls and did not knowingly divert advanced chips to China. Lawmakers said questions remain. The interview did not produce a policy change."
+    },
+    {
+      "title": "House passes permitting bill that would shift grid costs to data centers",
+      "date": "2026-12-01",
+      "source": "https://www.axios.com/local/san-diego/2026/12/01/scott-peters-baaja-energy-bill-opposition",
+      "category": "Policy",
+      "status": "Completed",
+      "summary": "The House passed the Bipartisan American Affordability and Jobs Act after Senate approval. It would speed federal permitting and make data-center developers cover the generation and transmission needed for their facilities. It had not yet been signed."
+    },
+    {
+      "title": "Mint Security comes out of stealth with $35M in total funding",
+      "date": "2026-12-01",
+      "source": "https://www.mint.security/blog/introducing-mint-security",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The Tel Aviv startup builds tools to see what enterprise agents do, restrict what they can access and stop risky actions. Accel and Dell Technologies Capital joined the financing. The $35M is cumulative, not its Series A alone."
+    },
+    {
+      "title": "MongoDB revenue grows 24%, with Atlas up 29%",
+      "date": "2026-12-01",
+      "source": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "MongoDB reported $781.7M in fiscal Q3 revenue and raised full-year guidance. Atlas, its cloud database product, grew 29% year over year."
+    },
     {
       "title": "AWS previews a tool to find unregistered AI agents across clouds",
       "date": "2026-12-01",
@@ -1969,38 +2001,6 @@
       "category": "People",
       "status": "Announced",
       "summary": "Longtime Jasper executive Alex Rindels succeeds Timothy Young, who steps down November 27. Jasper also promoted Guhan Venguswamy to chief strategy officer and Christian Freitas to chief revenue officer."
-    },
-    {
-      "title": "AWS releases five open-weight Strands Decider v2 models",
-      "date": "2026-11-23",
-      "source": "https://strandsagents.com/blog/introducing-strands-decider-v2/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The Apache-2.0 Gemma 4 variants range from E2B to 31B. They return structured choices with confidence scores instead of generating an answer in prose."
-    },
-    {
-      "title": "Applied Digital signs 150 MW AI data-center lease",
-      "date": "2026-11-23",
-      "source": "https://www.globenewswire.com/news-release/2026/11/23/3408272/0/en/applied-digital-secures-new-150-mw-18-year-lease-with-tier-one-investment-grade-hyperscaler-bringing-contracted-base-term-revenue-above-41-billion.html",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Applied Digital says the 18-year lease with an unnamed hyperscaler represents about $5.4B in base-term contracted revenue. The capacity is not online today."
-    },
-    {
-      "title": "Microsoft AI describes Rocket, its reinforcement-learning system",
-      "date": "2026-11-23",
-      "source": "https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Microsoft AI describes how its training framework and an adapted SGLang inference engine support long-running reinforcement learning. The post is a technical disclosure, not a model release."
-    },
-    {
-      "title": "Matillion appoints Mike Boyarski as CMO",
-      "date": "2026-11-23",
-      "source": "https://www.prnewswire.com/news-releases/matillion-appoints-mike-boyarski-as-chief-marketing-officer-302948390.html",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Matillion appointed Mike Boyarski to lead its marketing as it positions itself around AI data engineering."
     }
   ]
 }
