@@ -1,7 +1,79 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-02T17:04:18.982Z",
+  "publishedAt": "2026-12-02T19:04:11.342Z",
   "stories": [
+    {
+      "title": "Groq names former Google Cloud infrastructure executive Sachin Gupta CEO",
+      "date": "2026-12-02",
+      "source": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Gupta led Google Cloud teams across networking, storage and distributed cloud. His move puts a cloud infrastructure operator in charge as Groq positions itself as an inference cloud."
+    },
+    {
+      "title": "Ora emerges from stealth with $75M across two rounds",
+      "date": "2026-12-02",
+      "source": "https://ora.ai/blog/we-raised-75m",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The startup builds infrastructure for AI agents to use websites and transact. Co-founder Assaf Elovic co-founded Tavily; co-founder Liad Yosef co-created MCP Apps and led agentic commerce at Shopify. The $75M combines seed and Series A funding."
+    },
+    {
+      "title": "Axios: Flock Safety plans to cut about 28% of its staff",
+      "date": "2026-12-02",
+      "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs",
+      "category": "People",
+      "status": "Reported",
+      "summary": "Axios says an internal message outlined layoffs expected to affect more than 350 employees. The exact number and breakdown by function are not confirmed."
+    },
+    {
+      "title": "Google releases Gemini 4 Live and a separate live translation model",
+      "date": "2026-12-02",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Google reports Gemini 4 Live starts speaking in 0.39 seconds in its tests, compared with more than a second for its previous model. It also introduced Gemini 4 Live Translate for real-time speech translation."
+    },
+    {
+      "title": "AWS previews a code-checking tool that writes tests for suspected bugs",
+      "date": "2026-11-30",
+      "source": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Project Code Confidence pairs AI with automated reasoning. AWS says it found more than 800 bugs across 22 open-source projects in its own trials and is opening access to selected customers."
+    },
+    {
+      "title": "AWS previews Claude Managed Agents on Bedrock",
+      "date": "2026-12-01",
+      "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "The preview spans 14 AWS regions. Anthropic supplies the Claude agent harness, while agent code and tools run in the customer’s AWS account. This is separate from the planned on-premises Claude offering."
+    },
+    {
+      "title": "Senate Banking sets Dec 17 for Lutnick’s chip-export testimony",
+      "date": "2026-12-01",
+      "source": "https://apnews.com/article/8772e75cc4e79ade3701c82ce4a9f697",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "A committee spokesperson confirmed a sworn, transcribed interview for Dec 17. This sets a date after the White House said Lutnick would appear; it is not a change to export rules."
+    },
+    {
+      "title": "Meta limits recommendations for unlabeled realistic AI content",
+      "date": "2026-12-02",
+      "source": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Instagram and Facebook will make detected unlabeled realistic AI content ineligible for recommendations, not necessarily remove it. Creators can disclose AI use or request review."
+    },
+    {
+      "title": "Uber and Motional launch fully driverless rides in Las Vegas",
+      "date": "2026-12-02",
+      "source": "https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/default.aspx",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "Uber says riders can now be matched with Hyundai-backed Motional robotaxis operating without an onboard driver in Las Vegas."
+    },
     {
       "title": "Jeff Dean’s Discovery Loop reportedly raised a $1.2B seed",
       "date": "2026-12-02",
@@ -201,14 +273,6 @@
       "category": "Robotics",
       "status": "Reported",
       "summary": "Fortune reported the Sequoia-led Series A. Rangeview’s founder told Fortune he plans to grow the team from about 40 to 100 by the end of 2027."
-    },
-    {
-      "title": "White House says Lutnick will testify on chip exports",
-      "date": "2026-12-01",
-      "source": "https://apnews.com/article/2bce623a6511e031b82aa4da7e511f7e",
-      "category": "Policy",
-      "status": "Reported",
-      "summary": "After senators said the Commerce secretary had backed out of his original date, the White House said he was willing to appear. A replacement date wasn’t confirmed."
     },
     {
       "title": "Newtwen raises €7.5M to run simulations on microcontrollers",
@@ -1937,70 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Commerzbank anchors the new fund, which targets seed and early Series A startups at the intersection of AI and financial services, primarily in Europe. First investments are planned for early 2027."
-    },
-    {
-      "title": "Australia’s P3 State raises A$9.5M for more efficient AI models",
-      "date": "2026-11-24",
-      "source": "https://p3state.ai/news/p3-state-raise",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The Adelaide research spinout plans to expand its Australian research and engineering team and test a new approach to reducing model training and inference costs. Main Sequence led the pre-seed with participation from DCVC."
-    },
-    {
-      "title": "DXC launches managed Claude Mythos code security service",
-      "date": "2026-11-24",
-      "source": "https://dxc.com/newsroom/11242026-dxc-introduces-frontier-code-assurance-a-managed-code-security-service-built-on-claude-mythos",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "DXC now offers a managed service in which Claude Mythos identifies potential code vulnerabilities and DXC security specialists validate findings and prioritize fixes."
-    },
-    {
-      "title": "ByteDance opens invite-only beta for Xiaodou AI assistant",
-      "date": "2026-11-24",
-      "source": "https://www.nbd.com.cn/articles/2026-11-24/4656943.html",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "ByteDance’s Doubao team told National Business Daily that Xiaodou entered an invite-only beta. The assistant can follow up on tasks in the background, and the team plans to bring capabilities into the main Doubao app."
-    },
-    {
-      "title": "Asian chip stocks rally after Nvidia CEO reinstatement",
-      "date": "2026-11-24",
-      "source": "https://apnews.com/article/feec0e25b9994b1c86b16329cf770192",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
-    },
-    {
-      "title": "Core Scientific discloses a $1.125B data-center bridge facility",
-      "date": "2026-11-23",
-      "source": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/core-20261123.htm",
-      "category": "Funding",
-      "status": "Completed",
-      "summary": "In a November 30 disclosure, Core Scientific said it closed the secured facility November 23 and drew $925M. Its planned project bonds are separate."
-    },
-    {
-      "title": "Agentic Algorithm Engineering team shares an agent skill for code optimization",
-      "date": "2026-11-23",
-      "source": "https://news.ycombinator.com/item?id=50611593",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The research team’s Show HN describes a tool that tests explicit performance hypotheses against benchmarks and correctness checks, then produces patches for review. Its published speedups apply to the examples tested."
-    },
-    {
-      "title": "Figma makes its agent generally available in FigJam and Slides",
-      "date": "2026-11-23",
-      "source": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The agent is available on paid plans with attachments and select connectors. It can summarize board feedback into a spec or turn source material into a draft presentation."
-    },
-    {
-      "title": "JetBrains Kotlin Benchmark 2.0 adds private multi-file tasks",
-      "date": "2026-11-23",
-      "source": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-benchmark-2-0-how-ai-coding-agents-handle-harder-tasks-and-closed-source-code/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The benchmark has 70 tasks from public repositories and 30 from private projects, with separate scores. Public tasks restrict network access to prevent solution lookup."
     }
   ]
 }
