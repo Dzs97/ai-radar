@@ -93,7 +93,7 @@
     {
       "title": "Superhuman acquires Hoop to build Superhuman Tasks",
       "date": "2026-12-01",
-      "source": "https://blog.superhuman.com/superhuman-acquires-hoop/",
+      "source": "https://www.hoop.app/blog/hoop-is-joining-superhuman",
       "category": "Deals",
       "status": "Completed",
       "summary": "Four Hoop team members are joining Superhuman. Its new task product is on a waitlist, not generally available."
@@ -125,7 +125,7 @@
     {
       "title": "Docker patches a credential-disclosure flaw in Sandboxes",
       "date": "2026-11-30",
-      "source": "https://docs.docker.com/security/security-announcements/#docker-sandboxes-0550-security-update-cve-2026-136998",
+      "source": "https://docs.docker.com/security/security-announcements/",
       "category": "Security",
       "status": "Published",
       "summary": "Docker advises Sandboxes users to update to 0.55.0 or later. Its advisory does not announce a breach."
