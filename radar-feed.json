@@ -1,14 +1,46 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-02T03:02:56.173Z",
+  "publishedAt": "2026-12-02T05:00:12.699Z",
   "stories": [
     {
-      "title": "Jensen Huang finishes a 12-hour House interview on chip export controls",
+      "title": "White House says Lutnick will testify on chip exports",
       "date": "2026-12-01",
-      "source": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+      "source": "https://apnews.com/article/2bce623a6511e031b82aa4da7e511f7e",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "After senators said the Commerce secretary had backed out of his original date, the White House said he was willing to appear. A replacement date wasn’t confirmed."
+    },
+    {
+      "title": "Newtwen raises €7.5M to run simulations on microcontrollers",
+      "date": "2026-12-01",
+      "source": "https://fev.vc/fev-leads-seriesa-newtwen/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Future Energy Ventures led the Series A in the University of Padua spinout. Its software lets equipment such as motors and batteries run lightweight models on-device rather than sending readings to the cloud."
+    },
+    {
+      "title": "HPE adds spending controls to its private-cloud agent stack",
+      "date": "2026-12-01",
+      "source": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "HPE announced model routing based on customer-set quality, speed and cost criteria, plus controls over access and token budgets. It also outlined CPU offload for non-inference agent tasks."
+    },
+    {
+      "title": "Lawmakers give new accounts of Nvidia’s House interview",
+      "date": "2026-12-01",
+      "source": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
       "category": "Policy",
       "status": "Completed",
-      "summary": "The Associated Press reported that Huang told lawmakers Nvidia complied with U.S. export controls and did not knowingly divert advanced chips to China. Lawmakers said questions remain. The interview did not produce a policy change."
+      "summary": "Rep. Gregory Meeks said Huang acknowledged that advanced AI chips had reached China, without identifying them as Nvidia chips. Rep. Ro Khanna said Huang told lawmakers that JD Vance urged Nvidia’s board to reinstate him. These are lawmakers’ accounts of a closed-door interview, not new findings of a violation."
+    },
+    {
+      "title": "Soket AI releases EKA-1 weights and announces $27M in backing",
+      "date": "2026-12-01",
+      "source": "https://soket.ai/news/eka-1-launch-and-seed-round",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "The Bengaluru startup released open weights for its 26B-parameter model and says IndiaAI Mission led its seed financing. The announcement combines government-backed compute support and private investment; the headline figure is not all cash."
     },
     {
       "title": "House passes permitting bill that would shift grid costs to data centers",
@@ -235,14 +267,6 @@
       "summary": "Nvidia will handle prompt processing and Cerebras token generation, with Nvidia’s Dynamo software coordinating the two. The companies say deployment has begun in customer data centers."
     },
     {
-      "title": "Apple seeks to expand its OpenAI hardware trade-secret case",
-      "date": "2026-11-30",
-      "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.218.0.pdf",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "Apple sought leave to amend its complaint, alleging at least 481 misappropriated trade secrets. Consent to filing is not an admission, and there is no ruling on the allegations."
-    },
-    {
       "title": "Reuters documents $13.3B in Megaspeed agreements and transactions",
       "date": "2026-12-01",
       "source": "https://www.fidelity.com/news/article/company-news/202612010305RTRSNEWSCOMBINED_KBN3X63OO-OUSBS_1",
@@ -283,14 +307,6 @@
       "summary": "Hetzner says the usage-based service runs from EU data centers without retaining prompts or outputs or using customer data for training."
     },
     {
-      "title": "Baidu’s Token Exchange no longer lists OpenAI and Gemini models",
-      "date": "2026-11-30",
-      "source": "https://runtimewire.com/article/openai-google-models-vanish-baidu-token-exchange",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "Semafor reports that 26 listings disappeared by Monday and that OpenAI said its listings were unauthorized. The reporting did not establish that the listings were used for distillation."
-    },
-    {
       "title": "South Korean chip exports reached a record $63B in November",
       "date": "2026-12-01",
       "source": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view",
@@ -307,14 +323,6 @@
       "summary": "Lazard Elaia Capital led the Series B. The German startup plans to expand its AI tools for quoting, technical design and back-office work, and enter new markets."
     },
     {
-      "title": "Soket AI reports $27M in seed backing led by IndiaAI Mission",
-      "date": "2026-12-01",
-      "source": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "TechCrunch reports $21M in government backing, mostly compute and storage, and $6M in private investment. Soket also released weights for Eka-1, its Indian-language model."
-    },
-    {
       "title": "Nvidia and SpaceX plan to design an orbital computing platform",
       "date": "2026-12-01",
       "source": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
@@ -329,46 +337,6 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "The companies announced manufacturing plans and workforce training for data-center installation and infrastructure. Projected jobs are not completed hires."
-    },
-    {
-      "title": "FBI launches a 90-day cyber-defense campaign",
-      "date": "2026-11-30",
-      "source": "https://www.fbi.gov/investigate/cyber/countershift",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "Countershift emphasizes machine identities, software supply chains, secure AI deployment and identity verification before granting access, including in remote hiring."
-    },
-    {
-      "title": "Canada reports suspected AI-assisted intrusion into government networks",
-      "date": "2026-11-30",
-      "source": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "Canada’s CIO confirmed unauthorized activity; the use of AI-enabled tools remains suspected, not established. Some services could go offline temporarily for patching."
-    },
-    {
-      "title": "Core Scientific discloses a $1.125B data-center bridge facility",
-      "date": "2026-11-23",
-      "source": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/core-20261123.htm",
-      "category": "Funding",
-      "status": "Completed",
-      "summary": "In a November 30 disclosure, Core Scientific said it closed the secured facility November 23 and drew $925M. Its planned project bonds are separate."
-    },
-    {
-      "title": "SpaceX reportedly plans 4.3 GW of fuel cells at Starbase",
-      "date": "2026-11-13",
-      "source": "https://news.bloomberglaw.com/texas-brief/spacex-to-use-bloom-energy-systems-at-huge-texas-data-center-1",
-      "category": "Compute",
-      "status": "Reported",
-      "summary": "Bloomberg reported on Nov 30 that a Texas permit application calls for about 4.3 GW of Bloom Energy fuel cells at a proposed Starbase computing facility. It is not operating capacity."
-    },
-    {
-      "title": "Samsung Heavy nears basic design for a floating Texas data center",
-      "date": "2026-11-30",
-      "source": "https://www.straitstimes.com/asia/east-asia/samsung-heavy-aims-for-worlds-first-large-floating-data-centre",
-      "category": "Compute",
-      "status": "Reported",
-      "summary": "A Samsung Heavy executive told Bloomberg the project with Mousterian could use two 50 MW units. A final order depends on a tenant agreement; no build order was announced."
     },
     {
       "title": "AWS previews identity controls for agents and workloads",
@@ -393,6 +361,54 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "Onshape announced permissioned agents for tasks such as building and testing custom CAD features, plus new MCP capabilities for drawings, rendering and other engineering data."
+    },
+    {
+      "title": "Stripe buys code-review startup ArchAstro",
+      "date": "2026-11-30",
+      "source": "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Cofounder Vivek Sharma confirmed the acquisition and said five team members are joining Stripe, mostly in Seattle. ArchAstro built tools to grade the risk and complexity of changes made by coding agents. Terms weren’t disclosed."
+    },
+    {
+      "title": "Canada says roughly 125,000 documents were affected in an export-system breach",
+      "date": "2026-11-30",
+      "source": "https://apnews.com/article/4cc18333bebf1a7a27f72a5de243c35c",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Foreign Affairs Minister Anita Anand disclosed the scale of the breach. Canada suspects the attackers used AI-enabled tools; the role of AI has not been independently established."
+    },
+    {
+      "title": "Apple seeks to expand its OpenAI hardware trade-secret case",
+      "date": "2026-11-30",
+      "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.218.0.pdf",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "Apple sought leave to amend its complaint, alleging at least 481 misappropriated trade secrets. Consent to filing is not an admission, and there is no ruling on the allegations."
+    },
+    {
+      "title": "Baidu’s Token Exchange no longer lists OpenAI and Gemini models",
+      "date": "2026-11-30",
+      "source": "https://runtimewire.com/article/openai-google-models-vanish-baidu-token-exchange",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "Semafor reports that 26 listings disappeared by Monday and that OpenAI said its listings were unauthorized. The reporting did not establish that the listings were used for distillation."
+    },
+    {
+      "title": "FBI launches a 90-day cyber-defense campaign",
+      "date": "2026-11-30",
+      "source": "https://www.fbi.gov/investigate/cyber/countershift",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Countershift emphasizes machine identities, software supply chains, secure AI deployment and identity verification before granting access, including in remote hiring."
+    },
+    {
+      "title": "Samsung Heavy nears basic design for a floating Texas data center",
+      "date": "2026-11-30",
+      "source": "https://www.straitstimes.com/asia/east-asia/samsung-heavy-aims-for-worlds-first-large-floating-data-centre",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "A Samsung Heavy executive told Bloomberg the project with Mousterian could use two 50 MW units. A final order depends on a tenant agreement; no build order was announced."
     },
     {
       "title": "Accenture agrees to buy 70% of IAV for an AI engineering venture",
@@ -1755,6 +1771,14 @@
       "summary": "In Tuesday trading in Asia, Taiwan’s Taiex rose more than 9% and South Korea’s Kospi rose 6.5% when the Associated Press reported, with TSMC and SK Hynix among the gainers. These were intraday moves."
     },
     {
+      "title": "Core Scientific discloses a $1.125B data-center bridge facility",
+      "date": "2026-11-23",
+      "source": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/core-20261123.htm",
+      "category": "Funding",
+      "status": "Completed",
+      "summary": "In a November 30 disclosure, Core Scientific said it closed the secured facility November 23 and drew $925M. Its planned project bonds are separate."
+    },
+    {
       "title": "Agentic Algorithm Engineering team shares an agent skill for code optimization",
       "date": "2026-11-23",
       "source": "https://news.ycombinator.com/item?id=50611593",
@@ -1977,30 +2001,6 @@
       "category": "Policy",
       "status": "Announced",
       "summary": "The Senate Banking Committee lists Nvidia’s CEO as its witness for a public Dec. 3 hearing on U.S. export controls. The hearing is separate from next week’s closed-door House interviews."
-    },
-    {
-      "title": "CrowdStrike confirms it acquired AI security testing startup Dreadnode",
-      "date": "2026-11-23",
-      "source": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "CrowdStrike’s Nov. 23 results confirm it completed the Dreadnode acquisition it announced Nov. 3. No exact close date was disclosed. CrowdStrike previously said Dreadnode’s team would join its AI security research lab."
-    },
-    {
-      "title": "Levenza makes enterprise personal agents broadly available",
-      "date": "2026-11-23",
-      "source": "https://www.globenewswire.com/de/news-release/2026/11/23/3408386/0/en/levenza-launches-personal-ai-agents-globally-for-the-enterprise.html",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "SF-based Levenza says its personal agents are now generally available to enterprise customers. The voice capability draws on Fluid Inference, which Levenza acquired in September."
-    },
-    {
-      "title": "Jasper names Alex Rindels CEO",
-      "date": "2026-11-23",
-      "source": "https://www.jasper.ai/blog/alex-rindels-as-ceo-to-lead-next-phase-of-applied-ai-for-enterprise-marketing",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Longtime Jasper executive Alex Rindels succeeds Timothy Young, who steps down November 27. Jasper also promoted Guhan Venguswamy to chief strategy officer and Christian Freitas to chief revenue officer."
     }
   ]
 }
