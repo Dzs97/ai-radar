@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-02T21:00:00Z",
+  "publishedAt": "2026-12-02T23:00:00Z",
   "stories": [
+    {
+      "title": "Google announces a $17B data center campus in Georgia",
+      "date": "2026-12-02",
+      "source": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Google plans to build a new campus in Columbia County and expects 450 long-term operations roles, separate from construction jobs. Those are projected roles, not current openings."
+    },
     {
       "title": "Bloomberg: Meta nears two deals for AI computing capacity",
       "date": "2026-12-02",
@@ -123,6 +131,22 @@
       "summary": "Fortune reported the Sequoia-led Series A. Rangeview’s founder told Fortune he plans to grow the team from about 40 to 100 by the end of 2027."
     },
     {
+      "title": "AWS makes Claude available in customers’ own data centers",
+      "date": "2026-12-01",
+      "source": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "AWS confirmed Dec 2 that Claude inference is now available through Bedrock on dedicated AWS-managed hardware in customer data centers. That includes use with Claude Code; it is not a release of Claude’s model weights."
+    },
+    {
+      "title": "Vercel adds whole-codebase security scans",
+      "date": "2026-12-01",
+      "source": "https://vercel.com/changelog/vercel-security-deep-scans",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Vercel Security Review can now scan the default branch of an entire repository for vulnerabilities, rather than only review a diff. The scan analyzes source without executing it."
+    },
+    {
       "title": "UChicago economist Suproteem Sarkar says he’s joining OpenAI",
       "date": "2026-12-01",
       "source": "https://digg.com/ai/zivwe0tx",
@@ -201,14 +225,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "DR Tulu 2 includes an open 4B-parameter model and training tools for agents that search, read and summarize sources."
-    },
-    {
-      "title": "AWS plans to bring Claude to customer data centers",
-      "date": "2026-12-01",
-      "source": "https://tech.yahoo.com/ai/claude/articles/aws-making-anthropic-claude-available-140000600.html",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "TechCrunch reports that AWS will offer Anthropic’s Claude in customer data centers through AWS-managed AI Factories, rather than releasing Claude’s model weights."
     },
     {
       "title": "Scale AI names former Spotify CFO Paul Vogel its next CFO",
@@ -1985,22 +2001,6 @@
       "category": "Deals",
       "status": "Proposed",
       "summary": "FrenchFry, which operates an AI sales automation platform, signed a merger agreement with Tavia that values it at $500 million. The proposed listing awaits approvals and other closing conditions, with a Q1 2027 target."
-    },
-    {
-      "title": "UK FCA clarifies when financial AI agents may require authorization",
-      "date": "2026-11-24",
-      "source": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "The UK Financial Conduct Authority said providers may need authorization if their AI agents carry out regulated financial activities, potentially from launch. It encourages early engagement and consumer safeguards under existing rules, rather than setting a blanket licensing requirement."
-    },
-    {
-      "title": "Exein launches Ray beta for firmware vulnerability triage",
-      "date": "2026-11-24",
-      "source": "https://www.exein.io/blog/triage-firmware-vulnerabilities-faster-with-with-exein-ray",
-      "category": "Security",
-      "status": "Preview",
-      "summary": "Exein added an AI assistant to its Analyzer firmware security product. Existing customers can use it in beta at no extra cost to understand scan findings and prioritize investigation, with approval required for changes it proposes."
     }
   ]
 }
