@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-01T23:03:13.859Z",
+  "publishedAt": "2026-12-02T00:58:56.684Z",
   "stories": [
+    {
+      "title": "AWS previews a tool to find unregistered AI agents across clouds",
+      "date": "2026-12-01",
+      "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+      "category": "Security",
+      "status": "Preview",
+      "summary": "Continuum for agents inventories agents on AWS, Azure and Google Cloud, including ones teams never registered, and flags access beyond their intended role. It is available in a gated preview."
+    },
+    {
+      "title": "Persistent launches an embedded AI engineering program with Microsoft",
+      "date": "2026-12-01",
+      "source": "https://www.prnewswire.com/news-releases/persistent-launches-forward-deployed-engineering-program-integrated-with-microsoft-foundry-to-accelerate-enterprise-agentic-ai-adoption-302953789.html",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "Persistent says it will embed senior engineers with customers to build and deploy agents on Microsoft Foundry and Azure, including evaluation and governance work. It did not announce headcount."
+    },
+    {
+      "title": "Koddi says it acquired AI ad-buying startup Subjective",
+      "date": "2026-12-01",
+      "source": "https://www.globenewswire.com/news-release/2026/12/01/3412852/0/en/koddi-acquires-subjective-to-bring-commerce-media-to-ctv-and-expand-agentic-advertising-capabilities.html",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Koddi says it acquired Subjective to bring AI-assisted ad buying and campaign optimization to connected TV. The companies did not disclose a price."
+    },
+    {
+      "title": "Veridox reportedly raises $6.5M for AI fraud detection",
+      "date": "2026-12-01",
+      "source": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Tech.eu reports that NPIF II – PXN Equity Finance led the seed round. The UK startup analyses images and documents for signs of fraud and plans to expand its commercial team."
+    },
+    {
+      "title": "Nvidia introduces GeoNeMo for satellite-data agents",
+      "date": "2026-12-01",
+      "source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The open toolkit combines geospatial and radar libraries with tools for adapting foundation models to satellite-data workflows. Esri is co-engineering systems with Nvidia; Planet Labs is exploring applications."
+    },
     {
       "title": "Kernel raises $60M to build browser infrastructure for AI agents",
       "date": "2026-12-01",
@@ -221,7 +261,7 @@
     {
       "title": "South Korean chip exports reached a record $63B in November",
       "date": "2026-12-01",
-      "source": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1c518cc2b46be58447d92230951193ec/778bdbf5db9ced7c8fd52756c00bf0cd#page=1",
+      "source": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view",
       "category": "Markets",
       "status": "Published",
       "summary": "Preliminary government figures put semiconductors at 51.8% of November goods exports. The ministry cited continuing AI data-center demand."
@@ -1961,46 +2001,6 @@
       "category": "People",
       "status": "Announced",
       "summary": "Matillion appointed Mike Boyarski to lead its marketing as it positions itself around AI data engineering."
-    },
-    {
-      "title": "UN chief calls for shared AI safety evaluations at Bridgetown summit",
-      "date": "2026-11-23",
-      "source": "https://www.un.org/sg/en/content/sg/statements/2026-11-23/secretary-generals-remarks-the-bridgetown-special-summit-ai-safety-delivered",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "António Guterres called for comparable national evaluations, sharing lessons from serious incidents and independent oversight of a multilateral framework. This was a proposal in his opening remarks, not an adopted rule."
-    },
-    {
-      "title": "Embo launches with $110M for robot world models",
-      "date": "2026-11-23",
-      "source": "https://embo.com/introducing-embo",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Former Google DeepMind researcher Danijar Hafner and Wilson Yan are building world models for humanoid robots. Andreessen Horowitz led the seed; Embo lists research, infrastructure and hardware openings in SF."
-    },
-    {
-      "title": "Embo posts SF research, infrastructure and hardware openings",
-      "date": "2026-11-23",
-      "source": "https://embo.com/careers",
-      "category": "People",
-      "status": "Opening",
-      "summary": "At its launch, Embo lists SF openings in reinforcement learning, pretraining, data, evals, infrastructure, applications and hardware. The company says these are office-based roles."
-    },
-    {
-      "title": "Marlowe launches with $277M for multi-chip AI inference",
-      "date": "2026-11-23",
-      "source": "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Former Microsoft leaders Dan Lewis and Kutta Srinivasan launched Marlowe to build inference infrastructure around multiple chips, starting with AMD and Etched. Accel led the $277 million seed round, and Marlowe says it is hiring across infrastructure and hardware–software co-design."
-    },
-    {
-      "title": "Rene Haas extends Arm CEO deal and adds SoftBank vice chair role",
-      "date": "2026-11-23",
-      "source": "https://newsroom.arm.com/news/arm-ceo-rene-haas-long-term-commitment-to-lead-companys-next-phase-of-growth",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Arm says Haas will remain CEO under an agreement through 2033 and also become SoftBank Group vice chairman on December 1."
     }
   ]
 }
