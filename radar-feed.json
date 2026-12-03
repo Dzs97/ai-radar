@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-03T21:02:05.913Z",
+  "publishedAt": "2026-12-03T23:04:22.613Z",
   "stories": [
+    {
+      "title": "NSA reportedly asks two AI labs to pause cryptography research",
+      "date": "2026-12-03",
+      "source": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "The New York Times reports the NSA asked OpenAI and Anthropic to pause the research and coordinate a narrower effort with the agency. The request has not been publicly confirmed."
+    },
+    {
+      "title": "CoreWeave reportedly cuts the cost of its $4.3B Meta-linked loan",
+      "date": "2026-12-03",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "Bloomberg reports CoreWeave lowered the borrowing cost after drawing more than $10B in orders for the six-year loan, backed by chips deployed for Meta."
+    },
+    {
+      "title": "Black Forest Labs releases FLUX 3.1 Image",
+      "date": "2026-12-03",
+      "source": "https://bfl.ai/blog/flux-3-1",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The new API model supports mask-based edits and multiple reference images. Black Forest Labs lists 1-megapixel pricing at 1.5 cents in fast mode and 3 cents in quality mode."
+    },
+    {
+      "title": "Waymo reportedly explores a $500M employee tender at a $140B valuation",
+      "date": "2026-12-03",
+      "source": "https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer",
+      "category": "Robotics",
+      "status": "Reported",
+      "summary": "Bloomberg reports discussions on an employee share sale. This is a proposed secondary transaction, not a funding round or a completed deal."
+    },
+    {
+      "title": "Nvidia-backed $3.1B chip loan for Zankore reportedly stalls",
+      "date": "2026-12-02",
+      "source": "https://ca.finance.yahoo.com/news/ai-chip-loan-worth-3-031435377.html",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "Bloomberg reports banks have struggled to syndicate the loan for the Indonesian infrastructure company, with terms of Nvidia’s backstop still unsettled."
+    },
     {
       "title": "Cognition raises more than $3B at a $78B valuation",
       "date": "2026-12-03",
@@ -1961,46 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Site owners can enable a hosted search index and give agents a discoverable search endpoint on their own domain. It returns site content rather than a generated answer."
-    },
-    {
-      "title": "Australia passes a digital duty of care covering AI chatbots",
-      "date": "2026-11-25",
-      "source": "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "Both Houses passed a bill requiring covered online services, including AI chatbots, to prevent serious harms. The government says the new duties take effect in 12 months, not immediately."
-    },
-    {
-      "title": "T3 Code brings multiple repositories into one agent thread",
-      "date": "2026-11-25",
-      "source": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.12",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The stable release adds multi-repository projects and worktrees in one agent thread. Scheduled and webhook-triggered workflows with human approvals are in beta."
-    },
-    {
-      "title": "Sequent announces $2.2M for AI-assisted formal verification",
-      "date": "2026-11-25",
-      "source": "https://siliconangle.com/2026/11/25/formal-verification-startup-sequent-raises-2-2m-to-prove-code-obeys-its-safety-rules/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Frachtis and Metaplanet Holdings OÜ co-led the pre-seed. Sequent’s Alan tool proposes mathematical proofs for specified software properties, then an independent proof checker verifies them."
-    },
-    {
-      "title": "Google Research posts six Cogentic-generated mathematics papers",
-      "date": "2026-11-25",
-      "source": "https://github.com/google-research/google-research/commit/4a7bc8ab0bc770e71a259b7966c500496b99010a",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The manuscripts cover subjects including game theory and graph reconstruction. Posting the manuscripts does not independently establish their claims."
-    },
-    {
-      "title": "Stav.ai reportedly raises NOK 9M for an AI model gateway",
-      "date": "2026-11-24",
-      "source": "https://dealroom.co/news/176007-jottacloud-founder-raises-nok-9m-for-ai-gateway-startup-stav-ai/",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "Finansavisen reports the Oslo startup raised NOK 9M. Its gateway handles model routing and data residency."
     }
   ]
 }
