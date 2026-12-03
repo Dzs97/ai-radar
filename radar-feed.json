@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-03T19:01:59.888Z",
+  "publishedAt": "2026-12-03T21:02:05.913Z",
   "stories": [
+    {
+      "title": "Cognition raises more than $3B at a $78B valuation",
+      "date": "2026-12-03",
+      "source": "https://x.com/cognition/status/2128555235354292489",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The Devin maker says it raised more than $3B, up from a $48B valuation in September. It reports over $1.4B in revenue run rate and a 95% increase in daily merged Devin pull requests since September."
+    },
+    {
+      "title": "Baseten reportedly raises $3B across two tranches",
+      "date": "2026-12-03",
+      "source": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Bloomberg reports that the AI inference provider raised financing in two tranches at $26B and $30B valuations, up from $13B in June. The report says Baseten’s annualized run rate has tripled since then, but the company did not disclose a dollar figure."
+    },
+    {
+      "title": "Berkeley’s FrontierCS 2 tests coding agents against published research code",
+      "date": "2026-12-02",
+      "source": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The benchmark asks agents to improve on the original code from 48 computer science papers across 13 domains. The leading model passed 28 of 48 tasks; 16 tasks were not passed by any agent in the paper’s 12-agent evaluation."
+    },
+    {
+      "title": "Senate Banking chair asks Nvidia to preserve export-control records",
+      "date": "2026-12-03",
+      "source": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Sen. Tim Scott’s letter after the hearing directs Nvidia to preserve records relevant to the committee’s oversight and asks for written confirmation by Dec 10. The letter doesn’t change export rules or establish a violation."
+    },
+    {
+      "title": "DeepSeek says its strongest future models may not be open-weight",
+      "date": "2026-12-03",
+      "source": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "The Wall Street Journal reports that DeepSeek said safety concerns may lead it to withhold weights for its most capable models. This concerns future releases; it does not mean existing weights have been pulled."
+    },
+    {
+      "title": "Accenture and Jio commit $480M to a proposed enterprise AI venture",
+      "date": "2026-12-02",
+      "source": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide",
+      "category": "Deals",
+      "status": "Proposed",
+      "summary": "Each company committed $240M to the joint venture. It will initially target US and European enterprises and is expected to begin operating in mid-to-late 2027."
+    },
+    {
+      "title": "Tailscale ships post-quantum key exchange for updated clients",
+      "date": "2026-12-03",
+      "source": "https://tailscale.com/blog/pqc-key-exchange",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Version 1.106 automatically uses a hybrid handshake when both peers have updated. Older clients still use the existing handshake, so rollout requires updating both ends."
+    },
     {
       "title": "MiniMax previews M4, with weights still to come",
       "date": "2026-12-03",
@@ -1945,62 +2001,6 @@
       "category": "Funding",
       "status": "Reported",
       "summary": "Finansavisen reports the Oslo startup raised NOK 9M. Its gateway handles model routing and data residency."
-    },
-    {
-      "title": "Alois Müller Group invests in Berlin AI automation startup ankerkern",
-      "date": "2026-11-24",
-      "source": "https://alois-mueller.com/2026/11/24/alois-mueller-gruppe-investiert-in-ki-unternehmen-ankerkern/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The industrial customer says it committed a high six-figure amount in ankerkern’s pre-seed round and plans to expand its use of the startup’s SAP-connected agents. It did not disclose the full round size."
-    },
-    {
-      "title": "VirtualBrain raises €4M for AI agents built around consulting workflows",
-      "date": "2026-11-24",
-      "source": "https://www.parisbusinessangels.com/actualites/paris-business-angels-investit-dans-virtualbrain/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Odyssée Venture led the Series A. VirtualBrain helps consultancies turn their own methods and knowledge into AI apps and agents while retaining human review."
-    },
-    {
-      "title": "Sand AI launches MAGI-2 for synchronized video and audio",
-      "date": "2026-11-24",
-      "source": "https://sand.ai/blog/magi-2/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Sand AI says its 480B-parameter flagship generates up to 30 seconds of synchronized 1080p video and audio. The company says open-source releases will follow; it has not released the flagship weights in this announcement."
-    },
-    {
-      "title": "Google rolls out managed Workspace tools for AI agents",
-      "date": "2026-11-24",
-      "source": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
-      "status": "Published",
-      "category": "Models & tools",
-      "summary": "Workspace’s official MCP servers and command-line tool are rolling out with admin controls and user confirmations. Google says it will start enforcing the new access requirements for AI agents on February 1, 2027."
-    },
-    {
-      "title": "Nvidia publishes research-only Nemotron-Labs-Image weights",
-      "date": "2026-11-24",
-      "source": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Nvidia released the autoregressive image generator with its tokenizer and inference code for noncommercial research and evaluation. The broader VisualCreation system is not included."
-    },
-    {
-      "title": "Apple confirms worldwide removal of MiniMax’s Talkie app",
-      "date": "2026-11-24",
-      "source": "https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children",
-      "category": "Policy",
-      "status": "Completed",
-      "summary": "The Bureau and ABC reported that Apple confirmed the worldwide removal of the AI companion app after the outlets shared child-safety findings. The Bureau said it was still available on Google Play when it published."
-    },
-    {
-      "title": "42 attorneys general oppose Character.AI’s planned asset and data sale",
-      "date": "2026-11-24",
-      "source": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "A bipartisan coalition objected to a bankruptcy auction scheduled for December 1. California’s attorney general says the sale would include private chats and data from more than 21 million U.S. accounts, including more than 2.1 million registered to minors."
     }
   ]
 }
