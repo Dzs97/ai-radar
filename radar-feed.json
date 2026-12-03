@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-03T01:00:00Z",
+  "publishedAt": "2026-12-03T03:00:00Z",
   "stories": [
+    {
+      "title": "GitHub explains how Copilot combines parallel code reviewers",
+      "date": "2026-11-30",
+      "source": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "GitHub says Copilot runs reviewers in parallel and combines their findings into a single review. Its write-up uses ReviewBench to show how mixing model families can improve coverage at the same budget in its tests."
+    },
+    {
+      "title": "RELAI turns merged pull requests into coding-agent evaluations",
+      "date": "2026-12-01",
+      "source": "https://github.com/relai-ai/agent-eval-loop",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The open-source plugin builds repository-specific evaluations from merged PRs and tests whether changes to agent instructions improve results on those tasks."
+    },
+    {
+      "title": "House chair alleges Commerce official deferred export oversight to Nvidia",
+      "date": "2026-12-02",
+      "source": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "House Foreign Affairs Chair Brian Mast told Axios that Commerce Under Secretary Jeff Kessler deferred export oversight to Nvidia. This is Mast’s allegation, not a committee finding or an announced change to export rules."
+    },
     {
       "title": "Snowflake expands its Microsoft Azure commitment and names a new CFO",
       "date": "2026-12-02",
@@ -1977,30 +2001,6 @@
       "category": "Markets",
       "status": "Published",
       "summary": "Anthropic shares closed at $81.91 on November 24, down 6.5% that day and below the $83 IPO price, Axios reported."
-    },
-    {
-      "title": "Cloudera announces sovereign AI offering with integrated Mistral models",
-      "date": "2026-11-24",
-      "source": "https://www.cloudera.com/about/news-and-blogs/press-releases/2026-11-24-cloudera-launches-digital-sovereignty-solution-that-gives-enterprises-control-of-data-and-ai-across-the-entire-lifecycle.html",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Cloudera announced a digital sovereignty offering that integrates Mistral open-weight models and Mistral Forge across sovereign clouds, private data centers and air-gapped environments. It builds on the September partnership, rather than announcing a new partnership."
-    },
-    {
-      "title": "Arken Labs launches Move for infrastructure permitting",
-      "date": "2026-11-24",
-      "source": "https://arkenlabs.de/en",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "Berlin startup Arken Labs launched Move to help infrastructure operators review project documentation and prepare permitting work. The launch was previewed by Handelsblatt the previous day."
-    },
-    {
-      "title": "Leash Biosciences announces $11M for scientific AI data",
-      "date": "2026-11-24",
-      "source": "https://directoriosonline.marketminute.com/article/bizwire-2026-11-24-leash-biosciences-raises-11m-to-build-training-environments-for-scientific-ai",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Leash Biosciences announced $11 million in financing co-led by Innovation Endeavors and Insight Partners to expand experimental data and evaluation resources for scientific AI."
     }
   ]
 }
