@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-02T23:00:00Z",
+  "publishedAt": "2026-12-03T01:00:00Z",
   "stories": [
+    {
+      "title": "Snowflake expands its Microsoft Azure commitment and names a new CFO",
+      "date": "2026-12-02",
+      "source": "https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027/default.aspx",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "Snowflake announced a multibillion-dollar Azure spending commitment over about five years, named company veteran Brad Floering CFO, and reported $1.74B in quarterly revenue, up 43% year over year."
+    },
+    {
+      "title": "Narrative emerges from stealth with $30M for bank compliance AI",
+      "date": "2026-12-02",
+      "source": "https://www.axios.com/pro/fintech-deals/2026/12/02/narrative-30m-bank-compliance-ai",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Co-founders Gokul Dhingra and Jeff Silver told Axios Pro that Narrative has raised $30M in total to build AI agents that help banks review compliance cases. The $30M is cumulative funding, not a single round."
+    },
+    {
+      "title": "House chair says Nvidia’s general counsel answered questions in closed interview",
+      "date": "2026-12-02",
+      "source": "https://apnews.com/article/41df241a65648a3757b325502ce51dba",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "House Foreign Affairs Chair Brian Mast said Nvidia General Counsel Tim Teter gave lawmakers substantive answers in their December 2 interview after Jensen Huang said he did not know or recall several details. That is Mast’s account, not a committee finding or a policy change."
+    },
     {
       "title": "Google announces a $17B data center campus in Georgia",
       "date": "2026-12-02",
@@ -1977,30 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Leash Biosciences announced $11 million in financing co-led by Innovation Endeavors and Insight Partners to expand experimental data and evaluation resources for scientific AI."
-    },
-    {
-      "title": "AOI discloses $2.2B in minimum hyperscaler optics purchases",
-      "date": "2026-11-24",
-      "source": "https://newsroom.ao-inc.com/news-releases/aoi-announces-multi-year-long-term-agreement-with-tier-1-hyperscale-datacenter-customer/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Applied Optoelectronics signed a supply agreement with an unnamed existing hyperscaler covering about $1.5 billion in 800G transceivers in 2027 and $700 million in laser diodes in 2028–29. Demand above those minimums is not committed."
-    },
-    {
-      "title": "Avicena discloses $100M-plus round and names Kevin Pope as next CEO",
-      "date": "2026-11-24",
-      "source": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Avicena disclosed more than $100 million in Series C funding led by InterVest to commercialize optical interconnects for AI infrastructure. The company said Kevin Pope will succeed Marco Chisari as CEO; the effective date was not confirmed."
-    },
-    {
-      "title": "FrenchFry signs SPAC deal with Tavia at $500M enterprise value",
-      "date": "2026-11-24",
-      "source": "https://www.globenewswire.com/news-release/2026/11/24/3409074/0/en/frenchfry-holdings-an-ai-native-holding-company-and-tavia-acquisition-corp-announce-proposed-business-combination.html",
-      "category": "Deals",
-      "status": "Proposed",
-      "summary": "FrenchFry, which operates an AI sales automation platform, signed a merger agreement with Tavia that values it at $500 million. The proposed listing awaits approvals and other closing conditions, with a Q1 2027 target."
     }
   ]
 }
