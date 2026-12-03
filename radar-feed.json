@@ -1,7 +1,127 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-03T05:00:00Z",
+  "publishedAt": "2026-12-03T17:01:48.526Z",
   "stories": [
+    {
+      "title": "Aikido raises $370M and plans to grow past 700 staff",
+      "date": "2026-12-03",
+      "source": "https://www.aikido.dev/blog/funding-series-c",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Aikido raised a Series C at a $4B valuation and says it plans to grow from about 400 people to more than 700 next year. Its existing Deep Review product uses repository context to flag logic, quality and security issues before merge."
+    },
+    {
+      "title": "Method Security raises $140M to expand forward-deployed teams",
+      "date": "2026-12-03",
+      "source": "https://www.method.security/blog/series-b",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Thrive Capital and Elad Gil led the Series B at a $1.4B valuation. Method says it will use the funding to grow the engineering teams that work directly with customers."
+    },
+    {
+      "title": "Jensen Huang testifies publicly on AI chip export controls",
+      "date": "2026-12-03",
+      "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Senators questioned Nvidia’s CEO about possible diversion of chips to China. Huang’s written testimony says Nvidia will investigate and cooperate with government inquiries into Megaspeed. The hearing did not change export rules."
+    },
+    {
+      "title": "Cloudflare brings its post-quantum target forward to 2027",
+      "date": "2026-12-03",
+      "source": "https://blog.cloudflare.com/project-quantum-leap/",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Cloudflare moved its company-wide target up from 2029. That’s a specific migration deadline, separate from the broader industry statement supporting faster adoption."
+    },
+    {
+      "title": "Hiverge reportedly raises $40M to search for better algorithms",
+      "date": "2026-12-03",
+      "source": "https://www.forbes.com/sites/timkeary/2026/12/03/ex-deepmind-researchers-raise-40-million-for-an-ai-discovery-engine/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Forbes reports that Plural led the round, with Nvidia participating. The team, founded by former DeepMind and Cambridge researchers, uses agents to test alternative algorithms in parallel."
+    },
+    {
+      "title": "Mistral previews a model for vehicle crash simulation",
+      "date": "2026-12-03",
+      "source": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Mistral says it trained Crashtral on more than 40,000 vehicle simulations. It’s an early preview; the company plans to release the model weights in January."
+    },
+    {
+      "title": "CXMT investment arm proposes stake in ASR custom-chip unit",
+      "date": "2026-12-03",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225702411.PDF",
+      "category": "Compute",
+      "status": "Proposed",
+      "summary": "The investor proposed RMB900M for 20% of ASR’s custom-chip subsidiary. ASR’s board approved the proposal, but the parties had not signed the agreements at the time of filing."
+    },
+    {
+      "title": "Roger Healthcare reportedly raises $30M Series A",
+      "date": "2026-12-03",
+      "source": "https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Fortune reports that M13 led the investment in Roger Healthcare, which makes AI documentation software for home-health nurses."
+    },
+    {
+      "title": "EU Commission issues preliminary findings on Meta scam-ad safeguards",
+      "date": "2026-12-03",
+      "source": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "The Wall Street Journal reports that the Commission found Meta’s risk assessments and safeguards against scam ads on Facebook and Instagram potentially inadequate. This is not a final finding or fine."
+    },
+    {
+      "title": "Anthropic tests agentic code review on 21 historical logic bugs",
+      "date": "2026-12-02",
+      "source": "https://www.anthropic.com/research/finding-logic-bugs",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Agentic code review and informal correctness proofs did best among the methods Anthropic tested. That’s a useful signal for code review, not evidence that automated review can replace people."
+    },
+    {
+      "title": "OpenAI models will stay available in Grok Build",
+      "date": "2026-12-02",
+      "source": "https://www.businessinsider.com/openai-spacex-grok-build-cursor-model-access-altman-musk-feud-2026-12",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "OpenAI confirmed a deal with SpaceX to keep its models, including Astra, available in the coding tool formerly called Cursor. This reverses OpenAI’s earlier plan to stop supplying models to Cursor."
+    },
+    {
+      "title": "Scale Labs benchmarks agents on AI research tasks",
+      "date": "2026-12-02",
+      "source": "https://labs.scale.com/blog/rsi-bench",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "RSI Bench tests how much agents can improve research baselines across 45 tasks. The best model closed about 30% of the measured gap on average; the result doesn’t show recursive self-improvement."
+    },
+    {
+      "title": "Zeta agrees to buy Tealium",
+      "date": "2026-12-02",
+      "source": "https://www.zetaglobal.com/news/zeta-global-to-acquire-tealium-strengthening-intelligent-ai-infrastructure-advancing-enterprise-data-sovereignty/",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "Zeta agreed to pay $525M upfront and up to $200M in performance-based stock earnouts for the customer data platform. The acquisition hasn’t closed."
+    },
+    {
+      "title": "Telegram publishes an experimental Mac agent",
+      "date": "2026-12-02",
+      "source": "https://github.com/TelegramMessenger/Dictator",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "The project runs Hermes Agent in an isolated VM and asks for permission before controlling Mac apps. It is a developer setup, not a general rollout."
+    },
+    {
+      "title": "House Intelligence chair requests a classified hearing with Nvidia’s CEO",
+      "date": "2026-12-02",
+      "source": "https://intelligence.house.gov/2026/12/02/crawford-requests-nvidias-jensen-huang-appear-for-classified-hearing-before-house-intel-committee/",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Chair Rick Crawford requested that Jensen Huang appear at a separate December 9 classified hearing. Attendance is not confirmed."
+    },
     {
       "title": "Databricks reportedly in $2B–$3B funding talks at a $232B valuation",
       "date": "2026-12-02",
@@ -9,14 +129,6 @@
       "category": "Funding",
       "status": "Reported",
       "summary": "Bloomberg reports that Databricks is discussing a $2B–$3B raise at a $232B pre-money valuation, with TPG in talks to lead. The round is not confirmed."
-    },
-    {
-      "title": "Obvious pairs automated pull-request approval with liability coverage",
-      "date": "2026-12-01",
-      "source": "https://www.producthunt.com/products/obvious",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Obvious says its partnership with Corgi Insurance offers up to $1M in liability coverage for eligible code that earns its Obvious Seal. Detailed policy terms weren’t verified."
     },
     {
       "title": "GovAI raises a $10M Series A and launches municipal agents",
@@ -33,30 +145,6 @@
       "category": "Markets",
       "status": "Published",
       "summary": "Salesforce reports 7.2B discrete production AI tasks, versus 4.0B in Q2 in its latest comparison. This is a usage measure across the platform, not revenue or a count of customers."
-    },
-    {
-      "title": "France’s Quandela raises €130M for photonic quantum computing",
-      "date": "2026-12-01",
-      "source": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Quandela announced €130M from new and existing investors to advance its modular approach to fault-tolerant quantum computing."
-    },
-    {
-      "title": "GitHub explains how Copilot combines parallel code reviewers",
-      "date": "2026-11-30",
-      "source": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "GitHub says Copilot runs reviewers in parallel and combines their findings into a single review. Its write-up uses ReviewBench to show how mixing model families can improve coverage at the same budget in its tests."
-    },
-    {
-      "title": "RELAI turns merged pull requests into coding-agent evaluations",
-      "date": "2026-12-01",
-      "source": "https://github.com/relai-ai/agent-eval-loop",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The open-source plugin builds repository-specific evaluations from merged PRs and tests whether changes to agent instructions improve results on those tasks."
     },
     {
       "title": "House chair alleges Commerce official deferred export oversight to Nvidia",
@@ -217,6 +305,30 @@
       "category": "Robotics",
       "status": "Reported",
       "summary": "Fortune reported the Sequoia-led Series A. Rangeview’s founder told Fortune he plans to grow the team from about 40 to 100 by the end of 2027."
+    },
+    {
+      "title": "Obvious pairs automated pull-request approval with liability coverage",
+      "date": "2026-12-01",
+      "source": "https://www.producthunt.com/products/obvious",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Obvious says its partnership with Corgi Insurance offers up to $1M in liability coverage for eligible code that earns its Obvious Seal. Detailed policy terms weren’t verified."
+    },
+    {
+      "title": "France’s Quandela raises €130M for photonic quantum computing",
+      "date": "2026-12-01",
+      "source": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Quandela announced €130M from new and existing investors to advance its modular approach to fault-tolerant quantum computing."
+    },
+    {
+      "title": "RELAI turns merged pull requests into coding-agent evaluations",
+      "date": "2026-12-01",
+      "source": "https://github.com/relai-ai/agent-eval-loop",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The open-source plugin builds repository-specific evaluations from merged PRs and tests whether changes to agent instructions improve results on those tasks."
     },
     {
       "title": "AWS makes Claude available in customers’ own data centers",
@@ -737,6 +849,14 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "Onshape announced permissioned agents for tasks such as building and testing custom CAD features, plus new MCP capabilities for drawings, rendering and other engineering data."
+    },
+    {
+      "title": "GitHub explains how Copilot combines parallel code reviewers",
+      "date": "2026-11-30",
+      "source": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "GitHub says Copilot runs reviewers in parallel and combines their findings into a single review. Its write-up uses ReviewBench to show how mixing model families can improve coverage at the same budget in its tests."
     },
     {
       "title": "AWS previews a code-checking tool that writes tests for suspected bugs",
@@ -1881,126 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "The Seoul startup raised a pre-Series A for autonomous driving in industrial and logistics settings. Its shipyard robot is intended to collect data for training its driving models."
-    },
-    {
-      "title": "OpenHands adds experimental Projects to Agent Canvas",
-      "date": "2026-11-24",
-      "source": "https://github.com/OpenHands/OpenHands/releases/tag/v1.45.0",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Version 1.45.0 places related conversations, files and pull requests in Agent Canvas and nests subagent conversations under their parent. Projects remains experimental."
-    },
-    {
-      "title": "Anthropic adds Siren to pre-deployment agent safety tests",
-      "date": "2026-11-24",
-      "source": "https://safeguards.anthropic.com/2026/siren/",
-      "category": "Security",
-      "status": "Published",
-      "summary": "Anthropic evaluates new Claude models for unauthorized actions in simulated isolation failures. Newer models behaved more reliably in the company’s tests, which are not a guarantee about deployed systems."
-    },
-    {
-      "title": "Google DeepMind launches Humanity’s First Exam",
-      "date": "2026-11-24",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The benchmark uses 544 everyday text and image prompts to measure consistency across runs and prompt variants. The associated Kaggle competition runs through December 15."
-    },
-    {
-      "title": "MCP maintainers report more than 700M SDK downloads in 30 days",
-      "date": "2026-11-24",
-      "source": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "The protocol’s maintainers reported the download total for the 30 days ending November 23 and more than 2,500 unique contributors over two years. Downloads do not measure unique users or deployments."
-    },
-    {
-      "title": "Maple AI announces $5.3M seed for privacy-focused agents",
-      "date": "2026-11-24",
-      "source": "https://maple.ai/blog/maple-ai-seed-round",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "EPIC Ventures led the round. Maple says it will hire across engineering, growth and operations while building AI tools that process data in verifiable secure enclaves."
-    },
-    {
-      "title": "Tencent releases three Hy-MT3 translation models",
-      "date": "2026-11-24",
-      "source": "https://huggingface.co/collections/tencent/hy-mt3",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Tencent published three translation models and its TransRubric evaluation suite. The largest model card lists Apache 2.0."
-    },
-    {
-      "title": "Dante Security exits stealth with a reported $10M seed",
-      "date": "2026-11-24",
-      "source": "https://thenextweb.com/news/dante-security-10m-ai-agent-accountability",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "The Next Web and Axios report that NFX led the round, joined by Alpha Drive and Inovia. Dante is building software to discover enterprise AI agents and assign human ownership."
-    },
-    {
-      "title": "ShellBench’s best-tested model completes 62.5% of everyday agent tasks",
-      "date": "2026-11-24",
-      "source": "https://openclaw.ai/blog/shellbench",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "ShellBench tested 12 models on 100 everyday tasks across five agent harnesses. Its top model completed 62.5% of attempts under the benchmark’s grading rules."
-    },
-    {
-      "title": "U.S. jury convicts Huawei on trade-secret and fraud counts",
-      "date": "2026-11-24",
-      "source": "https://www.justice.gov/usao-edny/pr/chinese-telecommunications-conglomerate-huawei-and-subsidiaries-convicted-sanctions",
-      "category": "Policy",
-      "status": "Completed",
-      "summary": "A federal jury returned guilty verdicts against Huawei and three subsidiaries in a case involving trade-secret theft conspiracy, fraud and sanctions violations. The verdict is separate from U.S. AI chip export rules."
-    },
-    {
-      "title": "Automation Anywhere completes its Boost.ai acquisition",
-      "date": "2026-11-24",
-      "source": "https://www.prnewswire.com/news-releases/automation-anywhere-completes-boostai-acquisition-challenges-saas-giants-in-the-race-for-autonomous-customer-service-operations-302949013.html",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "Automation Anywhere says it completed its purchase of Boost.ai, a provider of voice and chat AI for regulated industries. The companies announced the agreement on October 7 and did not disclose financial terms."
-    },
-    {
-      "title": "Dell reports a $132.3B AI backlog and $60.2B in orders",
-      "date": "2026-11-24",
-      "source": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Dell says it ended its fiscal third quarter with a $132.3 billion AI backlog after booking $60.2 billion of AI orders. The backlog is not recognized revenue."
-    },
-    {
-      "title": "PrismML releases its 5.9 GB Bonsai 2.5 coding model",
-      "date": "2026-11-24",
-      "source": "https://prismml.com/news/bonsai-2-5-27b",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "PrismML released a 27B model for local coding and tool use that retains its predecessor’s 5.9 GB model footprint. The company reports 75.6 on SWE-bench Verified, up from 60.8 for Bonsai 2."
-    },
-    {
-      "title": "Esuna Labs tests AI agents on production circuit-board layouts",
-      "date": "2026-11-24",
-      "source": "https://www.esunalabs.com/realpcb/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "RealPCB grades agents against 53 held-out production boards. Esuna reports that 52 of 55 failures by its three strongest tested models still passed KiCad’s standard rule check but missed the benchmark’s tighter quality criteria."
-    },
-    {
-      "title": "Three xAI founding members launch Epochal",
-      "date": "2026-11-24",
-      "source": "https://www.llms.blog/posts/three-xai-founders-launch-epochal-with-a-100-million-personal-bet-on-predicting-the-future",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "Guodong Zhang, Zihang Dai and Manuel Kroiss unveiled a startup building tools to test AI forecasts against historical web snapshots. Bloomberg reported that Zhang committed $100 million personally; Epochal did not confirm the funding."
-    },
-    {
-      "title": "Hatchet releases Brickie for self-hosted agent sandboxes",
-      "date": "2026-11-24",
-      "source": "https://github.com/hatchet-dev/brickie",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Hatchet released an open-source tool for running persistent agent sandboxes in a customer's own cloud. The initial focus is on Amazon EKS, with filesystem snapshots, pause and resume."
     }
   ]
 }
