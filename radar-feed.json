@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-03T03:00:00Z",
+  "publishedAt": "2026-12-03T05:00:00Z",
   "stories": [
+    {
+      "title": "Databricks reportedly in $2B–$3B funding talks at a $232B valuation",
+      "date": "2026-12-02",
+      "source": "https://www.investing.com/news/stock-market-news/databricks-reportedly-in-talks-to-raise-3b-at-232b-valuation-5062619",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Bloomberg reports that Databricks is discussing a $2B–$3B raise at a $232B pre-money valuation, with TPG in talks to lead. The round is not confirmed."
+    },
+    {
+      "title": "Obvious pairs automated pull-request approval with liability coverage",
+      "date": "2026-12-01",
+      "source": "https://www.producthunt.com/products/obvious",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Obvious says its partnership with Corgi Insurance offers up to $1M in liability coverage for eligible code that earns its Obvious Seal. Detailed policy terms weren’t verified."
+    },
+    {
+      "title": "GovAI raises a $10M Series A and launches municipal agents",
+      "date": "2026-12-02",
+      "source": "https://govai.com/resources/blog/govai-raises-18m-and-launches-ai-agents/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Inovia led the US$10M Series A, bringing GovAI’s total funding to US$18M. Its first agents handle staff reports, public records requests and accessibility; people retain final approval."
+    },
+    {
+      "title": "Salesforce reports 7.2B agentic work units in Q3",
+      "date": "2026-12-02",
+      "source": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Salesforce reports 7.2B discrete production AI tasks, versus 4.0B in Q2 in its latest comparison. This is a usage measure across the platform, not revenue or a count of customers."
+    },
+    {
+      "title": "France’s Quandela raises €130M for photonic quantum computing",
+      "date": "2026-12-01",
+      "source": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Quandela announced €130M from new and existing investors to advance its modular approach to fault-tolerant quantum computing."
+    },
     {
       "title": "GitHub explains how Copilot combines parallel code reviewers",
       "date": "2026-11-30",
@@ -72,7 +112,7 @@
       "source": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "category": "Security",
       "status": "Published",
-      "summary": "The NSA urged operators of U.S. national security systems to accelerate the move to quantum-resistant encryption. In a separate joint statement, U.S. agencies said recent AI advances do not pose an immediate, widespread threat to encryption in use."
+      "summary": "The NSA urged operators of U.S. national security systems to adopt quantum-resistant encryption sooner. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle subsequently backed U.S. guidance to accelerate migration to NIST standards."
     },
     {
       "title": "Bret Taylor releases Truss, a language prototype for agent-written code",
@@ -99,12 +139,12 @@
       "summary": "The startup builds infrastructure for AI agents to use websites and transact. Co-founder Assaf Elovic co-founded Tavily; co-founder Liad Yosef co-created MCP Apps and led agentic commerce at Shopify. The $75M combines seed and Series A funding."
     },
     {
-      "title": "Axios: Flock Safety plans to cut about 28% of its staff",
+      "title": "Flock Safety confirms a 28% headcount reduction",
       "date": "2026-12-02",
-      "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs",
+      "source": "https://www.flocksafety.com/blog/an-important-update-on-our-team",
       "category": "People",
-      "status": "Reported",
-      "summary": "Axios says an internal message outlined layoffs expected to affect more than 350 employees. The exact number and breakdown by function are not confirmed."
+      "status": "Announced",
+      "summary": "Flock Safety published its CEO’s message confirming a 28% headcount reduction. It did not publish a detailed breakdown by role."
     },
     {
       "title": "Google releases Gemini 4 Live and a separate live translation model",
@@ -1961,46 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Hatchet released an open-source tool for running persistent agent sandboxes in a customer's own cloud. The initial focus is on Amazon EKS, with filesystem snapshots, pause and resume."
-    },
-    {
-      "title": "AidenAI raises $32M for enterprise AI deployment",
-      "date": "2026-11-24",
-      "source": "https://www.prnewswire.com/news-releases/aidenai-raises-32m-series-a-from-a91-partners-to-build-and-deploy-ai-at-enterprise-scale-302949458.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "AidenAI announced a $32 million Series A led by A91 Partners and said it plans to build a team of more than 1,000 AI engineers through its academy in Princeton and Hyderabad. That is a team-building target, not a count of open roles."
-    },
-    {
-      "title": "TIDAL will remove fully AI-generated music",
-      "date": "2026-11-24",
-      "source": "https://ra.co/news/86467",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "TIDAL said it will begin removing wholly AI-generated tracks on December 9, extending a June policy that labeled and demonetized them. This does not announce a ban on all AI-assisted music."
-    },
-    {
-      "title": "Zipher raises $45M Series A for agent-run data infrastructure",
-      "date": "2026-11-24",
-      "source": "https://www.calcalistech.com/ctechnews/article/bkreuwq1xg",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Zipher disclosed $53 million across its seed and Series A, including a $45 million Series A reported by Calcalist. Its software allocates cloud resources for enterprise data workloads, and the funding supports R&D and U.S. enterprise sales."
-    },
-    {
-      "title": "Nuro, Lucid and Uber start driverless testing on Bay Area roads",
-      "date": "2026-11-24",
-      "source": "https://www.nuro.ai/blog/nuro-lucid-uber-begin-driverless-testing-on-public-roads",
-      "category": "Robotics",
-      "status": "Announced",
-      "summary": "Nuro, Lucid and Uber announced fully driverless testing in four South Bay cities. Employee rides are next and public service is targeted for Q1 2027; the service has not launched."
-    },
-    {
-      "title": "Anthropic closes at $81.91, below its $83 IPO price",
-      "date": "2026-11-24",
-      "source": "https://www.axios.com/2026/11/24/anthropic-stock-ipo-banks",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "Anthropic shares closed at $81.91 on November 24, down 6.5% that day and below the $83 IPO price, Axios reported."
     }
   ]
 }
