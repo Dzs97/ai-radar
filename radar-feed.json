@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-03T17:01:48.526Z",
+  "publishedAt": "2026-12-03T19:01:59.888Z",
   "stories": [
+    {
+      "title": "MiniMax previews M4, with weights still to come",
+      "date": "2026-12-03",
+      "source": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "MiniMax published the technical report for its multimodal M4 model, which it says has a 1M-token context window and targets long-running coding and agent tasks. The weights are not available yet."
+    },
+    {
+      "title": "GEP acquires PureCode AI’s engineering team",
+      "date": "2026-12-02",
+      "source": "https://www.prnewswire.com/news-releases/gep-acquires-purecode-ai-engineering-team-to-strengthen-rd-for-its-ai-native-procurement-and-supply-chain-platform-quantum-intelligence-302955547.html",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "GEP has brought in the Austin startup’s engineers to work on procurement and supply-chain AI. The announcement covers the engineering team; it does not disclose a purchase of the whole company."
+    },
+    {
+      "title": "London’s Devotion AI Labs names former DeepMind and Meta scientists as co-founders",
+      "date": "2026-12-02",
+      "source": "https://businesscloud.co.uk/news/ex-turing-chiefs-devotion-ai-labs-exits-stealth-with-full-team/",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Former Alan Turing Institute chief scientist Mark Girolami is building the enterprise AI lab with a founding team that includes Kevin Li, formerly at DeepMind, and Tamás Madarász, formerly at Meta. The lab says it is hiring researchers and engineers."
+    },
+    {
+      "title": "OpenEuroLLM releases its first model, Prelude 9B",
+      "date": "2026-12-03",
+      "source": "https://openeurollm.eu/blog/prelude-announcement",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The European consortium released its multilingual base model, training code and checkpoints under Apache 2.0. The instruction-tuned version is still pending."
+    },
+    {
+      "title": "Superlogical opens its coding-agent terminal Rex to everyone",
+      "date": "2026-12-03",
+      "source": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Rex removed its waitlist. Its self-hosted terminal sessions keep running when developers disconnect; they can check in or answer a waiting agent from an iPhone or iPad."
+    },
+    {
+      "title": "Google releases MedGemma 2 for health software developers",
+      "date": "2026-12-03",
+      "source": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The Gemma 4-based models offer native tool calling in two sizes: a 26B mixture-of-experts model and an E4B version designed for devices. This is a developer release, not a clinical approval."
+    },
     {
       "title": "Aikido raises $370M and plans to grow past 700 staff",
       "date": "2026-12-03",
@@ -259,12 +307,12 @@
       "summary": "Uber says riders can now be matched with Hyundai-backed Motional robotaxis operating without an onboard driver in Las Vegas."
     },
     {
-      "title": "Jeff Dean’s Discovery Loop reportedly raised a $1.2B seed",
+      "title": "Discovery Loop confirms its $1.2B seed and a 43-person team",
       "date": "2026-12-02",
-      "source": "https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235",
+      "source": "https://www.discoveryloop.com/blog/our-seed-round/",
       "category": "Funding",
-      "status": "Reported",
-      "summary": "The Financial Times reports that Discovery Loop raised $1.2B. Dean’s August launch confirms he founded the scientific-discovery startup with former Google researchers Sanjay Ghemawat, Quoc Le and Oriol Vinyals; it did not disclose the amount. The Financial Times article is paywalled."
+      "status": "Announced",
+      "summary": "Jeff Dean says the startup closed the round, led by Radical Ventures and Khosla Ventures. He also says the team grew to 43 after more than 400 in-person interviews, and Discovery Loop is still hiring."
     },
     {
       "title": "Former Canva leaders raise A$20M for Sydney startup Wield",
@@ -1953,54 +2001,6 @@
       "category": "Policy",
       "status": "Proposed",
       "summary": "A bipartisan coalition objected to a bankruptcy auction scheduled for December 1. California’s attorney general says the sale would include private chats and data from more than 21 million U.S. accounts, including more than 2.1 million registered to minors."
-    },
-    {
-      "title": "Transluce co-founder Sarah Schwettmann says she’s joining Thinking Machines Lab",
-      "date": "2026-11-24",
-      "source": "https://talent.dinq.me/?region=us",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Schwettmann publicly said she is joining Thinking Machines Lab to work on model behavior, alignment and character, after co-founding and serving as chief scientist at Transluce. She did not specify a job title. AI Scout links her original announcement."
-    },
-    {
-      "title": "YC’s Versine launches an MCP for agent-assisted payments",
-      "date": "2026-11-24",
-      "source": "https://news.ycombinator.com/item?id=50634426",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "The Fall 2026 YC startup launched a tool for agents to send and request money. Payments require the user’s approval by default, with limited standing permissions for trusted contacts."
-    },
-    {
-      "title": "New York signs a five-year moratorium on AI chatbot toys",
-      "date": "2026-11-24",
-      "source": "https://www.nysenate.gov/legislation/bills/2025/S9408/amendment/A",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "Gov. Kathy Hochul signed a measure covering the manufacture, distribution and sale of children’s toys with integrated AI companions in New York. It’s a targeted law, not a ban on all chatbots."
-    },
-    {
-      "title": "OpenAI posts math preprints on linear programming and polytope geometry",
-      "date": "2026-11-24",
-      "source": "https://github.com/openai/math/commit/3344da59991ed94f9ba711217b29c1d760badfa6",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The batch claims a counterexample to the polynomial Hirsch conjecture and a strongly polynomial algorithm for linear programming, with Lean materials linked for that family of results. The publication is verified; the claims still need independent scrutiny."
-    },
-    {
-      "title": "Walmart opens in-chat checkout to Meta’s Muse",
-      "date": "2026-11-24",
-      "source": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Muse can find Walmart products, build a basket and complete checkout through Walmart’s Agent Gateway. Walmart keeps spending limits and purchase controls tied to the shopper’s account."
-    },
-    {
-      "title": "whereable.ai raises $2.26M for industrial autonomous driving",
-      "date": "2026-11-24",
-      "source": "https://www.prnewswire.com/news-releases/whereableai-raises-us2-26-million-in-pre-series-a-funding-to-advance-world-model-based-autonomous-driving-302949106.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The Seoul startup raised a pre-Series A for autonomous driving in industrial and logistics settings. Its shipyard robot is intended to collect data for training its driving models."
     }
   ]
 }
