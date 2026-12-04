@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-04T16:59:57.944Z",
+  "publishedAt": "2026-12-04T18:57:33.836Z",
   "stories": [
+    {
+      "title": "Nvidia may miss its quarterly filing deadline",
+      "date": "2026-12-04",
+      "source": "https://finance.yahoo.com/markets/stocks/articles/nvidia-likely-delay-quarterly-filing-162154827.html",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "Semafor reports that Nvidia is likely to miss its Dec 4 deadline for filing its quarterly 10-Q. Nvidia had not confirmed a delay as of this check."
+    },
+    {
+      "title": "StepFun and Infinigence reportedly pause Hong Kong IPO plans",
+      "date": "2026-12-04",
+      "source": "https://www.investing.com/news/stock-market-news/exclusivechinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-5066705",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "Reuters says the model developer and compute provider halted listing plans as Chinese regulators review technology investments. Neither company confirmed the pause to Reuters."
+    },
+    {
+      "title": "STMicroelectronics agrees to buy Portuguese photonics specialist PICadvanced",
+      "date": "2026-12-03",
+      "source": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "ST says the deal adds photonic integrated circuit design, optical validation and prototyping as it expands data-center connectivity capabilities. The price was not disclosed."
+    },
+    {
+      "title": "Apollo and CPP Investments agree to acquire Capital Power for about C$14B",
+      "date": "2026-12-03",
+      "source": "https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "The proposed take-private values Capital Power at about C$14B in equity and C$21B including debt. The company cites long-term electricity demand, including from data centers; the deal has not closed."
+    },
+    {
+      "title": "Isomorph raises $3.5M to oversee employee-built enterprise apps",
+      "date": "2026-12-03",
+      "source": "https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/isomorph-raises-3-5-million-in-seed-funding-round-led-by-rtp-global/136407601",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "RTP Global led the seed round. Isomorph builds controls for internal apps that nonengineering teams create, so IT can govern what goes into production."
+    },
+    {
+      "title": "Salesforce adds marketing and revenue workflows to its ChatGPT beta",
+      "date": "2026-12-02",
+      "source": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "The enhanced Salesforce plugin adds Marketing Cloud and Revenue Cloud workflows and new Sales Cloud skills in ChatGPT. It is in beta."
+    },
     {
       "title": "Baseten confirms $3B Series G at a $30B valuation",
       "date": "2026-12-03",
@@ -1953,54 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Magnitude CLI 0.3.5 preserves reasoning history and the KV prefix cache across multi-turn tool loops. The release also fixes verification outputs on Apple M5."
-    },
-    {
-      "title": "SAP reportedly weighs cutting at least 10,000 jobs",
-      "date": "2026-11-26",
-      "source": "https://www.marketscreener.com/news/sap-says-no-decisions-made-on-job-cuts-as-ai-reshapes-landscape-ce7851d9da8cf327",
-      "category": "People",
-      "status": "Reported",
-      "summary": "Bloomberg reports that SAP is considering cuts of about 9% of its workforce, with product, engineering and sales in focus. On November 27 a SAP spokesperson told Dow Jones that no decision had been made."
-    },
-    {
-      "title": "Bank of England flags risks in AI financing",
-      "date": "2026-11-26",
-      "source": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "The Bank estimates hyperscalers’ total potential exposure at just over $4 trillion, including debt and off-balance-sheet commitments. It warns that circular financing can obscure who bears the risk."
-    },
-    {
-      "title": "Altair raises $100M for low-power connectivity chips",
-      "date": "2026-11-26",
-      "source": "https://www.calcalistech.com/ctechnews/article/m3h4xzamw",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The Israeli Sony spinout raised a Series A led by Maverick Silicon. It plans to use the money to bring a low-power modem for wearables and industrial devices into production in 2027."
-    },
-    {
-      "title": "WaterSense raises €5.75M for water-quality monitoring",
-      "date": "2026-11-26",
-      "source": "https://www.startup.eu/investments/watersense-5-75-m-pre-seed-11-2026",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The Warsaw startup plans to expand a network that combines autonomous sensors with forecasting software. b2venture and Movens Capital co-led the pre-seed."
-    },
-    {
-      "title": "Nvidia reportedly pauses AI server shipments to four Southeast Asian countries",
-      "date": "2026-11-26",
-      "source": "https://www.freemalaysiatoday.com/category/highlight/2026/11/26/nvidia-halts-chip-shipments-to-southeast-asia-ft-reports",
-      "category": "Compute",
-      "status": "Reported",
-      "summary": "The Information reported that Nvidia told partners to halt server shipments to four Southeast Asian countries. Singapore’s deputy prime minister did not confirm the report; no resumed shipments were verified."
-    },
-    {
-      "title": "Z.ai’s next flagship reportedly slips",
-      "date": "2026-11-26",
-      "source": "https://www.devdiscourse.com/article/international/4012458-exclusive-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say",
-      "category": "Models & tools",
-      "status": "Reported",
-      "summary": "Reuters says GLM-5.5 missed an internal November goal and could arrive in Q1 2027 or later. Z.ai hasn’t confirmed a launch date."
     }
   ]
 }
