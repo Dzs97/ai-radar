@@ -1,7 +1,207 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-04T04:57:50.590Z",
+  "publishedAt": "2026-12-04T16:59:57.944Z",
   "stories": [
+    {
+      "title": "Baseten confirms $3B Series G at a $30B valuation",
+      "date": "2026-12-03",
+      "source": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Baseten says Sands Capital and Altimeter led the round. The company plans to expand beyond inference into model routing, secure agent compute and training. Its announcement did not confirm the previously reported tranche structure."
+    },
+    {
+      "title": "Cloudflare brings the Varlock team and secrets tool aboard",
+      "date": "2026-12-02",
+      "source": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "Varlock helps teams use configuration and secrets without handing sensitive values to coding agents. Cloudflare did not disclose terms."
+    },
+    {
+      "title": "F5 agrees to buy AI-agent security startup Zenity for about $700M",
+      "date": "2026-12-03",
+      "source": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "F5 announced an agreement worth approximately $700M plus retention equity. It expects the deal to close in its fiscal second quarter of 2027, subject to conditions."
+    },
+    {
+      "title": "Frontier AI accord signers agree to a Dec 31 safety-audit deadline",
+      "date": "2026-12-03",
+      "source": "https://finance.yahoo.com/news/us-administration-officials-met-signers-030447814.html",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "Reuters, citing the White House, says signers agreed to set up internal safety teams and hire external auditors by year-end. The accord is voluntary, not a new law."
+    },
+    {
+      "title": "Anthropic plans an applied AI lab in India",
+      "date": "2026-12-03",
+      "source": "https://www.channelnewsasia.com/business/anthropic-launch-applied-frontier-ai-lab-india-early-2027-6602441",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Anthropic told Reuters it plans to open the lab in early 2027 and work with government, research and nonprofit partners. This is a plan, not a completed hiring round."
+    },
+    {
+      "title": "OpenAI Foundation opens applications for nonprofit AI engineering fellows",
+      "date": "2026-12-03",
+      "source": "https://openaifoundation.org/news/introducing-frontier-for-all",
+      "category": "People",
+      "status": "Opening",
+      "summary": "The Foundation will fund paid two-year fellowships. Host nonprofits employ the engineers and make the final hiring decisions."
+    },
+    {
+      "title": "Emergent adds Google Ads to its app builder",
+      "date": "2026-12-03",
+      "source": "https://emergent.sh/google-ads-ai-agent",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Ad Manager sets up and tracks campaigns from live apps. Users decide the budget and approve launch. Replit added its own Google Ads integration in November."
+    },
+    {
+      "title": "Spring and JetBrains release an experimental Java and Kotlin agent framework",
+      "date": "2026-12-03",
+      "source": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Spring AI Agent 0.8.0 adds type-safe graphs and durable workflows. It is an experimental release, with a planned merge into Spring AI 3.0."
+    },
+    {
+      "title": "AirTrunk plans about $20B in new Japanese data centers",
+      "date": "2026-12-04",
+      "source": "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The planned buildout targets roughly 900MW across Japan as part of a wider $30B road map. The facilities are not online yet."
+    },
+    {
+      "title": "Reactor is hiring a Forward Deployed Engineer in SF",
+      "date": "2026-12-04",
+      "source": "https://jobs.reactor.inc/en/postings/33925d6f-1b21-4529-ad8b-b1c364248de0",
+      "category": "People",
+      "status": "Opening",
+      "summary": "The role takes customer world models from onboarding to production on Reactor’s real-time platform. The position is listed; the posting date was not provided."
+    },
+    {
+      "title": "Manifest acquires New York immigration law firm DiRaimondo & Schroeder",
+      "date": "2026-12-02",
+      "source": "https://manifestlaw.com/press/diraimondo-schroeder-chooses-manifest",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "The founders and full team of the New York corporate immigration practice are joining Manifest. It is the first announced transaction in Manifest’s strategy to combine established legal practices with its own software."
+    },
+    {
+      "title": "Chrome announces March 2027 certificate trust change",
+      "date": "2026-12-03",
+      "source": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Google plans to stop Chrome from trusting certificate-authority keys using ECDSA P-256 on March 15, 2027. The change is not yet in effect."
+    },
+    {
+      "title": "OpenAI reportedly held acquisition talks with agent marketplace Cowboy Labs",
+      "date": "2026-12-02",
+      "source": "https://dealroom.co/news/info-b2sagm-exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs/",
+      "category": "Deals",
+      "status": "Reported",
+      "summary": "The Information reported that OpenAI discussed a possible purchase of Cowboy Labs, which operates a developer-built agent marketplace. No signed deal was reported."
+    },
+    {
+      "title": "Kioxia files a confidential draft for a US listing",
+      "date": "2026-12-04",
+      "source": "https://ssl4.eir-parts.net/doc/285A/tdnet/2926374/00.pdf",
+      "category": "Markets",
+      "status": "Announced",
+      "summary": "Kioxia said it confidentially submitted a draft Form F-1 for a potential US listing of American depositary shares. The timing, size and price were not determined."
+    },
+    {
+      "title": "King Charles and tech leaders unveil ten AI development principles",
+      "date": "2026-12-04",
+      "source": "https://apnews.com/article/king-charles-iii-royals-ai-5f2f92509d12c167bd21d9f0964b2625",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "King Charles and technology leaders unveiled ten nonbinding principles for responsible AI development. They do not create a legal requirement."
+    },
+    {
+      "title": "AIXTRON signs a deal to acquire South Korea’s ISAC Research",
+      "date": "2026-12-02",
+      "source": "https://www.aixtron.com/en/investors/news/finance-news/AIXTRON%20to%20acquire%20ALD%20company%20ISAC%20Research_n8088086",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "The German semiconductor equipment company agreed to buy South Korea’s ISAC Research. The deal remains subject to closing conditions."
+    },
+    {
+      "title": "DeepSeek and Moonshot reportedly recruit for robotics AI research",
+      "date": "2026-12-03",
+      "source": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de",
+      "category": "People",
+      "status": "Reported",
+      "summary": "The Financial Times reports that DeepSeek and Moonshot are recruiting AI researchers for work on robotics. The companies have not announced specific hires."
+    },
+    {
+      "title": "Bill Gates asks Congress to prioritize AI workforce policy",
+      "date": "2026-12-04",
+      "source": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "Gates urged lawmakers to prioritize tracking AI’s effects on work, retraining and adoption governance. His open letter proposes policy, not enacted measures."
+    },
+    {
+      "title": "Ai2 releases Molmo 3 models for 3D perception",
+      "date": "2026-12-03",
+      "source": "https://allenai.org/blog/molmo3",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Ai2 released 4B and 8B open-weight Molmo 3 models for spatial and 3D perception. The release is separate from MolmoWeb 2."
+    },
+    {
+      "title": "US lawmakers reportedly advance three China chip-export bills",
+      "date": "2026-12-03",
+      "source": "https://news.bloomberglaw.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "Bloomberg Law reports that Sen. Tim Scott supports attaching the AI Overwatch, Chip Security and MATCH bills to a defense package. They are not law."
+    },
+    {
+      "title": "Botlhale AI rolls out multilingual voice tools for customer service",
+      "date": "2026-12-03",
+      "source": "https://www.businesstechafrica.co.za/article/botlhale-ai-launches-new-tools-to-bring-african-languages-into-customer-service",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "South Africa’s Botlhale AI released Vela 4.0 voice tools for multilingual customer service, with support for 13 African languages."
+    },
+    {
+      "title": "OpenAI posts a technical sourcer role focused on applied engineering leadership",
+      "date": "2026-12-03",
+      "source": "https://openai.com/careers/technical-sourcer-applied-engineering-leadership-san-francisco/",
+      "category": "People",
+      "status": "Opening",
+      "summary": "OpenAI posted an applied-engineering leadership technical sourcer role covering San Francisco, New York and Seattle. It calls for validating AI-assisted research and assessing leadership scope beyond job titles."
+    },
+    {
+      "title": "TeraWulf reportedly seeks $5B in debt for Anthropic’s Kentucky data center",
+      "date": "2026-12-03",
+      "source": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "The Financial Times reports TeraWulf is pursuing about $5B in bond financing for a Kentucky data center leased to Anthropic. The financing is not confirmed."
+    },
+    {
+      "title": "Coinbase is accelerating its move to post-quantum security",
+      "date": "2026-12-03",
+      "source": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "CEO Brian Armstrong says Coinbase is accelerating its transition to post-quantum security. The move was not announced as a response to a breach."
+    },
+    {
+      "title": "NTU poster documents defects tests missed in one agent-built application",
+      "date": "2026-12-02",
+      "source": "https://arxiv.org/abs/2612.04234",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "An NTU research poster describes defects that escaped ordinary tests in one agent-built application. Its results are preliminary and do not compare commercial code-review tools."
+    },
     {
       "title": "OpenAI’s November revenue run rate reportedly held at $50B",
       "date": "2026-12-03",
@@ -185,14 +385,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "The Devin maker says it raised more than $3B, up from a $48B valuation in September. It reports over $1.4B in revenue run rate and a 95% increase in daily merged Devin pull requests since September."
-    },
-    {
-      "title": "Baseten reportedly raises $3B across two tranches",
-      "date": "2026-12-03",
-      "source": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "Bloomberg reports that the AI inference provider raised financing in two tranches at $26B and $30B valuations, up from $13B in June. The report says Baseten’s annualized run rate has tripled since then, but the company did not disclose a dollar figure."
     },
     {
       "title": "Berkeley’s FrontierCS 2 tests coding agents against published research code",
@@ -1809,198 +2001,6 @@
       "category": "Models & tools",
       "status": "Reported",
       "summary": "Reuters says GLM-5.5 missed an internal November goal and could arrive in Q1 2027 or later. Z.ai hasn’t confirmed a launch date."
-    },
-    {
-      "title": "Dutch government pushes back on proposed ASML export curbs",
-      "date": "2026-11-26",
-      "source": "https://nltimes.nl/2026/11/26/netherlands-draws-line-us-plan-restrict-asml-exports-china",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "The trade minister told Parliament that the Netherlands is working to remove the MATCH Act from the U.S. defense bill. The proposal could restrict ASML’s China business further; it hasn’t passed."
-    },
-    {
-      "title": "Together AI is hiring an applied AI FDE in SF",
-      "date": "2026-11-26",
-      "source": "https://job-boards.greenhouse.io/togetherai/jobs/5302781007",
-      "category": "People",
-      "status": "Opening",
-      "summary": "The early hire on its Applied AI Inference team takes customers from proof of concept to production, including model selection, evals and coding-agent integrations. This is an opening, not a hire."
-    },
-    {
-      "title": "Dubai’s XEBO.ai announces a $10.5M Series A",
-      "date": "2026-11-26",
-      "source": "https://www.prnewswire.com/news-releases/xeboai-raises-10-5-million-in-series-a-funding-from-emirates-growth-fund-302951035.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Emirates Growth Fund is the customer-feedback analytics startup’s first institutional investor. XEBO.ai says it plans to expand in the Gulf and U.S. and hire senior leaders; it hasn’t announced specific openings."
-    },
-    {
-      "title": "Hugging Face publishes a small-model multi-agent training experiment",
-      "date": "2026-11-26",
-      "source": "https://huggingface.co/blog/training-swarms",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Four instances of a shared small model solved 26 of 32 held-out tasks in an experiment with deliberately split information. Token savings were measured on training batches, not held-out runs."
-    },
-    {
-      "title": "Moonshot opens applications for a 20-person global Kimi cohort",
-      "date": "2026-11-25",
-      "source": "https://www.kimi.ai/news/voyager-program",
-      "category": "People",
-      "status": "Opening",
-      "summary": "Moonshot’s first Voyager cohort advertises full-time and internship tracks in applied AI architecture, developer relations and country launches. These are openings, not hires or verified SF roles."
-    },
-    {
-      "title": "Lute announces $20M in funding for robots that learn from touch",
-      "date": "2026-11-25",
-      "source": "https://www.lute.one/news/seed",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The $20M includes both seed and pre-seed funding. The Warsaw and Bay Area startup builds tactile foundation models for robots used in retail and logistics."
-    },
-    {
-      "title": "Synature reaches a CHF 5M first close for acoustic AI",
-      "date": "2026-11-25",
-      "source": "https://synature.ai/press",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The Swiss EPFL spinout plans to scale its field microphones and train acoustic foundation models that identify animal species and behavior from sound. Anaïs Ventures led the first close of its seed round."
-    },
-    {
-      "title": "TSMC plans December 4 groundbreaking for another Phoenix fab",
-      "date": "2026-11-25",
-      "source": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "The Associated Press says TSMC and the White House confirmed a December 4 groundbreaking at the Phoenix expansion. It is a construction milestone, not new production capacity or a decision on the separate proposed Texas fab."
-    },
-    {
-      "title": "Claude Duet’s waitlist expands beyond the U.S.",
-      "date": "2026-11-25",
-      "source": "https://claude.com/product/claude-duet",
-      "status": "Preview",
-      "category": "Models & tools",
-      "summary": "Anthropic lists India, Indonesia, Brazil and Japan alongside the U.S. for its proactive assistant. Eligible Pro, Max and Ultra subscribers can join the research-preview waitlist; this isn’t general access."
-    },
-    {
-      "title": "VS Code can keep supported agent hosts awake during active work",
-      "date": "2026-11-25",
-      "source": "https://code.visualstudio.com/updates/v1_148",
-      "status": "Preview",
-      "category": "Models & tools",
-      "summary": "VS Code 1.148 adds a preview that prevents idle sleep during active agent turns, even after the client window closes. The default applies only when the host is plugged in."
-    },
-    {
-      "title": "JetBrains previews GoLand language tools in Cursor and VS Code",
-      "date": "2026-11-25",
-      "source": "https://blog.jetbrains.com/go/2026/11/25/go-by-goland-public-preview/",
-      "status": "Preview",
-      "category": "Models & tools",
-      "summary": "The free public beta brings part of GoLand’s Go editing and debugging support into VS Code-based editors using standard language and debug protocols."
-    },
-    {
-      "title": "Cognition brings Devin Bots into one dashboard",
-      "date": "2026-11-25",
-      "source": "https://docs.devin.ai/work-with-devin/bots/all-bots",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Devin’s new Org Charts view lets teams see running sessions and spot tasks that need human attention. Canvas, list and gallery views organize the same bots."
-    },
-    {
-      "title": "Pydantic introduces Pax, a modular terminal coding agent",
-      "date": "2026-11-25",
-      "source": "https://pydantic.dev/articles/pax-harness-beta",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Pax ships in beta with swappable models and plugins, including its coding agent. Developers can also run their own Pydantic AI agent in the terminal interface."
-    },
-    {
-      "title": "S&P puts Nvidia’s AA credit rating on negative watch",
-      "date": "2026-11-25",
-      "source": "https://www.investing.com/news/stock-market-news/sp-global-places-nvidia-rating-on-creditwatch-negative-on-rising-management-and-governance-risks-5051352",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "The agency cited governance and board-oversight concerns after Jensen Huang’s reinstatement. The AA rating has not been downgraded."
-    },
-    {
-      "title": "Artificial Analysis tests language models on a simulated humanoid",
-      "date": "2026-11-25",
-      "source": "https://artificialanalysis.ai/articles/aa-robotics-sim",
-      "category": "Robotics",
-      "status": "Preview",
-      "summary": "GPT-6.2 Astra led with 71.0 points and completed 61 of 100 episodes. No tested model reliably loaded the dishwasher; none put a piece of laundry in the machine. These were simulated tasks."
-    },
-    {
-      "title": "EU proposes a sovereign tech equity fund alongside the Quantum Act",
-      "date": "2026-11-25",
-      "source": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "The European Commission proposed the Quantum Act and laid groundwork for a Sovereign Tech Equity Fund. The proposal does not establish a fixed budget or make funds available."
-    },
-    {
-      "title": "Former Claude Code engineer Thariq Shihipar joins OpenAI",
-      "date": "2026-11-25",
-      "source": "https://runtimewire.com/article/thariq-shihipar-confirms-he-joined-openai-after-leaving-anthropic",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Shihipar announced that he joined OpenAI after leaving Anthropic, where he worked on Claude Code. He hasn’t announced his new role or team."
-    },
-    {
-      "title": "Monzo cofounder Tom Blomfield reportedly leaves Anthropic",
-      "date": "2026-11-25",
-      "source": "https://tech.eu/2026/11/25/tom-blomfield-leaves-anthropic-after-less-than-six-months/",
-      "category": "People",
-      "status": "Reported",
-      "summary": "Tech.eu reports he left the compute team less than six months after joining from Y Combinator. Anthropic declined to comment; his next role isn’t confirmed."
-    },
-    {
-      "title": "OpenAI corrects GPT-6.2 usage undercount",
-      "date": "2026-11-25",
-      "source": "https://maccus.fr/en/gpt-6-2-usage-limits/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "OpenAI says most accounts had usage undercounted at launch. Compared with last week, users can hit limits 40% faster on Astra and 25% faster on Sol. No retroactive charges; OpenAI announced one extra usage reset."
-    },
-    {
-      "title": "GitHub changes who pays for Copilot code review by default",
-      "date": "2026-11-25",
-      "source": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "From December 30, reviews by licensed Business and Enterprise members default to the eligible repo-owning organization if no preference is saved. Existing choices and the separate unlicensed-user setting stay intact."
-    },
-    {
-      "title": "OpenHands lets teams sync workflows without activating them elsewhere",
-      "date": "2026-11-25",
-      "source": "https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "OpenHands v1.46.0 lets teams version workflows via Git Sync while keeping activation local. It also adds organization controls to discover and revoke shared conversations."
-    },
-    {
-      "title": "Command Code announces MOAT pricing on selected models",
-      "date": "2026-11-25",
-      "source": "https://commandcode.ai/docs/moat",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Command Code offers a personal membership at an advertised $5 per month billed annually, with discounts on selected models. It supports OpenAI- and Anthropic-compatible APIs."
-    },
-    {
-      "title": "Microsoft reports wider threat-group adoption of ARTEX",
-      "date": "2026-11-25",
-      "source": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "category": "Security",
-      "status": "Published",
-      "summary": "Microsoft reports observing additional state-linked and financially motivated actors using ARTEX, including Salt Typhoon. It recommends securing credentials and monitoring behavior."
-    },
-    {
-      "title": "OpenAI starts merging Chat and Work for a small group of users",
-      "date": "2026-11-25",
-      "source": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "TechCrunch reports that OpenAI has begun merging Chat and Work for a small group of users. OpenAI says a shared ChatGPT and Codex allowance will roll out more broadly in December for Plus, Pro and Business; Instant chat won’t count against it."
     }
   ]
 }
