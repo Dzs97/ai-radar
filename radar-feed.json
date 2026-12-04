@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-04T03:06:03.652Z",
+  "publishedAt": "2026-12-04T04:57:50.590Z",
   "stories": [
+    {
+      "title": "OpenAI’s November revenue run rate reportedly held at $50B",
+      "date": "2026-12-03",
+      "source": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-reports-ai-fears/",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "The Wall Street Journal reports that OpenAI ended November at about $50B in annualized revenue, roughly unchanged from September and below its internal outlook. This is a reported run rate, not audited annual revenue."
+    },
+    {
+      "title": "Nasdaq confirms Anthropic will join the Nasdaq-100 on Dec 21",
+      "date": "2026-12-03",
+      "source": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "category": "Markets",
+      "status": "Announced",
+      "summary": "Nasdaq said Anthropic will enter the index before market open on Dec 21 under its fast-entry rules for newly listed companies. The inclusion has not taken effect yet."
+    },
+    {
+      "title": "Codility previews two ways to handle AI in technical interviews",
+      "date": "2026-12-03",
+      "source": "https://www.codility.com/lab/product-updates/flag-outside-ai-agents-chatgpt-dec-2026-update/",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "An open preview flags likely outside AI-agent use for human review. A separate closed preview lets interviewers observe permitted Codex use during live interviews. A flag is not proof of misconduct."
+    },
+    {
+      "title": "Anthropic shifts interpretability research toward safety monitoring",
+      "date": "2026-12-03",
+      "source": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Researcher Jack Lindsey says the team will focus more on using model internals to monitor and investigate problematic behavior, rather than trying to fully explain how a model works."
+    },
+    {
+      "title": "Qwen releases open weights for Qwen4-35B-A3B",
+      "date": "2026-12-04",
+      "source": "https://huggingface.co/blog/qwen4",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The release includes a 35B-parameter model with 3B active parameters. Hugging Face’s launch post describes running it locally and lists integrations for common inference runtimes."
+    },
+    {
+      "title": "Model ML plans a Sydney office and targets 20 Australian hires",
+      "date": "2026-12-03",
+      "source": "https://modelml.com/articles/model-ml-picks-sydney-for-its-next-office-as-airtree-backs-us-1.5-billion-ai-company",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "The financial AI startup says its Sydney office will open in Q1 2027 and it aims to hire 20 people in Australia by year-end. Airtree joined its previously announced Series B; this is not a new round."
+    },
+    {
+      "title": "Tokyo’s Kasanare draws follow-on backing from Global Brain and KDDI",
+      "date": "2026-12-03",
+      "source": "https://globalbrains.com/en/posts/invested-in-kasanare-3",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Global Brain announced a follow-on investment through its funds and KDDI’s open innovation fund. Kasanare builds infrastructure that helps agents use enterprise data and apply internal decision rules. The amount was not disclosed."
+    },
     {
       "title": "GitHub Copilot review previews dependency and license scans",
       "date": "2026-12-03",
@@ -1945,62 +2001,6 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "TechCrunch reports that OpenAI has begun merging Chat and Work for a small group of users. OpenAI says a shared ChatGPT and Codex allowance will roll out more broadly in December for Plus, Pro and Business; Instant chat won’t count against it."
-    },
-    {
-      "title": "AI-focused Situational Awareness reportedly lost 65% in Q3",
-      "date": "2026-11-25",
-      "source": "https://ca.marketscreener.com/news/situational-awareness-lost-65-after-fees-in-third-quarter-wsj-reports-ce7851d8dc8bf021",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "The Wall Street Journal, citing a letter to investors, reports that Leopold Aschenbrenner’s hedge fund fell 65% after fees in Q3 but was still up 88.5% for the year through September. Those are fund returns, not a measure of the broader AI market."
-    },
-    {
-      "title": "Entire previews India-hosted AI code review with Sarvam",
-      "date": "2026-11-25",
-      "source": "https://entire.com/blog/introducing-sarvam-ai-for-a-sovereign-software-loop-in-india",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Entire already hosted Git in India. The new preview lets teams with India as their primary region run Sarvam models for code review there too, keeping code, review runs and model inference in-country, according to Entire."
-    },
-    {
-      "title": "CBS traces Nvidia’s advanced-chip sales through Chinese-owned U.S. companies",
-      "date": "2026-11-25",
-      "source": "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/",
-      "category": "Policy",
-      "status": "Reported",
-      "summary": "CBS News found at least two California buyers of advanced Nvidia chips with Chinese parent companies. It reported that some chips were sold or leased onward in Asia. The reporting does not establish that Nvidia violated export controls."
-    },
-    {
-      "title": "Zed previews per-thread settings for coding agents",
-      "date": "2026-11-25",
-      "source": "https://zed.dev/releases/preview/1.31.0",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Version 1.31.0 Preview lets users change the model, profile and thinking effort per thread without changing defaults. It also adds remote project skills and shows subagents in ACP sessions."
-    },
-    {
-      "title": "1Password discloses customer contact-data exposure; says vaults were unaffected",
-      "date": "2026-11-25",
-      "source": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "1Password says an attacker copied names and email addresses for some customers after an employee’s GitHub account was compromised. The company says vault contents and the keys that protect them were not accessed."
-    },
-    {
-      "title": "Chip curbs reportedly slow financing for Asian AI data centers",
-      "date": "2026-11-25",
-      "source": "https://ca.finance.yahoo.com/news/billions-data-center-deals-grind-160100809.html/",
-      "category": "Compute",
-      "status": "Reported",
-      "summary": "Bloomberg reports that lenders paused or slowed deals tied to Chinese tech companies, including work on a proposed $6.6B loan to Bridge Data Centres. The financing has not been reported canceled."
-    },
-    {
-      "title": "Anthropic details its Messages API migration from Python to Rust",
-      "date": "2026-11-25",
-      "source": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Anthropic says the Rust service uses about 70% less CPU per request and cuts median time to first token by about 20%. Engineers used the existing Python service and shadowed production traffic to check behavior during the Claude-assisted migration."
     }
   ]
 }
