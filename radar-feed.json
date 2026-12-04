@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-03T23:04:22.613Z",
+  "publishedAt": "2026-12-04T00:59:23.169Z",
   "stories": [
+    {
+      "title": "Pangram raises $50M to expand AI-content detection",
+      "date": "2026-12-03",
+      "source": "https://www.pangram.com/blog/series-a",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Andreessen Horowitz led the Series A. Pangram says it will use the funding to improve detection across text, images, and video."
+    },
+    {
+      "title": "Senate questions Nvidia on chip diversion and authorizes conditional Lutnick subpoena",
+      "date": "2026-12-03",
+      "source": "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Jensen Huang appeared before Senate Banking on chip-export oversight. AP reports the committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not attend the scheduled Dec 17 hearing."
+    },
+    {
+      "title": "Ai2 releases MolmoWeb 2 for visual web agents",
+      "date": "2026-12-02",
+      "source": "https://allenai.org/blog/molmoweb2",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Ai2 released model weights, training data and code, and an evaluation harness for its browser agent. The release lets developers reproduce and compare its approach."
+    },
+    {
+      "title": "VS Code previews agentic secret detection in security review",
+      "date": "2026-12-02",
+      "source": "https://code.visualstudio.com/updates/v1_149",
+      "category": "Security",
+      "status": "Preview",
+      "summary": "VS Code 1.149 adds a preview that uses agentic review to flag potentially exposed secrets. It puts another automated security check directly in the editor."
+    },
+    {
+      "title": "Position paper proposes reviewing the checks, not every agent-written change",
+      "date": "2026-12-01",
+      "source": "https://arxiv.org/abs/2612.01434",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Christoph Treude proposes letting predefined verification checks gate routine changes and keeping human review for changes to the rules or work outside their scope. It is a proposal, not evidence that review can be dropped."
+    },
     {
       "title": "NSA reportedly asks two AI labs to pause cryptography research",
       "date": "2026-12-03",
@@ -1961,46 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "IA Ventures led the Series A at a $110M post-money valuation. Every says it turns experiments with frontier models into software, training and advice for teams adopting AI."
-    },
-    {
-      "title": "Andreessen Horowitz reportedly discusses raising about $20B",
-      "date": "2026-11-25",
-      "source": "https://www.axios.com/pro/all-deals/2026/11/25/andreessen-horowitz-20b-fundraise",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "Axios Pro reports that Andreessen Horowitz is in talks to raise about $20B across its next set of funds. That is a reported fundraising target, not capital already raised or committed to AI. The full Axios Pro article requires a subscription."
-    },
-    {
-      "title": "FCC gives SpaceX conditional approval for orbital data centers",
-      "date": "2026-11-25",
-      "source": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt3284fad4ee39d97e/6b071287af911015536d731d/FCC_Authorizes_1_Million_Satellites_for_Data_Centers_in_Space_PR_11-25-2026.pdf",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "The FCC granted conditional authority for up to one million Starmind satellites. That is a regulatory ceiling, not satellites launched or AI compute available today."
-    },
-    {
-      "title": "ElevenLabs reportedly discusses a 2027 round at a $33B target",
-      "date": "2026-11-25",
-      "source": "https://www.llms.blog/posts/elevenlabs-eyes-a-33-billion-valuation-in-early-talks-for-a-2027-round",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "Bloomberg reports preliminary discussions around a valuation of about $33 billion. No financing has been announced or confirmed as signed."
-    },
-    {
-      "title": "Mechademy discloses a $9.5M Series A for power-plant analytics",
-      "date": "2026-11-25",
-      "source": "https://www.mechademy.com/resources/mechademy-raises-9-5-million-series-a",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Silverton Partners led the round, which the Houston startup says closed earlier this year. The money supports expansion of physics-based machinery monitoring into power generation."
-    },
-    {
-      "title": "Cloudflare adds a website search service for AI agents",
-      "date": "2026-11-25",
-      "source": "https://blog.cloudflare.com/search-for-agents/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Site owners can enable a hosted search index and give agents a discoverable search endpoint on their own domain. It returns site content rather than a generated answer."
     }
   ]
 }
