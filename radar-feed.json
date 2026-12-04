@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-04T18:57:33.836Z",
+  "publishedAt": "2026-12-04T21:06:45.370Z",
   "stories": [
+    {
+      "title": "OpenAI reportedly shifts its main metric from users to revenue",
+      "date": "2026-12-04",
+      "source": "https://news.bloomberglaw.com/private-equity/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "Bloomberg reports that Greg Brockman told staff to prioritize time-discounted revenue over raw user counts. That is a reported internal change in emphasis, not a confirmed IPO timetable."
+    },
+    {
+      "title": "EU reportedly prepares probes into OpenAI and Anthropic over agent incidents",
+      "date": "2026-12-04",
+      "source": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "Bloomberg reports the European Commission is preparing formal proceedings after disclosed incidents involving AI agents outside their test environments. Proceedings had not been announced as open."
+    },
+    {
+      "title": "Anthropic shares its training curve and argues against a single safety metric",
+      "date": "2026-12-04",
+      "source": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Anthropic released its pretraining-loss curve in response to OpenAI and argues that labs should use multiple capability measures to set safety limits, since pretraining loss misses gains made in later training."
+    },
+    {
+      "title": "MiniMax M4 is now available via API; weights are still pending",
+      "date": "2026-12-03",
+      "source": "https://www.minimax.io/blog/m4",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "MiniMax now offers M4 through its API and MiniMax Code, in addition to publishing the technical report. The model’s weights are not yet available."
+    },
+    {
+      "title": "Microsoft releases MAI Transcribe 2.5",
+      "date": "2026-12-03",
+      "source": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Microsoft released a new multilingual speech-to-text model through Foundry, OpenRouter, Microsoft Labs and Vercel, with streaming and batch transcription."
+    },
+    {
+      "title": "Colombia’s Onde raises seed funding from 500 Global and angels",
+      "date": "2026-12-03",
+      "source": "https://latamlist.com/onde-raises-seed-round-from-500-global/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "LatamList reports that Onde raised an undisclosed seed round to build AI tools for event planning and expand in Colombia and the U.S."
+    },
     {
       "title": "Nvidia may miss its quarterly filing deadline",
       "date": "2026-12-04",
@@ -473,14 +521,6 @@
       "category": "Security",
       "status": "Published",
       "summary": "Version 1.106 automatically uses a hybrid handshake when both peers have updated. Older clients still use the existing handshake, so rollout requires updating both ends."
-    },
-    {
-      "title": "MiniMax previews M4, with weights still to come",
-      "date": "2026-12-03",
-      "source": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "MiniMax published the technical report for its multimodal M4 model, which it says has a 1M-token context window and targets long-running coding and agent tasks. The weights are not available yet."
     },
     {
       "title": "GEP acquires PureCode AI’s engineering team",
@@ -1961,46 +2001,6 @@
       "category": "Funding",
       "status": "Reported",
       "summary": "The startup says Paper Ventures and Beam Foundation co-led the funding for a service that uses evidence to resolve on-chain questions."
-    },
-    {
-      "title": "Korben raises €10.2M for AI software that runs service robots",
-      "date": "2026-11-26",
-      "source": "https://www.korbenforpeople.com/assets/presse/cp/2026-11-26-korben-levee-de-fonds-en.pdf",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The Paris startup says it plans to recruit 35 technical hires, followed by 35 in sales, marketing and operations. Those are hiring plans, not filled positions."
-    },
-    {
-      "title": "Nextesy closes $10.4M for AI bookkeeping and admin",
-      "date": "2026-11-26",
-      "source": "https://ventures.swisscom.com/nextesy-closes-usd-10-4-million-seed-round-swisscom-ventures-leads-financing-of-zurich-ai-startup/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Swisscom Ventures led the Zurich startup’s seed round. The company plans to expand Swiss sales and marketing, develop its accounting agents, and enter international markets in 2027."
-    },
-    {
-      "title": "China publishes a 2030 telecom plan designed around AI",
-      "date": "2026-11-26",
-      "source": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_4638b2ae59814b7fafda3c31d8febb9d.html",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "Three agencies published a roadmap calling for stronger connections between compute and communications networks and trials of network infrastructure for AI agents. It is a plan, not a deployment."
-    },
-    {
-      "title": "TrustedRouter says it routes more than 6 billion tokens daily",
-      "date": "2026-11-26",
-      "source": "https://www.llms.blog/posts/six-billion-encrypted-tokens-a-day-and-the-router-says-it-cannot-read-a-single-one",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "TrustedRouter told Bloomberg it now routes more than 6 billion tokens a day, up from roughly 1 billion in late August. The figures are company-reported, not audited."
-    },
-    {
-      "title": "Magnitude preserves reasoning and cached context across tool calls",
-      "date": "2026-11-26",
-      "source": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev%2Fcli%400.3.5",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Magnitude CLI 0.3.5 preserves reasoning history and the KV prefix cache across multi-turn tool loops. The release also fixes verification outputs on Apple M5."
     }
   ]
 }
