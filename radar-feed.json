@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-04T21:06:45.370Z",
+  "publishedAt": "2026-12-04T23:06:05.749Z",
   "stories": [
+    {
+      "title": "Nvidia confirms quarterly filing delay and discloses control weaknesses",
+      "date": "2026-12-04",
+      "source": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Nvidia’s late-filing notice disclosed material weaknesses in financial-reporting controls. The company says those weaknesses did not cause a misstatement in its previously issued historical financial statements and intends to file within the extension period."
+    },
+    {
+      "title": "Yellow.ai and Bluerock file for their proposed SPAC merger",
+      "date": "2026-12-04",
+      "source": "https://www.stocktitan.net/news/BLRK/yellow-ai-and-bluerock-acquisition-corp-advance-proposed-business-rjby7y4hmsdf.html",
+      "category": "Deals",
+      "status": "Proposed",
+      "summary": "The enterprise AI-agent company and its SPAC partner announced their Form S-4 filing. They target a Q1 2027 close, subject to an effective registration statement, shareholder approvals and other conditions."
+    },
+    {
+      "title": "Dutch government presses Congress to drop proposed ASML export curbs",
+      "date": "2026-12-04",
+      "source": "https://www.rijksoverheid.nl/documenten/videos/2026/12/04/inleidend-statement-persconferentie-na-ministerraad-4-december-2026",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Prime Minister Rob Jetten said the government would write to U.S. Congress about the MATCH Act. Bloomberg reports the Netherlands rejected a revised proposal that would let ASML service tools already in China under a U.S. license. The measure has not passed."
+    },
     {
       "title": "OpenAI reportedly shifts its main metric from users to revenue",
       "date": "2026-12-04",
@@ -49,14 +73,6 @@
       "category": "Funding",
       "status": "Reported",
       "summary": "LatamList reports that Onde raised an undisclosed seed round to build AI tools for event planning and expand in Colombia and the U.S."
-    },
-    {
-      "title": "Nvidia may miss its quarterly filing deadline",
-      "date": "2026-12-04",
-      "source": "https://finance.yahoo.com/markets/stocks/articles/nvidia-likely-delay-quarterly-filing-162154827.html",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "Semafor reports that Nvidia is likely to miss its Dec 4 deadline for filing its quarterly 10-Q. Nvidia had not confirmed a delay as of this check."
     },
     {
       "title": "StepFun and Infinigence reportedly pause Hong Kong IPO plans",
@@ -1985,22 +2001,6 @@
       "category": "Funding",
       "status": "Reported",
       "summary": "Chinese trade press reports a round worth hundreds of millions of yuan, without a precise figure. The Ningbo company is expanding physical testing and multimodal data collection."
-    },
-    {
-      "title": "Fitch expects chip curbs to slow Asia-Pacific data-center investment",
-      "date": "2026-11-26",
-      "source": "https://www.investing.com/news/stock-market-news/us-chip-curbs-will-slow-asia-datacenter-investment-fitch-says-5052417",
-      "category": "Compute",
-      "status": "Reported",
-      "summary": "Fitch forecasts greater pressure on cloud providers reliant on Chinese customers and advanced U.S. chips. This is a credit outlook, not a new restriction or announced project cancellation."
-    },
-    {
-      "title": "Cournot reports $5M in strategic funding for an AI-native oracle",
-      "date": "2026-11-26",
-      "source": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "The startup says Paper Ventures and Beam Foundation co-led the funding for a service that uses evidence to resolve on-chain questions."
     }
   ]
 }
