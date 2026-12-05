@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-04T23:06:05.749Z",
+  "publishedAt": "2026-12-05T00:59:55.897Z",
   "stories": [
+    {
+      "title": "House committees release Jensen Huang’s interview transcript",
+      "date": "2026-12-04",
+      "source": "https://www.cbsnews.com/news/jensen-huang-nvidia-house-interview-transcript-read/",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Two House committees released the transcript of their Dec. 1 interview with Nvidia’s CEO on Dec. 4. Their chairs called for export-control legislation by year-end; the transcript release did not change the rules."
+    },
+    {
+      "title": "TSMC breaks ground on its fifth Arizona fab",
+      "date": "2026-12-04",
+      "source": "https://pr.tsmc.com/english/news/3358",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "TSMC broke ground in Phoenix on Dec. 4 and dedicated its expanded South Campus. Reuters reported that CEO C.C. Wei announced another $100B of planned U.S. investment at the ceremony; TSMC’s written release does not give that figure."
+    },
+    {
+      "title": "Samsung reportedly in advanced talks to buy Modexus for about $15B",
+      "date": "2026-12-04",
+      "source": "https://www.investing.com/news/stock-market-news/modexus-shares-surge-on-rumored-15b-takeover-by-samsung-5068057",
+      "category": "Deals",
+      "status": "Reported",
+      "summary": "Bloomberg reports that Samsung is in advanced talks to buy the U.S. data-center cooling supplier formerly known as Modine. Neither company has announced a signed deal."
+    },
+    {
+      "title": "U.S. employers cited AI in 20,992 announced November job cuts",
+      "date": "2026-12-03",
+      "source": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Challenger counted 75,321 announced U.S. job cuts in November; employers cited AI in 28% of them. These are announced plans and stated reasons, not a count of jobs already lost or independently verified AI causation."
+    },
+    {
+      "title": "LangSmith Engine adds goals tied to real agent outcomes",
+      "date": "2026-12-03",
+      "source": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "LangChain lets teams set a production goal, such as whether generated content actually gets used, and have Engine look through agent traces for changes to improve that outcome."
+    },
     {
       "title": "Nvidia confirms quarterly filing delay and discloses control weaknesses",
       "date": "2026-12-04",
@@ -1961,46 +2001,6 @@
       "category": "Compute",
       "status": "Reported",
       "summary": "Nikkei reports that Japan’s largest power generator is talking to Anthropic, Meta and other U.S. tech companies about building data centers beside its power plants. No customer deal was announced."
-    },
-    {
-      "title": "Qwen Code adds a Harness-based CLI and drops built-in loop detection",
-      "date": "2026-11-26",
-      "source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Qwen Code 0.28.7 makes the CLI available on its Harness runtime with usage statistics off by default. The release removes automatic model-loop detection and tool-call count caps but still describes rejections of repeated calls."
-    },
-    {
-      "title": "OpenCode 2.4.2 makes web approvals site-specific",
-      "date": "2026-11-26",
-      "source": "https://github.com/anomalyco/opencode/releases/tag/v2.4.2",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "New persistent web-fetch approvals apply only to the approved site. A failed automation run no longer prevents the next scheduled one from running."
-    },
-    {
-      "title": "Audun raises $3M pre-seed for AI-assisted debt collection",
-      "date": "2026-11-26",
-      "source": "https://www.shifter.no/nyheter/audun-henter-30-millioner-til-ai-drevet-inkasso/484106",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Alliance VC and YC are among investors backing the Oslo startup, which is building software to handle routine debt collection cases."
-    },
-    {
-      "title": "Moonshot opens Kimi for Science research support program",
-      "date": "2026-11-26",
-      "source": "https://www.kimi.ai/news/kimi-for-science-program",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Selected research teams can receive model-usage credits and technical support, not cash funding. The first application deadline is December 8."
-    },
-    {
-      "title": "BodenAI reportedly raises a Series B for robotics data and testing",
-      "date": "2026-11-26",
-      "source": "https://www.chinaventure.com.cn/news/114-20261126-394213.html",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "Chinese trade press reports a round worth hundreds of millions of yuan, without a precise figure. The Ningbo company is expanding physical testing and multimodal data collection."
     }
   ]
 }
