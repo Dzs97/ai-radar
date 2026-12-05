@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-05T03:03:43.683Z",
+  "publishedAt": "2026-12-05T04:59:24.960Z",
   "stories": [
+    {
+      "title": "OpenAI posts a claimed disproof of the smooth 4D Poincaré conjecture",
+      "date": "2026-12-04",
+      "source": "https://github.com/openai/math/blob/main/lean/docs/381.md",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "OpenAI published six manuscripts and a Lean formalization that it says establish a counterexample to the smooth four-dimensional Poincaré conjecture. The formalized argument differs from the papers; the result has not been independently verified."
+    },
+    {
+      "title": "SK hynix’s Solidigm drops planned $45B New York NAND project",
+      "date": "2026-12-04",
+      "source": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "New York’s governor’s office confirmed to Reuters that Solidigm won’t proceed. Reuters put the proposed NAND flash project at about $45 billion; it was not an existing factory or a build already underway."
+    },
     {
       "title": "Grok Build adds post-quantum checks to code review",
       "date": "2026-12-04",
@@ -153,6 +169,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The release includes a 35B-parameter model with 3B active parameters. Hugging Face’s launch post describes running it locally and lists integrations for common inference runtimes."
+    },
+    {
+      "title": "Dutch AI search startup InSpace raises €7.5M",
+      "date": "2026-12-03",
+      "source": "https://www.globenewswire.com/news-release/2026/12/03/3414489/0/en/tech-company-inspace-raises-7-5-million-in-growth-capital.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "ALLSAFE Group and Rabobank led the growth round. InSpace says it will use the money to expand internationally and improve Nova, which helps small businesses appear in search results and AI-generated answers."
     },
     {
       "title": "U.S. employers cited AI in 20,992 announced November job cuts",
@@ -1977,30 +2001,6 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "Railtown announced a way to evaluate candidate models using historical agent runs rather than only generic benchmarks. Broad availability was not established."
-    },
-    {
-      "title": "Bloomberg finds Nvidia Blackwell hardware at a Shanghai data center",
-      "date": "2026-11-27",
-      "source": "https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html",
-      "category": "Compute",
-      "status": "Reported",
-      "summary": "Bloomberg reviewed filings showing restricted Nvidia hardware at a Shanghai site it linked to Megaspeed. Gigabyte said the original shipment was a licensed sample; this does not establish how the hardware later reached Shanghai or whether any later transfer was authorized."
-    },
-    {
-      "title": "SciML uses agents to review changes but keeps people in charge of high-risk merges",
-      "date": "2026-11-27",
-      "source": "https://discourse.julialang.org/t/the-sciml-factory-a-new-approach-to-agentic-open-source-maintenance/143251",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Maintainer Chris Rackauckas describes how SciML delegates lower-risk pull requests to agents while requiring a human decision on higher-risk changes. This is one project’s workflow, not a benchmark."
-    },
-    {
-      "title": "Meituan says its AI workbench has served more than 2M merchants",
-      "date": "2026-11-27",
-      "source": "https://eu.36kr.com/en/p/4087776169711234",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "Meituan disclosed the cumulative merchant count alongside its third-quarter results. It did not report how many merchants actively use the tools or how much revenue they generate."
     }
   ]
 }
