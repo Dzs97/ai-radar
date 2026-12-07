@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-07T21:00:18.423Z",
+  "publishedAt": "2026-12-07T23:00:00Z",
   "stories": [
+    {
+      "title": "House committees release Nvidia counsel’s full testimony",
+      "date": "2026-12-07",
+      "source": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "The Dec. 2 transcript is now public. Tim Teter said he told Jensen Huang immediately after putting Megaspeed on Nvidia’s no-sell list in October 2025. The release is new evidence, not a change to export rules."
+    },
+    {
+      "title": "General Inference raises A$7.6M to run AI on existing computers",
+      "date": "2026-12-07",
+      "source": "https://generalinference.xyz/news/seed-round/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Blackbird led the US$5M seed round for the Sydney startup. Its software pools compute across machines businesses already own. The company says it is hiring AI researchers and systems and product engineers in Australia."
+    },
     {
       "title": "Cohere releases two open-weight transcription models",
       "date": "2026-12-07",
@@ -1985,22 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Planet First Partners led the Series D, with participation from Nvidia, AMD Ventures and Rigetti. The funding targets real-time quantum error correction, not a new AI model."
-    },
-    {
-      "title": "SK Telecom sets Dec 1 standalone 5G launch and plans industrial AI trials",
-      "date": "2026-11-30",
-      "source": "https://en.fnnews.com/news/202611300834269483",
-      "category": "Robotics",
-      "status": "Announced",
-      "summary": "SK Telecom says standalone 5G service starts December 1. It separately plans industrial tests with Omron logistics robots and at an SK hynix fab; these are not completed trials."
-    },
-    {
-      "title": "Google Search reportedly plans a shift toward a personal AI agent",
-      "date": "2026-11-30",
-      "source": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
-      "category": "Models & tools",
-      "status": "Reported",
-      "summary": "Business Insider reviewed an internal roadmap describing proactive, personalized Search features for 2027 and beyond, including taking actions for users. Google declined to comment; no launch date was announced."
     }
   ]
 }
