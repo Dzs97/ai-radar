@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-07T17:10:57.276Z",
+  "publishedAt": "2026-12-07T19:04:22.353Z",
   "stories": [
+    {
+      "title": "OpenAI, Notion, Microsoft and Nvidia back portable agent context",
+      "date": "2026-12-07",
+      "source": "https://interoperable-context.org/letter",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The four companies pledged to adopt or extend common ways to share agent skills, instructions, documents and knowledge across tools. It’s a standards commitment, not a universal transfer feature for chats or memory."
+    },
+    {
+      "title": "Viktor raises $100M at a $2B valuation",
+      "date": "2026-12-07",
+      "source": "https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "DST Global led the Series B. The Warsaw startup also launched Viktor Jobs, which lets teams delegate multi-step work, and says it plans to hire across engineering, product and go-to-market."
+    },
+    {
+      "title": "California bill would embed auditors at major AI labs",
+      "date": "2026-12-07",
+      "source": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "The Wall Street Journal reports that Rebecca Bauer-Kahan introduced the ASSURE Act. It would assign auditors to the largest AI developers and let the state suspend certain model training, use or releases in an emergency. It is not law."
+    },
+    {
+      "title": "Kora Security launches with $20M for forward-deployed AI",
+      "date": "2026-12-07",
+      "source": "https://fortune.com/press-releases/kora-security-launches-20-million-seed-funding-applied-ai-partner-2026-12-07/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Team8 and Striker led the Tel Aviv startup’s seed. Kora puts forward-deployed engineers inside customer security teams to build, evaluate and maintain custom agents."
+    },
+    {
+      "title": "JPMorgan reportedly explores Chase card payments for AI agents",
+      "date": "2026-12-07",
+      "source": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "The Information reports that the bank is discussing direct integrations so AI agents could use customers’ Chase cards on their behalf. The talks are not a launched product or confirmed deal."
+    },
     {
       "title": "Tesla and SpaceX end merger talks",
       "date": "2026-12-07",
@@ -97,6 +137,14 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Reuters reports the round valued Blue Origin at about $140B, with participation from OpenAI, NVIDIA and Amazon. Orbital data centers remain proposed."
+    },
+    {
+      "title": "Michał Bortkiewicz joins Core Automation in San Francisco",
+      "date": "2026-12-06",
+      "source": "https://x.com/m_bortkiewicz/status/2129704251811324099",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Bortkiewicz says he moved to San Francisco to join Core Automation and will continue work on continual learning and reinforcement learning. His public announcement was Dec 6; he did not give an exact start date."
     },
     {
       "title": "Serval’s founding deployed engineer explains the role",
@@ -737,6 +785,14 @@
       "category": "Policy",
       "status": "Reported",
       "summary": "The Wall Street Journal reports that the Commission found Meta’s risk assessments and safeguards against scam ads on Facebook and Instagram potentially inadequate. This is not a final finding or fine."
+    },
+    {
+      "title": "AWS Ops Agent makes pull-request risk analysis generally available",
+      "date": "2026-12-02",
+      "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "AWS can now review GitHub and GitLab changes for risks using cloud topology, dependencies, and access policies. It can verify findings by running tests and post a required check before merge."
     },
     {
       "title": "Salesforce adds marketing and revenue workflows to its ChatGPT beta",
@@ -1945,62 +2001,6 @@
       "category": "Security",
       "status": "Announced",
       "summary": "Twenty-one cryptographers formed an independent group for responsible disclosure and review. Its forthcoming statement was unpublished; no practical cryptographic break was verified."
-    },
-    {
-      "title": "Yingwei Innovation reportedly closes Series C above RMB 1 billion",
-      "date": "2026-11-29",
-      "source": "https://eu.36kr.com/zh/p/4090559552748169",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "36Kr reported the Chinese AI chip company raised over RMB 1 billion in a Series C led by Chengtong Deep Reform. The exact amount and any hiring plan were not disclosed."
-    },
-    {
-      "title": "Qwen Code adds opt-in hosted work polling and stronger PR checks",
-      "date": "2026-11-29",
-      "source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Qwen Code added opt-in work polling and improved how pull-request verification follows revisions. Hosted polling is not enabled by default."
-    },
-    {
-      "title": "AMD GAIA 0.27.0 adds a native agent runtime and encrypted vault",
-      "date": "2026-11-29",
-      "source": "https://github.com/amd/gaia/releases/tag/v0.27.0",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "AMD added an optional native runtime and encrypted vault; standalone email was removed, and previously scheduled mail will not send."
-    },
-    {
-      "title": "Simon Willison discusses what engineers need to verify when agents write code",
-      "date": "2026-11-29",
-      "source": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Willison’s podcast interview discusses how engineers test, verify and discard agent output. It is a practitioner’s account, not a hiring market or performance study."
-    },
-    {
-      "title": "Rocket.new tells users it will shut down December 31",
-      "date": "2026-11-28",
-      "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "The Indian AI app-building startup says hosted projects will go offline at year-end. New build credits end December 6; users should export and migrate before shutdown."
-    },
-    {
-      "title": "GS Group breaks ground on 1.2 GW first phase of Donghae AI campus",
-      "date": "2026-11-28",
-      "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148976705",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Construction began on the first 1.2 GW phase of the Donghae AI campus. The longer-term 2.4 GW plan is not operational capacity."
-    },
-    {
-      "title": "Google confirms construction pause at Farciennes data center",
-      "date": "2026-11-28",
-      "source": "https://www.afp.com/en/google-halts-construction-belgian-data-centre-authorities-order",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Google confirmed that Belgian authorities stopped work at its Farciennes data-center construction site amid a permitting dispute. The project was not announced canceled."
     }
   ]
 }
