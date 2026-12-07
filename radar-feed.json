@@ -1,7 +1,143 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-05T04:59:24.960Z",
+  "publishedAt": "2026-12-07T17:10:57.276Z",
   "stories": [
+    {
+      "title": "Tesla and SpaceX end merger talks",
+      "date": "2026-12-07",
+      "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Both companies say their special committees couldn’t agree on terms, including valuation, and ended negotiations. There was no signed merger to unwind."
+    },
+    {
+      "title": "CoreWeave prices $3B equity deal with Jane Street",
+      "date": "2026-12-07",
+      "source": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-the-Pricing-of-a-3-0-Billion-Equity-Offering/default.aspx",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The shares-and-warrants offering is expected to close Dec 9. It sits inside a financing package CoreWeave puts at more than $9.5B, including separately priced debt, equity already sold, and expected customer prepayments. That total isn’t cash already received."
+    },
+    {
+      "title": "DatologyAI raises $100M at a $1B valuation",
+      "date": "2026-12-07",
+      "source": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Bain Capital Ventures and NEA co-led. DatologyAI sells tools for curating training data inside a customer’s cloud and says it’ll expand research, engineering and go-to-market. Its careers page lists San Mateo infrastructure and forward-deployed roles."
+    },
+    {
+      "title": "Hoid raises $7.8M for AI inference optimization",
+      "date": "2026-12-07",
+      "source": "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The SF and Belgrade startup uses AI to propose compiler changes, then checks correctness and benchmarks the result. Its founders bring Databricks and Tenstorrent experience."
+    },
+    {
+      "title": "Cursor adds multiplayer agents in Slack",
+      "date": "2026-12-07",
+      "source": "https://cursor.com/changelog/multiplayer-slack",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Teams can collaborate on the same cloud agent from Slack while retaining individual attribution. This makes the shared thread a place to steer the work, not just request it."
+    },
+    {
+      "title": "Higgsfield reportedly nears a $15B valuation",
+      "date": "2026-12-07",
+      "source": "https://runtimewire.com/article/higgsfield-nears-15-billion-valuation-series-b-extension",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Bloomberg reports a Series B extension under discussion that would take the full round above $1.5B. That figure refers to the whole round, not the new tranche. No close has been confirmed."
+    },
+    {
+      "title": "Koç signs deal for 75% of cooling supplier Güntner",
+      "date": "2026-12-07",
+      "source": "https://kap.org.tr/en/Bildirim/1707069",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "Koç disclosed a signed transaction valuing total equity at €1.685B. Closing is expected in the first half of 2027, subject to approvals."
+    },
+    {
+      "title": "QIZ Security raises $19M Series A",
+      "date": "2026-12-07",
+      "source": "https://finance.yahoo.com/technology/ai/articles/qiz-security-raises-series-led-130000026.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company says the round brings total funding to $36M for enterprise cryptography migration software."
+    },
+    {
+      "title": "WPP forecasts $22.9B in generative search ads for 2027",
+      "date": "2026-12-07",
+      "source": "https://www.wppmedia.com/hi/news/report-this-year-next-year-end-of-year-2026",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "WPP Media forecasts spending up from $9.8B in 2026. This is a projection, not reported revenue."
+    },
+    {
+      "title": "DatologyAI lists infrastructure and forward-deployed roles in San Mateo",
+      "date": "2026-12-07",
+      "source": "https://www.datologyai.com/careers",
+      "category": "People",
+      "status": "Opening",
+      "summary": "The public careers page includes San Mateo cloud and data infrastructure roles and a post-sales Forward Deployed AI Engineer. These are openings, not hires."
+    },
+    {
+      "title": "Adobe researcher Zhoutong Zhang reportedly joining Tencent Hunyuan",
+      "date": "2026-12-07",
+      "source": "https://www.leiphone.com/category/ai/5SwhwqeMS1Ateu51.html",
+      "category": "People",
+      "status": "Reported",
+      "summary": "Leiphone reports the Adobe researcher is moving to Tencent’s Hunyuan team. Tencent has not confirmed a title or start date."
+    },
+    {
+      "title": "Blue Origin says it raised more than $10B in first outside funding",
+      "date": "2026-12-07",
+      "source": "https://new.streetinsider.com/Reuters/Blue%2BOrigin%2Bsays%2Bfirst%2Boutside%2Bfundraising%2Btops%2B%2410%2Bbillion%2Bat%2B%24140%2Bbillion%2Bvaluation/27441583.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Reuters reports the round valued Blue Origin at about $140B, with participation from OpenAI, NVIDIA and Amazon. Orbital data centers remain proposed."
+    },
+    {
+      "title": "Serval’s founding deployed engineer explains the role",
+      "date": "2026-12-06",
+      "source": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "category": "People",
+      "status": "Published",
+      "summary": "Jack Gaul describes pairing customer calls with shipping real product changes. His useful hiring distinction: test whether someone can engineer, make product calls, and work directly with customers, not whether they already have an FDE title."
+    },
+    {
+      "title": "Anything sets Dec 11 editor shutdown",
+      "date": "2026-12-06",
+      "source": "https://www.anything.com/docs/closure",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The AI app builder says its editor ends Dec 11, hosting ends Jan 4, and export is available until March 4."
+    },
+    {
+      "title": "OpenAI, Anthropic and NIST clarify the cryptography findings",
+      "date": "2026-12-05",
+      "source": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "category": "Security",
+      "status": "Published",
+      "summary": "The labs describe separate advances. NIST says its post-quantum standards are unaffected, and the labs say they’ll move critical systems first as they migrate. The findings don’t establish a general break of deployed cryptography."
+    },
+    {
+      "title": "Ethan Weber moves from Meta to Core Automation",
+      "date": "2026-12-05",
+      "source": "https://x.com/ethanjohnweber/status/2129426649460638048",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Weber says he joined Core Automation in November and is working on multimodal models as a member of technical staff. His prior role was at Meta Superintelligence Labs."
+    },
+    {
+      "title": "Skydive sets Jan 4 cloud-agent shutdown",
+      "date": "2026-12-04",
+      "source": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Skydive says it will end its cloud-agent service Jan 4, with exports available until March 5."
+    },
     {
       "title": "OpenAI posts a claimed disproof of the smooth 4D Poincaré conjecture",
       "date": "2026-12-04",
@@ -1787,14 +1923,6 @@
       "summary": "Business Insider reviewed an internal roadmap describing proactive, personalized Search features for 2027 and beyond, including taking actions for users. Google declined to comment; no launch date was announced."
     },
     {
-      "title": "SpaceX and Tesla are reportedly negotiating merger terms",
-      "date": "2026-11-29",
-      "source": "https://www.livemint.com/global/spacex-and-tesla-close-in-on-merger-to-consolidate-musk-s-empire/amp-11796001665658.html",
-      "category": "Deals",
-      "status": "Reported",
-      "summary": "The Wall Street Journal says the companies are discussing an all-stock deal and still working out the share exchange ratio. The talks aren’t a signed agreement, and the reported timing could slip."
-    },
-    {
       "title": "Microchip plans to separate data-center unit as PMC Solutions",
       "date": "2026-11-29",
       "source": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
@@ -1873,134 +2001,6 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "Google confirmed that Belgian authorities stopped work at its Farciennes data-center construction site amid a permitting dispute. The project was not announced canceled."
-    },
-    {
-      "title": "Taiwan nuclear-policy referendum passes the voting threshold",
-      "date": "2026-11-28",
-      "source": "https://vote.cec.gov.tw/2026-ref/en/F1/00000000000000000.html",
-      "category": "Policy",
-      "status": "Completed",
-      "summary": "The official tally showed 7.43 million votes in favor, or 37.17% of eligible voters. The result is not a reactor restart authorization."
-    },
-    {
-      "title": "South Pacific commits conditional US$28 million to Arvica Cloud",
-      "date": "2026-11-28",
-      "source": "https://spenergytec.online/news/arvica-strategic-investment",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The investor announced a conditional $28 million commitment to Arvica. The 2.2 MW Australia colocation project is still in planning, not operating."
-    },
-    {
-      "title": "Samsung reportedly plans first humanoid prototype showcase at CES",
-      "date": "2026-11-28",
-      "source": "https://www.streetinsider.com/Reuters/Samsung%2BElectronics%2Bgears%2Bup%2Bfor%2Bdebut%2Bof%2Bits%2Bfirst%2Bhumanoid%2Brobot/27409632.html",
-      "category": "Robotics",
-      "status": "Reported",
-      "summary": "Reuters reports Samsung plans to show a humanoid prototype at CES in January. This is not a commercial launch or hiring announcement."
-    },
-    {
-      "title": "Sakana AI’s CEO details Sawara plans for Japanese industry",
-      "date": "2026-11-28",
-      "source": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Sakana’s CEO described a smaller model aimed at on-premises industrial and government use in Japan, with an early 2027 target. The model has not launched."
-    },
-    {
-      "title": "LangChain Deep Agents Code binds MCP approvals to resolved launch values",
-      "date": "2026-11-28",
-      "source": "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code==0.2.16",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "LangChain’s coding agent now binds MCP launch approvals to resolved values rather than the template. That is an approval control, not a sandbox guarantee."
-    },
-    {
-      "title": "Fleetlayer publicly demos cross-machine coding agent coordination",
-      "date": "2026-11-28",
-      "source": "https://news.ycombinator.com/item?id=50675831",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "The maker demos a self-hosted controller for coding agents on multiple machines, with shared logs and approvals. The source license converts after two years."
-    },
-    {
-      "title": "Ramgod demos running larger-than-RAM MoE models on an 8 GB Mac",
-      "date": "2026-11-28",
-      "source": "https://github.com/Ri4dH/ramgod",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "The project streams mixture-of-experts model weights from SSD. Its maintainer reports improvement over their baseline on an 8 GB M1; results are not an independent benchmark."
-    },
-    {
-      "title": "Queensland pauses decision on Anthropic-backed data center",
-      "date": "2026-11-27",
-      "source": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Queensland directed the local council to defer a decision for 60 business days on the proposed Western Downs campus, where Anthropic is the anchor tenant. The state can still take over the review; the application has not been rejected."
-    },
-    {
-      "title": "OpenAI files counterclaims against Apple",
-      "date": "2026-11-27",
-      "source": "https://au.investing.com/news/stock-market-news/openai-countersues-apple-for-stealing-trade-secrets-ft-reports-4799208",
-      "category": "Deals",
-      "status": "Reported",
-      "summary": "OpenAI alleges that Apple took trade secrets and pressured hardware suppliers not to work with it, in response to Apple’s earlier suit. Apple disputes the allegations. There’s no ruling on the counterclaims."
-    },
-    {
-      "title": "Annie Ma joins OpenAI from HeyGen",
-      "date": "2026-11-27",
-      "source": "https://www.anniema.co/aboutme",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Ma says she joined OpenAI as a member of technical staff focused on turning model capabilities into user-facing products. She previously built AI video tools at HeyGen."
-    },
-    {
-      "title": "Dillon Mulroy moves from Cloudflare to Anthropic platform engineering",
-      "date": "2026-11-27",
-      "source": "https://github.com/dmmulroy",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Mulroy announced that he was joining Anthropic’s platform organization after leaving Cloudflare."
-    },
-    {
-      "title": "Kimi developer relations lead Tang Feihu says he plans to leave",
-      "date": "2026-11-27",
-      "source": "https://k.sina.com.cn/article_1887344341_707e96d502001yj4l.html",
-      "category": "People",
-      "status": "Reported",
-      "summary": "The Kimi developer relations lead announced plans to depart and hand off his work. No effective date or next employer was confirmed."
-    },
-    {
-      "title": "Jyn Spring says they plan to leave Google DeepMind December 31",
-      "date": "2026-11-27",
-      "source": "https://www.teapaw.org/thevxst/status/2126295128532771021",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Spring said they plan to leave Google DeepMind on December 31. No next role or completed departure was announced."
-    },
-    {
-      "title": "36Kr reports new financing for Chinese robotics startup Zerith",
-      "date": "2026-11-27",
-      "source": "https://eu.36kr.com/zh/newsflashes/4087367086373509",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "36Kr reported financing in the hundreds of millions of yuan for China’s Zerith. No exact amount or round stage was confirmed."
-    },
-    {
-      "title": "OpenCode posts early Rust desktop builds for Rune",
-      "date": "2026-11-27",
-      "source": "https://github.com/anomalyco/opencode-rune",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "OpenCode published early builds of a Rust desktop client. This is a developer preview, not a migration requirement or a measured performance claim."
-    },
-    {
-      "title": "Railtown announces model comparisons using historical agent runs",
-      "date": "2026-11-27",
-      "source": "https://www.newsfile-prod.tmx.cloud/release/326088/Railtown-AI-Introduces-Model-Evaluation-Technology-to-Help-Reduce-Inference-Costs-and-Expand-Model-Choice",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Railtown announced a way to evaluate candidate models using historical agent runs rather than only generic benchmarks. Broad availability was not established."
     }
   ]
 }
