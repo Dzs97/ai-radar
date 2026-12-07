@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-07T19:04:22.353Z",
+  "publishedAt": "2026-12-07T21:00:18.423Z",
   "stories": [
+    {
+      "title": "Cohere releases two open-weight transcription models",
+      "date": "2026-12-07",
+      "source": "https://cohere.com/blog/transcribe-2",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Transcribe 2 and its smaller Nano variant cover 14 languages and add word-level timestamps. Both are Apache 2.0, so teams can run them themselves rather than send audio to a hosted API."
+    },
+    {
+      "title": "Vietnam’s AI Hay raises new funding for consumer agents",
+      "date": "2026-12-07",
+      "source": "https://news.tuoitre.vn/vietnamese-ai-startup-raises-fresh-funding-led-by-singapore-based-fund-as-user-base-nearly-triples-103261207185112499.htm",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Gentree Fund led the new round. It brings AI Hay’s total funding above $26M; the startup didn’t disclose the size of this round. It plans to expand from Vietnamese-language answers into multi-step tasks."
+    },
+    {
+      "title": "Datmos announces acquisition of applied-AI firm TrueHorizon AI",
+      "date": "2026-12-07",
+      "source": "https://www.newswire.ca/news-releases/a-canadian-tech-company-continues-its-north-american-expansion-898128034.html",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "The Canadian commerce technology firm announced it is combining with the U.S. company, which builds and deploys AI for businesses. The release did not disclose deal terms."
+    },
     {
       "title": "OpenAI, Notion, Microsoft and Nvidia back portable agent context",
       "date": "2026-12-07",
@@ -379,12 +403,12 @@
       "summary": "LangChain lets teams set a production goal, such as whether generated content actually gets used, and have Engine look through agent traces for changes to improve that outcome."
     },
     {
-      "title": "MiniMax M4 is now available via API; weights are still pending",
+      "title": "MiniMax M4 is available via API, but weights are delayed",
       "date": "2026-12-03",
-      "source": "https://www.minimax.io/blog/m4",
+      "source": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
       "category": "Models & tools",
       "status": "Published",
-      "summary": "MiniMax now offers M4 through its API and MiniMax Code, in addition to publishing the technical report. The model’s weights are not yet available."
+      "summary": "MiniMax offers hosted M4 through its API and MiniMax Code. On Dec 7, its safety chief told the South China Morning Post the company is delaying the weights and restricting some capabilities; no new download date was given."
     },
     {
       "title": "Microsoft releases MAI Transcribe 2.5",
@@ -1977,30 +2001,6 @@
       "category": "Models & tools",
       "status": "Reported",
       "summary": "Business Insider reviewed an internal roadmap describing proactive, personalized Search features for 2027 and beyond, including taking actions for users. Google declined to comment; no launch date was announced."
-    },
-    {
-      "title": "Microchip plans to separate data-center unit as PMC Solutions",
-      "date": "2026-11-29",
-      "source": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
-      "category": "Deals",
-      "status": "Proposed",
-      "summary": "Microchip expects standalone operations to start April 1, 2027, with Brian McCarson as CEO. A possible IPO remains subject to market conditions; the separation has not occurred."
-    },
-    {
-      "title": "Mercor reportedly considers 2027 Southeast Asia office",
-      "date": "2026-11-29",
-      "source": "https://aiindustrytoday.com/news/mercor-southeast-asia-office-robotics-training-data/",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "The Information reported Mercor is considering a Southeast Asia office in 2027. Mercor described early exploration tied to robotics data and time-zone coverage; no city or hiring plans were confirmed."
-    },
-    {
-      "title": "Independent cryptographers form disclosure and review group",
-      "date": "2026-11-29",
-      "source": "https://cirg.org/statements/1/",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "Twenty-one cryptographers formed an independent group for responsible disclosure and review. Its forthcoming statement was unpublished; no practical cryptographic break was verified."
     }
   ]
 }
