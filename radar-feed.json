@@ -1,7 +1,71 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-08T17:00:00Z",
+  "publishedAt": "2026-12-08T19:03:37.207Z",
   "stories": [
+    {
+      "title": "Google launches Nano Banana 3 in Gemini",
+      "date": "2026-12-08",
+      "source": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Google’s new image model rolls out in Gemini with object-level edits, reusable styles and transparent backgrounds. Access limits vary by subscription."
+    },
+    {
+      "title": "Formal raises $35M to limit what AI agents can access",
+      "date": "2026-12-08",
+      "source": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "TechCrunch reports that a16z led the Series A, with Thrive Capital, YC and Definition Capital participating. Formal applies access rules between agents and the systems they connect to."
+    },
+    {
+      "title": "Canva rolls out Cora, its new design assistant",
+      "date": "2026-12-08",
+      "source": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Cora brings design, presentation and website creation into one assistant. Canva says using its own models will reduce its AI costs by 90%; that is the company’s estimate."
+    },
+    {
+      "title": "OpenRouter reports that agents drove 79% of its November tokens",
+      "date": "2026-12-08",
+      "source": "https://openrouter.ai/state-of-ai/2026",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "OpenRouter classified 79% of November token traffic and 54% of spend as agentic. The figures describe its API traffic and classification method, not the entire AI market."
+    },
+    {
+      "title": "Ceres raises $65M for photonic AI inference",
+      "date": "2026-12-08",
+      "source": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Catch-up: SiliconANGLE reports that Maverick Silicon led the financing for the Berkeley startup, formerly Opticore. Ceres is developing chips that use light for AI inference."
+    },
+    {
+      "title": "Anthropic updates Claude’s usage policy on cryptanalysis",
+      "date": "2026-12-08",
+      "source": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Anthropic says Claude’s usage policy now bars developing new or improved ways to break widely used cryptography. The policy change is separate from the recent research disclosures."
+    },
+    {
+      "title": "UK AISI reports comparable results for Kimi and Claude in limited tests",
+      "date": "2026-12-08",
+      "source": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "category": "Security",
+      "status": "Published",
+      "summary": "The UK institute found Kimi K3.1 Pro and Claude Mythos 5 performed comparably on three simulated security evaluations. It cautioned against generalizing beyond the tests."
+    },
+    {
+      "title": "Salesforce opens personal agent access and registration",
+      "date": "2026-12-08",
+      "source": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Salesforce scheduled personal agent access and registration to go generally available Dec 8. Enterprise and partner agent rollout is targeted for February, and metering requires written notice."
+    },
     {
       "title": "EU names AWS and Azure its first cloud gatekeepers",
       "date": "2026-12-08",
@@ -49,6 +113,14 @@
       "category": "Models & tools",
       "status": "Announced",
       "summary": "The app builder announced a Video Agent and Social Media Manager to help small businesses create and distribute marketing content."
+    },
+    {
+      "title": "AMD acquires Poland’s Robotec.ai",
+      "date": "2026-12-07",
+      "source": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Catch-up: AMD says it acquired the Warsaw robotics simulation company, expanding its software for testing robots before deployment. It did not disclose deal terms."
     },
     {
       "title": "GitHub makes Copilot Fusion generally available",
@@ -1929,78 +2001,6 @@
       "category": "Models & tools",
       "status": "Preview",
       "summary": "AWS is previewing a way to carry agent and workload identity into IAM access policies and CloudTrail audit records."
-    },
-    {
-      "title": "Hut 8 signs an 18-year, $7.2B AI data-center lease",
-      "date": "2026-12-01",
-      "source": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Hut 8 says it signed with an unnamed frontier-model developer and will build out the site itself. It targets Q2 2027 completion, backed by about 200 MW of existing utility capacity."
-    },
-    {
-      "title": "PTC introduces Onshape agents for engineering workflows",
-      "date": "2026-12-01",
-      "source": "https://www.ptc.com/en/news/2026/ptc-advances-the-future-of-ai-driven-product-design-at-ptc-next",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Onshape announced permissioned agents for tasks such as building and testing custom CAD features, plus new MCP capabilities for drawings, rendering and other engineering data."
-    },
-    {
-      "title": "GitHub explains how Copilot combines parallel code reviewers",
-      "date": "2026-11-30",
-      "source": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "GitHub says Copilot runs reviewers in parallel and combines their findings into a single review. Its write-up uses ReviewBench to show how mixing model families can improve coverage at the same budget in its tests."
-    },
-    {
-      "title": "AWS previews a code-checking tool that writes tests for suspected bugs",
-      "date": "2026-11-30",
-      "source": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Project Code Confidence pairs AI with automated reasoning. AWS says it found more than 800 bugs across 22 open-source projects in its own trials and is opening access to selected customers."
-    },
-    {
-      "title": "Prefect acquires ThruWire and brings on both founders",
-      "date": "2026-11-30",
-      "source": "https://www.prefect.io/blog/prefect-acquires-thruwire",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "Seth and Josh Rosen are joining Prefect, which plans to integrate ThruWire’s agent checkpoints. Foreman, the tool that checks coding-agent work against the original request, stays MIT-licensed."
-    },
-    {
-      "title": "Docker patches a credential-disclosure flaw in Sandboxes",
-      "date": "2026-11-30",
-      "source": "https://docs.docker.com/security/security-announcements/",
-      "category": "Security",
-      "status": "Published",
-      "summary": "Docker advises Sandboxes users to update to 0.55.0 or later. Its advisory does not announce a breach."
-    },
-    {
-      "title": "Vuon raises $10M for AI-generated data query verification",
-      "date": "2026-11-30",
-      "source": "https://vuon.ai/blog/vuon-raises-10m",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Former Stripe employees Will Bunting and Forest Fang founded Vuon. Its product checks AI-written queries against a company’s defined business metrics."
-    },
-    {
-      "title": "Stripe buys code-review startup ArchAstro",
-      "date": "2026-11-30",
-      "source": "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "Cofounder Vivek Sharma confirmed the acquisition and said five team members are joining Stripe, mostly in Seattle. ArchAstro built tools to grade the risk and complexity of changes made by coding agents. Terms weren’t disclosed."
-    },
-    {
-      "title": "Canada says roughly 125,000 documents were affected in an export-system breach",
-      "date": "2026-11-30",
-      "source": "https://apnews.com/article/4cc18333bebf1a7a27f72a5de243c35c",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "Foreign Affairs Minister Anita Anand disclosed the scale of the breach. Canada suspects the attackers used AI-enabled tools; the role of AI has not been independently established."
     }
   ]
 }
