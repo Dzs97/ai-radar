@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-08T03:00:00Z",
+  "publishedAt": "2026-12-08T05:00:00Z",
   "stories": [
+    {
+      "title": "Claude Code helped social scientists start more projects, not finish more papers",
+      "date": "2026-12-07",
+      "source": "https://www.anthropic.com/research/social-science-rct",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "In a randomized trial, researchers offered Claude Code started 14% more empirical projects than the control group. After six months, the study found no clear increase in papers they posted or submitted."
+    },
+    {
+      "title": "Goodfire brings Kimi safety monitoring to Baseten",
+      "date": "2026-12-07",
+      "source": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Baseten made Kimi K3.1 Pro available with Goodfire’s safety monitoring. Goodfire reports better detection in red-team tests; that does not establish how it performs in production."
+    },
+    {
+      "title": "Senator seeks Nvidia records on ballroom donation and chip exports",
+      "date": "2026-12-07",
+      "source": "https://www.hsgac.senate.gov/wp-content/uploads/2026-12-07-Letter-from-Senator-Blumenthal-to-Jensen-Huang.pdf",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "Sen. Richard Blumenthal requested more records from Nvidia after documents showed it raised its White House ballroom contribution from $5 million to $25 million before a 2025 decision on chip exports to China. The letter raises questions about the timing but does not establish a link."
+    },
     {
       "title": "Color launches with $12.5M for a consumer voice assistant",
       "date": "2026-12-07",
@@ -249,6 +273,22 @@
       "category": "People",
       "status": "Announced",
       "summary": "Weber says he joined Core Automation in November and is working on multimodal models as a member of technical staff. His prior role was at Meta Superintelligence Labs."
+    },
+    {
+      "title": "Poetic acquires Aneta and brings on its research-agent team",
+      "date": "2026-12-04",
+      "source": "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Aneta’s team joined San Francisco-based Poetic. Founder Yasyf Mohamedali will lead compiler and runtime engineering for Poetic’s enterprise automation platform."
+    },
+    {
+      "title": "Experiential Labs takes over Helicone’s observability infrastructure",
+      "date": "2026-12-04",
+      "source": "https://www.experientiallabs.ai/blog/observability-and-helicone",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Experiential says it acquired Helicone’s observability infrastructure and launched its own tools for tracing requests and tracking costs. It says existing Helicone endpoints and keys will keep working during migration."
     },
     {
       "title": "Skydive sets Jan 4 cloud-agent shutdown",
@@ -1961,46 +2001,6 @@
       "category": "Policy",
       "status": "Announced",
       "summary": "China’s commerce ministry says licensing requirements for certain legged robots and related items take effect Dec 29. The notice does not announce a blanket export ban."
-    },
-    {
-      "title": "Caelus Space raises $3M to monitor infrastructure from orbit",
-      "date": "2026-11-30",
-      "source": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "TechCrunch reports Verdict Capital backed the Israeli startup’s pre-seed. Caelus uses satellite imagery to look for signs of structural movement; its cited examples are retrospective, not proven real-time predictions."
-    },
-    {
-      "title": "Anthropic delays its next major training run and shifts more staff to safety",
-      "date": "2026-11-30",
-      "source": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Dario Amodei says pretraining moved from November to January, at least six weeks, to improve security and alignment. Dozens of technical staff already moved to safety-related work, and more than 100 additional transfers are underway."
-    },
-    {
-      "title": "AWS Quick adds native Docs, Sheets and Slides",
-      "date": "2026-11-30",
-      "source": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "AWS is building collaboration with agents into the files themselves, with comments, tracked edits and live data connections. Docs preview access starts in December; Sheets and Slides previews are planned for January."
-    },
-    {
-      "title": "Chinasoft discloses an AI token deal worth about RMB340M a year",
-      "date": "2026-11-30",
-      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000941.pdf",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "The deal bundles model access with API integration and traffic scheduling for an unnamed cloud provider. Payment is based on actual use; the value and projected token volume aren’t realized results."
-    },
-    {
-      "title": "Apple adds publisher reporting to Siri AI answers",
-      "date": "2026-11-30",
-      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "Apple announced commercial deals with outlets including AP, BBC, CNN and The Guardian. Siri AI is still in beta and links back to reporting used in answers."
     }
   ]
 }
