@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-08T01:00:00Z",
+  "publishedAt": "2026-12-08T03:00:00Z",
   "stories": [
+    {
+      "title": "Color launches with $12.5M for a consumer voice assistant",
+      "date": "2026-12-07",
+      "source": "https://www.axios.com/pro/all-deals/2026/12/07/color-voice-ai-seed",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "CEO Kevin Jiang told Axios that Color launched with $12.5 million in seed funding to build a voice assistant for everyday tasks. Axios puts the San Francisco startup’s valuation at $50 million."
+    },
     {
       "title": "Meta brings its Muse personal agent to the EU",
       "date": "2026-12-07",
@@ -193,6 +201,14 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Reuters reports the round valued Blue Origin at about $140B, with participation from OpenAI, NVIDIA and Amazon. Orbital data centers remain proposed."
+    },
+    {
+      "title": "Tuner raises $1.5M to test and monitor voice agents",
+      "date": "2026-12-06",
+      "source": "https://usetuner.ai/blog/tuner-raises-1.5m-to-help-companies-build-voice-agents-people-can-count-on",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Tuner announced a $1.5 million pre-seed led by Alchemist. The company combines simulated calls, a command-line tool for pre-release tests, and production monitoring for voice agents."
     },
     {
       "title": "Michał Bortkiewicz joins Core Automation in San Francisco",
@@ -1985,22 +2001,6 @@
       "category": "Deals",
       "status": "Announced",
       "summary": "Apple announced commercial deals with outlets including AP, BBC, CNN and The Guardian. Siri AI is still in beta and links back to reporting used in answers."
-    },
-    {
-      "title": "UK proposes a G20 AI safety compact",
-      "date": "2026-11-30",
-      "source": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "The prime minister announced a dedicated AI Cabinet committee and pitched a Manchester Compact on frontier safety, including independent evaluation and incident reporting. The compact is a proposal, not an agreed rule."
-    },
-    {
-      "title": "Nuvacore confirms it is finalizing a $200M-plus Series A",
-      "date": "2026-11-30",
-      "source": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
-      "category": "Funding",
-      "status": "Proposed",
-      "summary": "Nuvacore says Coatue is leading the planned financing, with planned strategic participation from Arm. The startup is targeting a valuation above $2.2 billion at closing; the round is not yet closed."
     }
   ]
 }
