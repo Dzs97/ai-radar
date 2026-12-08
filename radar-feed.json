@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-08T19:03:37.207Z",
+  "publishedAt": "2026-12-08T21:02:07Z",
   "stories": [
+    {
+      "title": "ByteDance CEO reportedly takes direct control of Seed",
+      "date": "2026-12-08",
+      "source": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
+      "category": "People",
+      "status": "Reported",
+      "summary": "The Information cites a staff memo saying CEO Rubo Liang will directly oversee model development at Seed, ByteDance’s AI unit. The report does not establish departures or hiring changes. The original report requires a subscription."
+    },
+    {
+      "title": "Zo launches a shared cloud workspace for agents",
+      "date": "2026-12-08",
+      "source": "https://www.zo.computer/docs/guide",
+      "category": "Startups",
+      "status": "Announced",
+      "summary": "Zo Cloud gives teams and agents shared files, databases and compute. Workflows can start on an event and pause for human review; each agent has its own permissions."
+    },
+    {
+      "title": "Niantic Spatial previews Vega for real-world 3D mapping",
+      "date": "2026-12-08",
+      "source": "https://www.nianticspatial.com/blog/vega",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Niantic Spatial opened early access to a model that reconstructs real spaces and helps robots locate themselves in those maps. The company points to site inspections and robot training as uses."
+    },
+    {
+      "title": "Nvidia shareholder challenges Huang’s reinstatement",
+      "date": "2026-12-04",
+      "source": "https://www.investing.com/news/stock-market-news/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang-5071700",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "A shareholder’s December 4 Delaware complaint alleges Nvidia’s board reinstated Jensen Huang before its investigation was complete. The suit is a new governance challenge, not a change in who leads Nvidia."
+    },
+    {
+      "title": "Instinct brings DoorDash ordering into its texting agent",
+      "date": "2026-12-07",
+      "source": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Instinct’s CEO says users can link a DoorDash account and ask the agent by text to order meals, groceries or retail goods. It is an integration, not an acquisition."
+    },
+    {
+      "title": "Cloudflare raises R2 Standard storage prices in 2027",
+      "date": "2026-12-08",
+      "source": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Standard storage goes from $0.015 to $0.0185 per GB-month on Jan 1 for new pay-as-you-go accounts and Mar 15 for existing ones. Egress remains free."
+    },
+    {
+      "title": "Zo reportedly raises $20M alongside its cloud launch",
+      "date": "2026-12-08",
+      "source": "https://nypost.com/2026/12/08/business/nyc-ai-startup-zo-raises-20m/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "The New York Post reports that Decibel and Lightspeed led the New York agent startup’s $20 million round. The financing was reported alongside the separate Zo Cloud product announcement."
+    },
     {
       "title": "Google launches Nano Banana 3 in Gemini",
       "date": "2026-12-08",
@@ -1945,62 +2001,6 @@
       "category": "Models & tools",
       "status": "Preview",
       "summary": "Nvidia is targeting early 2027 for Nemotron 4 Super. It also announced Nemotron 3.5 Decision and a Model Risk Bench with industry partners."
-    },
-    {
-      "title": "Aries Global announces $500M in financing to buy software companies",
-      "date": "2026-12-01",
-      "source": "https://www.prnewswire.com/news-releases/aries-global-raises-500-million-from-general-catalyst-to-acquire-technology-businesses-and-transform-them-with-ai-302952991.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "General Catalyst’s Customer Value Fund led the financing, which will support acquisitions and AI deployment at portfolio companies. This is not a conventional venture equity round."
-    },
-    {
-      "title": "Hetzner launches a paid EU-hosted inference API",
-      "date": "2026-12-01",
-      "source": "https://www.hetzner.com/pressroom/taking-control-of-ai-hetzner-introduces-its-own-inference-api/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Hetzner says the usage-based service runs from EU data centers without retaining prompts or outputs or using customer data for training."
-    },
-    {
-      "title": "South Korean chip exports reached a record $63B in November",
-      "date": "2026-12-01",
-      "source": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "Preliminary government figures put semiconductors at 51.8% of November goods exports. The ministry cited continuing AI data-center demand."
-    },
-    {
-      "title": "Reonic confirms €40M for AI software for energy installers",
-      "date": "2026-12-01",
-      "source": "https://reonic.com/de-de/news/reonic-raises-40-million-series-b/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Lazard Elaia Capital led the Series B. The German startup plans to expand its AI tools for quoting, technical design and back-office work, and enter new markets."
-    },
-    {
-      "title": "Nvidia and SpaceX plan to design an orbital computing platform",
-      "date": "2026-12-01",
-      "source": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Kyber Galaxy is a planned space-qualified architecture based on Vera Rubin NVL72. It is a design collaboration, not an operating orbital data center."
-    },
-    {
-      "title": "Nvidia and partners announce US manufacturing and data-center training",
-      "date": "2026-12-01",
-      "source": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "The companies announced manufacturing plans and workforce training for data-center installation and infrastructure. Projected jobs are not completed hires."
-    },
-    {
-      "title": "AWS previews identity controls for agents and workloads",
-      "date": "2026-12-01",
-      "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "AWS is previewing a way to carry agent and workload identity into IAM access policies and CloudTrail audit records."
     }
   ]
 }
