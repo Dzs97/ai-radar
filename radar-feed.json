@@ -1,7 +1,135 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-08T05:00:00Z",
+  "publishedAt": "2026-12-08T17:00:00Z",
   "stories": [
+    {
+      "title": "EU names AWS and Azure its first cloud gatekeepers",
+      "date": "2026-12-08",
+      "source": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "The European Commission brought both services under the Digital Markets Act. Amazon and Microsoft have six months to comply with the applicable rules."
+    },
+    {
+      "title": "Inco AI raises $45M for faster inference",
+      "date": "2026-12-08",
+      "source": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "TechCrunch reports a seed round led by B Capital, E14 and Tectonic. The Palo Alto startup uses agents to tune how models run on different hardware."
+    },
+    {
+      "title": "White Circle raises $60M for independent AI safety testing",
+      "date": "2026-12-08",
+      "source": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "WIRED reports that DST Global led the Series A at a $500M valuation. Founder Denis Shilov previously worked on AI safety at Anthropic."
+    },
+    {
+      "title": "LSEG leads Reflexivity’s $52M Series C",
+      "date": "2026-12-08",
+      "source": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The investment expands an existing partnership to bring AI research tools to institutional investors. It’s a financing round, not an acquisition."
+    },
+    {
+      "title": "Microsoft urges Congress to set frontier AI safety rules",
+      "date": "2026-12-08",
+      "source": "https://apnews.com/article/d5b36b40e9086d99e62387ff016e37dc",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "Microsoft President Brad Smith called for federal limits on dangerous frontier AI capabilities. His remarks outlined proposals, not an enacted law."
+    },
+    {
+      "title": "Emergent launches tools for AI video and social media",
+      "date": "2026-12-08",
+      "source": "https://mtrustcompany.marketminute.com/article/bizwire-2026-12-8-emergent-launches-ai-video-agent-and-social-media-manager-giving-smbs-an-ai-marketing-team-to-build-and-grow-autonomous-businesses",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The app builder announced a Video Agent and Social Media Manager to help small businesses create and distribute marketing content."
+    },
+    {
+      "title": "GitHub makes Copilot Fusion generally available",
+      "date": "2026-12-07",
+      "source": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "It picks models and workflows turn by turn. On Artificial Analysis’s Coding Agent Index v2.1, Fusion Max scored 60 at $4.13 per task vs. 58 at $12.61 for Claude Code with Opus 5.5 Max. Those are benchmark costs, not customer pricing."
+    },
+    {
+      "title": "Cognition launches Devin Red Teaming",
+      "date": "2026-12-07",
+      "source": "https://devin.ai/blog/red-teaming",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "The service runs authorized security tests, validates findings, and proposes code fixes. It brings remediation into the same product as testing."
+    },
+    {
+      "title": "Chainalysis buys Gen Labs and brings over its founding team",
+      "date": "2026-12-07",
+      "source": "https://www.chainalysis.com/blog/earning-trust-in-the-new-era-of-cyberthreats/",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Chainalysis says all three founders and more than 30 engineering and product staff are joining to build AI security tools. It didn’t disclose deal terms."
+    },
+    {
+      "title": "Blaize names CFO Martín Costas interim CEO",
+      "date": "2026-12-07",
+      "source": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000097/ex991-blaizexpressreleaser.htm",
+      "category": "People",
+      "status": "Announced",
+      "summary": "The San Jose edge-AI chip company says co-founder Dinakar Munagala stepped down as CEO Dec 1 and resigned from the company and board Dec 3. Costas remains CFO; the company announced the change Dec 7."
+    },
+    {
+      "title": "HashiCorp investigates suspicious activity in its build systems",
+      "date": "2026-12-07",
+      "source": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "category": "Security",
+      "status": "Published",
+      "summary": "The company advised customers to temporarily pause automated upgrades while it investigates. Its advisory says it has found no evidence that published releases were compromised."
+    },
+    {
+      "title": "The New York Times sues SpaceXSI over Grok",
+      "date": "2026-12-07",
+      "source": "https://uk.marketscreener.com/news/new-york-times-sues-musk-s-spacexsi-for-copyright-infringement-over-ai-training-ce7851d3d18afe20",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "Reuters reports that the Times filed a copyright suit alleging Grok used its journalism without permission. The allegations have not been adjudicated."
+    },
+    {
+      "title": "Amazon confirms supervised robot delivery testing in Austin",
+      "date": "2026-12-07",
+      "source": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+      "category": "Robotics",
+      "status": "Announced",
+      "summary": "Amazon says it is testing supervised deliveries with RIVR robots in Austin. It is a trial, not a general rollout."
+    },
+    {
+      "title": "Suno plans a badge for human-authored music",
+      "date": "2026-12-07",
+      "source": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Suno says it plans a human-authored badge and optional Liner Notes to give creators more ways to describe how music was made."
+    },
+    {
+      "title": "RapidFire AI reports $2.82M sold in a Form D",
+      "date": "2026-12-07",
+      "source": "https://filingflow.app/filings/0002016049-26-000002",
+      "category": "Funding",
+      "status": "Published",
+      "summary": "The filing lists approximately $2.82 million sold out of about $5.01 million offered. It does not establish that the full offering closed."
+    },
+    {
+      "title": "Meta says it will end data center NDAs for government officials",
+      "date": "2026-12-07",
+      "source": "https://runtimewire.com/article/meta-ends-data-center-ndas-after-louisiana-secrecy-deal-drew-a-congressional",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Meta told RuntimeWire it would stop requiring such agreements of government officials. That does not establish that prior agreements have all been canceled."
+    },
     {
       "title": "Claude Code helped social scientists start more projects, not finish more papers",
       "date": "2026-12-07",
@@ -1873,134 +2001,6 @@
       "category": "Security",
       "status": "Announced",
       "summary": "Foreign Affairs Minister Anita Anand disclosed the scale of the breach. Canada suspects the attackers used AI-enabled tools; the role of AI has not been independently established."
-    },
-    {
-      "title": "Apple seeks to expand its OpenAI hardware trade-secret case",
-      "date": "2026-11-30",
-      "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.218.0.pdf",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "Apple sought leave to amend its complaint, alleging at least 481 misappropriated trade secrets. Consent to filing is not an admission, and there is no ruling on the allegations."
-    },
-    {
-      "title": "Baidu’s Token Exchange no longer lists OpenAI and Gemini models",
-      "date": "2026-11-30",
-      "source": "https://runtimewire.com/article/openai-google-models-vanish-baidu-token-exchange",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "Semafor reports that 26 listings disappeared by Monday and that OpenAI said its listings were unauthorized. The reporting did not establish that the listings were used for distillation."
-    },
-    {
-      "title": "FBI launches a 90-day cyber-defense campaign",
-      "date": "2026-11-30",
-      "source": "https://www.fbi.gov/investigate/cyber/countershift",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "Countershift emphasizes machine identities, software supply chains, secure AI deployment and identity verification before granting access, including in remote hiring."
-    },
-    {
-      "title": "Samsung Heavy nears basic design for a floating Texas data center",
-      "date": "2026-11-30",
-      "source": "https://www.straitstimes.com/asia/east-asia/samsung-heavy-aims-for-worlds-first-large-floating-data-centre",
-      "category": "Compute",
-      "status": "Reported",
-      "summary": "A Samsung Heavy executive told Bloomberg the project with Mousterian could use two 50 MW units. A final order depends on a tenant agreement; no build order was announced."
-    },
-    {
-      "title": "Accenture agrees to buy 70% of IAV for an AI engineering venture",
-      "date": "2026-11-30",
-      "source": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "Volkswagen will retain 30% and stay an anchor client. The companies plan to apply AI across embedded-systems and software-defined product engineering; closing still requires regulatory approval."
-    },
-    {
-      "title": "Nvidia expands export checks and clarifies compliance reporting",
-      "date": "2026-11-30",
-      "source": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Nvidia will require Fleet Intelligence for non-U.S. neoclouds. The chief compliance officer it is seeking will report to the CEO and the board, rather than solely to a board committee as announced on November 23."
-    },
-    {
-      "title": "New Lantern raises $55M for AI radiology workflows",
-      "date": "2026-11-30",
-      "source": "https://www.bvp.com/news/partnering-with-new-lantern-to-solve-radiology-s-capacity-problem",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Bessemer led the Series B. The platform combines an imaging viewer, worklist and reporting tools in one workspace, rather than adding standalone AI tools to legacy systems."
-    },
-    {
-      "title": "Germany’s govdigital selects a consortium that includes deepset",
-      "date": "2026-11-30",
-      "source": "https://govdigital.de/drei-neue-rahmenvertraege-buendeln-leistungen-fuer-cloud-transformation-sicheren-betrieb-und-ki-entwicklung/",
-      "category": "Markets",
-      "status": "Announced",
-      "summary": "Public-sector IT providers can order AI development through a new framework. Berlin-based deepset is supplying Haystack and its enterprise platform so agencies can run traceable agents on their own infrastructure."
-    },
-    {
-      "title": "Alike emerges from stealth with $5.5M for coding-agent coordination",
-      "date": "2026-11-30",
-      "source": "https://www.webwire.com/ViewPressRel.asp?aId=364841",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The startup is building a shared workspace that lets coding agents see one another’s work. Heartcore Capital and a16z Speedrun are among the backers."
-    },
-    {
-      "title": "Mistral releases Clipstral for image, video and text search",
-      "date": "2026-11-30",
-      "source": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Mistral’s 1.2B-parameter Clipstral model supports search across images, video and multilingual text in one embedding space. Its weights and inference code are available under Apache 2.0."
-    },
-    {
-      "title": "Reflection publishes open safety evaluations and two safeguards",
-      "date": "2026-11-30",
-      "source": "https://reflection.ai/blog/iris-safety-release",
-      "category": "Security",
-      "status": "Published",
-      "summary": "Project Iris adds a public benchmark for testing model behavior and tools to monitor agent misuse and review harmful conversations."
-    },
-    {
-      "title": "Denmark’s EIFO backs Granite with a €1.5M growth loan",
-      "date": "2026-11-30",
-      "source": "https://tech.eu/2026/11/30/eifo-backs-granite-with-eur15m-to-build-a-more-resilient-european-ai-infrastructure/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "The Danish startup plans to use the debt financing to roll out modular AI infrastructure across Europe. This is a loan, not a new equity round."
-    },
-    {
-      "title": "Nvidia and partners plan more than 200,000 GPUs in Israel",
-      "date": "2026-11-30",
-      "source": "https://nvidianews.nvidia.com/_gallery/download_pdf/6b0dabcc3d6332e1bed5fa0f/",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Crusoe, Highrise AI, Nebius and SDS AI plan to bring Blackwell and Rubin capacity online in phases through 2030. The buildout is underway, not fully deployed."
-    },
-    {
-      "title": "OpenAI says it paused advanced model work in September",
-      "date": "2026-11-30",
-      "source": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "Sam Altman and Greg Brockman say OpenAI paused training and evaluation of its most capable models in September for safety and security work. They now propose common safeguards at successive capability thresholds. The disclosure is new; the pause was in September."
-    },
-    {
-      "title": "Google separates Search history from AI training",
-      "date": "2026-11-30",
-      "source": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "Users will be able to keep Search Services History on while opting out of generative AI training on future activity. Google says the separate control will roll out globally over the coming months."
-    },
-    {
-      "title": "China sets export controls on some legged robots",
-      "date": "2026-11-30",
-      "source": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "China’s commerce ministry says licensing requirements for certain legged robots and related items take effect Dec 29. The notice does not announce a blanket export ban."
     }
   ]
 }
