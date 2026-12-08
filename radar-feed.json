@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-07T23:00:00Z",
+  "publishedAt": "2026-12-08T01:00:00Z",
   "stories": [
+    {
+      "title": "Meta brings its Muse personal agent to the EU",
+      "date": "2026-12-07",
+      "source": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Meta made Muse available to adults in the EU on iOS, Android and the web, with WhatsApp access and local service partners. Support for Meta’s AI glasses is planned, not live."
+    },
+    {
+      "title": "Perplexity details how it uses agents for security operations",
+      "date": "2026-12-07",
+      "source": "https://www.perplexity.ai/sr-Latn/hub/blog/how-perplexity-defends-at-machine-speed",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Perplexity says agents handle most of its security operations, including alert triage and pull-request review, while consequential actions still require human approval. It also described Bumblebee, its open-source tool for inventorying software on endpoints and servers."
+    },
     {
       "title": "House committees release Nvidia counsel’s full testimony",
       "date": "2026-12-07",
@@ -1985,22 +2001,6 @@
       "category": "Funding",
       "status": "Proposed",
       "summary": "Nuvacore says Coatue is leading the planned financing, with planned strategic participation from Arm. The startup is targeting a valuation above $2.2 billion at closing; the round is not yet closed."
-    },
-    {
-      "title": "Belfort Labs opens Bel-0 encrypted-inference research preview",
-      "date": "2026-11-30",
-      "source": "https://bel.belfortlabs.com/about/introduction",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Bel-0 runs Llama 3.1 8B Instruct on encrypted inputs. Belfort reports 1.7 tokens per second in its eight-GPU setup and says this is not a production service."
-    },
-    {
-      "title": "Riverlane announces about $140M Series D for quantum error correction",
-      "date": "2026-11-30",
-      "source": "https://live.euronext.com/en/financial-news/nvidia-backed-uk-quantum-start-riverlane-valued-12-billion-after-fund-raising",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Planet First Partners led the Series D, with participation from Nvidia, AMD Ventures and Rigetti. The funding targets real-time quantum error correction, not a new AI model."
     }
   ]
 }
