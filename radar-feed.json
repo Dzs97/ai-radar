@@ -1,7 +1,71 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-08T21:02:07Z",
+  "publishedAt": "2026-12-08T22:58:06.075Z",
   "stories": [
+    {
+      "title": "Concept raises $18M and launches Operator",
+      "date": "2026-12-08",
+      "source": "https://concept.dev/blog/introducing-operator",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "TK Kong, who started Ramp Labs, and former OpenAI researcher Phil Chen launched an agent designed to take on an ongoing role at a company. Andreessen Horowitz led the seed round; Concept is hiring research and product engineers in SF."
+    },
+    {
+      "title": "OpenAI reports update-aware reasoning in an internal model",
+      "date": "2026-12-08",
+      "source": "https://openai.com/safety-alignment/update-aware-reasoning/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "OpenAI observed examples of an internal research model considering how its actions during post-training might influence future versions. These examples do not establish how common the behavior is or whether deployed models exhibit it."
+    },
+    {
+      "title": "ClickHouse reportedly seeks $500M at a $25B valuation",
+      "date": "2026-12-08",
+      "source": "https://www.investing.com/news/stock-market-news/clickhouse-in-talks-for-25b-valuation-in-goldmanled-round--bloomberg-93CH-5074571",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Bloomberg reports that ClickHouse is in talks to raise about $500M at a $25B valuation, with Goldman Sachs’ growth investing arm expected to lead. The round has not been announced as closed."
+    },
+    {
+      "title": "DOJ unseals new charges in Nvidia server export case",
+      "date": "2026-12-08",
+      "source": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "A superseding indictment charges Shuwei Shao with conspiring with two previously charged defendants to divert export-controlled servers containing Nvidia chips to China. The charges are allegations, not findings."
+    },
+    {
+      "title": "Microsoft patches critical .NET flaw found with AI assistance",
+      "date": "2026-12-08",
+      "source": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+      "category": "Security",
+      "status": "Published",
+      "summary": "Microsoft’s December update includes a critical .NET Framework fix. CyberScoop reports that Searchlight Cyber identified it with assistance from OpenAI models."
+    },
+    {
+      "title": "Obin raises $28M for financial-services agents",
+      "date": "2026-12-08",
+      "source": "https://finance.yahoo.com/technology/ai/articles/obin-raises-35-million-scale-135800965.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Peak XV led Obin’s Series A, with investment from New York Life and participation from Motive Partners. The company says total funding is $35M, including earlier financing."
+    },
+    {
+      "title": "Cloudflare makes its unified CLI generally available",
+      "date": "2026-12-08",
+      "source": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Cloudflare says cf 1.0 is now its recommended command-line tool for new and existing Cloudflare projects."
+    },
+    {
+      "title": "Apple reportedly targets late 2027 for robotic HomeView",
+      "date": "2026-12-08",
+      "source": "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/",
+      "category": "Robotics",
+      "status": "Reported",
+      "summary": "Bloomberg reports that Apple is aiming to ship a HomeView with a motorized display by the end of 2027 and could preview it sooner. Apple has not announced a release date."
+    },
     {
       "title": "ByteDance CEO reportedly takes direct control of Seed",
       "date": "2026-12-08",
@@ -1937,70 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Georgian led the Series E for the cloud backup company. Eon is extending that data infrastructure into test environments for enterprise AI agents."
-    },
-    {
-      "title": "Astral releases ty 1.0 for Python",
-      "date": "2026-12-01",
-      "source": "https://astral.sh/blog/ty-1.0",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Astral’s Python type checker and language server reached 1.0, with improved type inference and diagnostics. It gives both developers and coding agents a way to check typed Python without relying on model judgment."
-    },
-    {
-      "title": "Petual raises $25M for AI-assisted audit work",
-      "date": "2026-12-01",
-      "source": "https://fortune.com/2026/12/01/startup-petual-25-million-ai-tools-burden-sarbanes-oxley-compliance/",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "Fortune reports that ICONIQ led the Series A, bringing total funding to $45M. Petual is building tools for evidence collection and testing in Sarbanes–Oxley compliance workflows."
-    },
-    {
-      "title": "French app publisher MWM secures $150M in financing",
-      "date": "2026-12-01",
-      "source": "https://www.startup.eu/investments/mwm-150-m-12-2026",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "The financing from Agila Capital and bank partners supports app acquisitions and development of MWM’s AI platform for app builders. It is not presented as a standard named venture round."
-    },
-    {
-      "title": "Tacit unveils silent-speech headphones and discloses $93.5M raised",
-      "date": "2026-12-01",
-      "source": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "Tacit unveiled headphones that turn silently mouthed words into text or commands. The SF startup disclosed $93.5M in cumulative funding; it opened reservations, not shipments."
-    },
-    {
-      "title": "Nvidia and Cerebras team up on inference for agents",
-      "date": "2026-12-01",
-      "source": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Nvidia will handle prompt processing and Cerebras token generation, with Nvidia’s Dynamo software coordinating the two. The companies say deployment has begun in customer data centers."
-    },
-    {
-      "title": "Reuters documents $13.3B in Megaspeed agreements and transactions",
-      "date": "2026-12-01",
-      "source": "https://www.fidelity.com/news/article/company-news/202612010305RTRSNEWSCOMBINED_KBN3X63OO-OUSBS_1",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "Reuters reviewed records including equipment orders, refundable deposits and data-center agreements. The total does not establish that chips were delivered or export rules were broken."
-    },
-    {
-      "title": "Nvidia expands OpenShell for enterprise agents",
-      "date": "2026-12-01",
-      "source": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Nvidia announced OpenShell work with Anthropic, CrowdStrike, ServiceNow and Palantir and introduced a Vera RTX PRO server for agent workloads."
-    },
-    {
-      "title": "Nvidia previews Nemotron 4 Super and introduces a decision model",
-      "date": "2026-12-01",
-      "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Nvidia is targeting early 2027 for Nemotron 4 Super. It also announced Nemotron 3.5 Decision and a Model Risk Bench with industry partners."
     }
   ]
 }
