@@ -1,7 +1,103 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-22T01:01:58.364Z",
+  "publishedAt": "2026-12-28T17:01:05.672Z",
   "stories": [
+    {
+      "title": "Google Antigravity lets remote agents deploy web apps",
+      "date": "2026-12-28",
+      "source": "https://discuss.ai.google.dev/t/build-and-publish-live-web-apps-straight-from-antigravity/218876",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Antigravity Apps lets remote-agent sessions publish full-stack apps and APIs to Google Cloud Run, including hosted HTTPS URLs and optional database and sign-in. The feature applies to remote rather than local sessions."
+    },
+    {
+      "title": "FastAPI adds integrated MCP support",
+      "date": "2026-12-27",
+      "source": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "FastAPI 0.169.0 adds MCP support through app.mcp() and FastMCP. This lets Python API developers add MCP capabilities directly within their framework."
+    },
+    {
+      "title": "Vercel previews automatic model routing in AI Gateway",
+      "date": "2026-12-26",
+      "source": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "The public beta routes between a curated model lineup, retaining session affinity for tool calls and warm caches. Routing decisions are visible in response metadata, and users can steer model selection in plain language."
+    },
+    {
+      "title": "ByteDance’s former AI lead reportedly resigns",
+      "date": "2026-12-25",
+      "source": "https://www.caixinglobal.com/2026-12-25/bytedances-ai-model-chief-resigns-following-reshuffle-102519001.html",
+      "category": "People",
+      "status": "Reported",
+      "summary": "Caixin and The Information reported that Wu Yonghui, former Seed model-development head and former DeepMind research VP, is leaving after ByteDance CEO Liang Rubo took charge of Seed. No next employer is confirmed."
+    },
+    {
+      "title": "Vercel adds Moonshot’s Kimi K3.2 Flash to AI Gateway",
+      "date": "2026-12-25",
+      "source": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Vercel added Moonshot's first Flash model in the K3 family to its gateway. It has a one-million-token context window and is designed for lower-cost, latency-sensitive use cases."
+    },
+    {
+      "title": "Cohere and Aleph Alpha complete their combination",
+      "date": "2026-12-23",
+      "source": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Cohere says regulatory approvals are complete and the companies are operating under its brand. Ilhan Scheer joins as COO and Samuel Weinbach as Chief Research Officer."
+    },
+    {
+      "title": "Greptile introduces v6 and Validation Bench",
+      "date": "2026-12-23",
+      "source": "https://www.greptile.com/blog/greptile-v6",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Greptile introduced v6 and its automated code review benchmark, Validation Bench v0.1, covering 168 merged pull requests across 36 open-source repositories. Each has at least one serious bug; this is company-published evaluation, not independent production performance."
+    },
+    {
+      "title": "SAP enters exclusive talks to acquire Pigment",
+      "date": "2026-12-22",
+      "source": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "category": "Deals",
+      "status": "Proposed",
+      "summary": "SAP and Paris-based Pigment announced exclusive acquisition discussions. SAP intends to integrate the AI-native enterprise planning platform; terms were not disclosed in the joint announcement and the transaction is not closed."
+    },
+    {
+      "title": "China warns of countermeasures after US Congress passes chip-control package",
+      "date": "2026-12-22",
+      "source": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "AP reported that China warned of possible countermeasures after the US Congress passed legislation to tighten controls on advanced AI chips and chipmaking equipment. Implementation and impacts remain to be seen."
+    },
+    {
+      "title": "micro1 agrees to acquire OpenHands for more than $100M",
+      "date": "2026-12-21",
+      "source": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "micro1 announced an agreement to acquire the open-source agent platform, including retention packages. OpenHands co-founder Graham Neubig is slated to lead research as VP; Robert Brennan will lead platform integration."
+    },
+    {
+      "title": "Earendil raises $25M seed and previews Pi Roam",
+      "date": "2026-12-21",
+      "source": "https://earendil.com/posts/announcing-roam-and-seed/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Earendil announced a $25M seed led by USV, Accel and Balderton alongside an open-source public alpha for sharing and running persistent agents on user-controlled hardware."
+    },
+    {
+      "title": "DeepMind interpretability lead Neel Nanda says he is joining METR",
+      "date": "2026-12-18",
+      "source": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Nanda says he left Google DeepMind in December after leading mechanistic interpretability research and plans to join nonprofit evaluator METR in January 2027 for embedded alignment assessments."
+    },
     {
       "title": "All Purpose reportedly reaches a $1B-plus valuation",
       "date": "2026-12-15",
@@ -1905,102 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "DST Global led the Series B. The Warsaw startup also launched Viktor Jobs, which lets teams delegate multi-step work, and says it plans to hire across engineering, product and go-to-market."
-    },
-    {
-      "title": "California bill would embed auditors at major AI labs",
-      "date": "2026-12-07",
-      "source": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "The Wall Street Journal reports that Rebecca Bauer-Kahan introduced the ASSURE Act. It would assign auditors to the largest AI developers and let the state suspend certain model training, use or releases in an emergency. It is not law."
-    },
-    {
-      "title": "Kora Security launches with $20M for forward-deployed AI",
-      "date": "2026-12-07",
-      "source": "https://fortune.com/press-releases/kora-security-launches-20-million-seed-funding-applied-ai-partner-2026-12-07/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Team8 and Striker led the Tel Aviv startup’s seed. Kora puts forward-deployed engineers inside customer security teams to build, evaluate and maintain custom agents."
-    },
-    {
-      "title": "JPMorgan reportedly explores Chase card payments for AI agents",
-      "date": "2026-12-07",
-      "source": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
-      "category": "Markets",
-      "status": "Reported",
-      "summary": "The Information reports that the bank is discussing direct integrations so AI agents could use customers’ Chase cards on their behalf. The talks are not a launched product or confirmed deal."
-    },
-    {
-      "title": "Tesla and SpaceX end merger talks",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "Both companies say their special committees couldn’t agree on terms, including valuation, and ended negotiations. There was no signed merger to unwind."
-    },
-    {
-      "title": "CoreWeave prices $3B equity deal with Jane Street",
-      "date": "2026-12-07",
-      "source": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Announces-the-Pricing-of-a-3-0-Billion-Equity-Offering/default.aspx",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "The shares-and-warrants offering is expected to close Dec 9. It sits inside a financing package CoreWeave puts at more than $9.5B, including separately priced debt, equity already sold, and expected customer prepayments. That total isn’t cash already received."
-    },
-    {
-      "title": "DatologyAI raises $100M at a $1B valuation",
-      "date": "2026-12-07",
-      "source": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Bain Capital Ventures and NEA co-led. DatologyAI sells tools for curating training data inside a customer’s cloud and says it’ll expand research, engineering and go-to-market. Its careers page lists San Mateo infrastructure and forward-deployed roles."
-    },
-    {
-      "title": "Hoid raises $7.8M for AI inference optimization",
-      "date": "2026-12-07",
-      "source": "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The SF and Belgrade startup uses AI to propose compiler changes, then checks correctness and benchmarks the result. Its founders bring Databricks and Tenstorrent experience."
-    },
-    {
-      "title": "Cursor adds multiplayer agents in Slack",
-      "date": "2026-12-07",
-      "source": "https://cursor.com/changelog/multiplayer-slack",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Teams can collaborate on the same cloud agent from Slack while retaining individual attribution. This makes the shared thread a place to steer the work, not just request it."
-    },
-    {
-      "title": "Higgsfield reportedly nears a $15B valuation",
-      "date": "2026-12-07",
-      "source": "https://runtimewire.com/article/higgsfield-nears-15-billion-valuation-series-b-extension",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "Bloomberg reports a Series B extension under discussion that would take the full round above $1.5B. That figure refers to the whole round, not the new tranche. No close has been confirmed."
-    },
-    {
-      "title": "Koç signs deal for 75% of cooling supplier Güntner",
-      "date": "2026-12-07",
-      "source": "https://kap.org.tr/en/Bildirim/1707069",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "Koç disclosed a signed transaction valuing total equity at €1.685B. Closing is expected in the first half of 2027, subject to approvals."
-    },
-    {
-      "title": "QIZ Security raises $19M Series A",
-      "date": "2026-12-07",
-      "source": "https://finance.yahoo.com/technology/ai/articles/qiz-security-raises-series-led-130000026.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company says the round brings total funding to $36M for enterprise cryptography migration software."
-    },
-    {
-      "title": "WPP forecasts $22.9B in generative search ads for 2027",
-      "date": "2026-12-07",
-      "source": "https://www.wppmedia.com/hi/news/report-this-year-next-year-end-of-year-2026",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "WPP Media forecasts spending up from $9.8B in 2026. This is a projection, not reported revenue."
     }
   ]
 }
