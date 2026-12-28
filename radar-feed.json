@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-28T19:08:17.739Z",
+  "publishedAt": "2026-12-28T21:01:14.702Z",
   "stories": [
+    {
+      "title": "Codex Cloud adds live iPhone and iPad app previews",
+      "date": "2026-12-28",
+      "source": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "OpenAI's Codex Cloud now supports browser-based previews for iPhone and iPad apps using a subset of SwiftUI. Building, signing and installing a native app still requires a Mac with Xcode."
+    },
+    {
+      "title": "OpenAI reportedly considers selling its custom chips to external customers",
+      "date": "2026-12-28",
+      "source": "https://dealroom.co/news/185140-openai-must-prove-revenue-case-to-justify-1t-ipo-investors-say/",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "The Financial Times reports that OpenAI is considering external sales of its Broadcom-developed inference chip as it seeks to grow revenue ahead of a potential 2027 IPO. No external chip customers, pricing or launch date were announced."
+    },
+    {
+      "title": "South Korea publishes guidelines for personal data in agentic AI",
+      "date": "2026-12-28",
+      "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+      "category": "Policy",
+      "status": "Published",
+      "summary": "The privacy regulator published guidance clarifying that businesses remain responsible for agents’ handling of personal information, including minimum necessary permissions, transparency and advance user confirmation for high-impact actions. It interprets existing law rather than enacting a new law."
+    },
+    {
+      "title": "NanoTrix raises several hundred million yuan across two inference chip rounds",
+      "date": "2026-12-28",
+      "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800494.pdf",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "A Hong Kong exchange filing from China Renaissance confirms NanoTrix completed Pre-A and Pre-A+ financings totaling several hundred million yuan. It plans to prepare two cloud inference chip families for mass production; no individual round amount or valuation was disclosed."
+    },
+    {
+      "title": "Physical AI startup MirroS completes angel-plus financing",
+      "date": "2026-12-28",
+      "source": "https://eu.36kr.com/zh/p/4131583566701321",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "A prior investor reports Beijing-based MirroS completed an angel-plus round with new investors including Hesai and Li Auto, bringing cumulative funding across three rounds to approximately $100 million. The latest round amount itself was not disclosed in that source."
+    },
     {
       "title": "Figure's former chief engineer Kyle Edelberg joins Amazon robotics",
       "date": "2026-12-28",
@@ -59,6 +99,14 @@
       "summary": "Antigravity Apps lets remote-agent sessions publish full-stack apps and APIs to Google Cloud Run, including hosted HTTPS URLs and optional database and sign-in. The feature applies to remote rather than local sessions."
     },
     {
+      "title": "Mistral discloses unauthorized access to Vibe coding sandboxes",
+      "date": "2026-12-27",
+      "source": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Mistral began notifying affected users on Dec 24 about unauthorized access to a limited number of Vibe sandboxes created Nov 3–4. It says affected sandboxes were decommissioned and advises affected customers to rotate credentials; the precise data copied is unknown."
+    },
+    {
       "title": "Anthropic says it disabled Claude Desktop device-inspection test",
       "date": "2026-12-27",
       "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
@@ -99,6 +147,22 @@
       "summary": "The public beta routes between a curated model lineup, retaining session affinity for tool calls and warm caches. Routing decisions are visible in response metadata, and users can steer model selection in plain language."
     },
     {
+      "title": "H2Corporation raises ¥2.3 billion Series A for construction AI",
+      "date": "2026-12-25",
+      "source": "https://prtimes.com/main/html/rd/p/000000005.000148057.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Tokyo-based H2Corporation announced a ¥2.3 billion (about $15 million) Series A co-led by Brick & Mortar Ventures and NEA for AI automation of construction-material estimating, quoting and ordering."
+    },
+    {
+      "title": "Ant Group releases a desktop computer-use skill for Agent-Venus",
+      "date": "2026-12-25",
+      "source": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B/blob/main/README.md",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Ant Group’s Venus team published a computer-use skill with desktop tool checks and a macOS interaction demo. The larger and smaller Agent-Venus model weights have different license terms; the release does not demonstrate production reliability."
+    },
+    {
       "title": "Enflame proposes extending Tencent AI-chip supply terms through 2028",
       "date": "2026-12-25",
       "source": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales",
@@ -123,6 +187,22 @@
       "summary": "Vercel added Moonshot's first Flash model in the K3 family to its gateway. It has a one-million-token context window and is designed for lower-cost, latency-sensitive use cases."
     },
     {
+      "title": "Factory acquires Composite and brings Charlie Deane’s team aboard",
+      "date": "2026-12-23",
+      "source": "https://factory.com/news/composite",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Factory announced that it acquired browser-agent startup Composite and that its co-founder and team are joining Factory to extend Droid’s computer-use capabilities beyond code repositories. Terms and headcount were not disclosed."
+    },
+    {
+      "title": "Former Supabase marketing lead takes Google AI developer marketing role",
+      "date": "2026-12-23",
+      "source": "https://www.strategicnerds.com/about-me",
+      "category": "People",
+      "status": "Announced",
+      "summary": "Prashant Sridharan's public biography lists his previous Supabase head-of-product-marketing role and his current Google position as Senior Director of AI Developer Marketing. DINQ dates his public announcement to Dec 23; the exact employment start date was not disclosed."
+    },
+    {
       "title": "Cohere and Aleph Alpha complete their combination",
       "date": "2026-12-23",
       "source": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
@@ -139,6 +219,14 @@
       "summary": "Greptile introduced v6 and its automated code review benchmark, Validation Bench v0.1, covering 168 merged pull requests across 36 open-source repositories. Each has at least one serious bug; this is company-published evaluation, not independent production performance."
     },
     {
+      "title": "OpenAI announces Toronto office and local hiring",
+      "date": "2026-12-22",
+      "source": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "category": "People",
+      "status": "Opening",
+      "summary": "OpenAI announced a new Toronto office and plans to expand the Canadian team, saying it is hiring locally. The company did not specify a headcount target."
+    },
+    {
       "title": "SAP enters exclusive talks to acquire Pigment",
       "date": "2026-12-22",
       "source": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
@@ -153,6 +241,22 @@
       "category": "Policy",
       "status": "Reported",
       "summary": "AP reported that China warned of possible countermeasures after the US Congress passed legislation to tighten controls on advanced AI chips and chipmaking equipment. Implementation and impacts remain to be seen."
+    },
+    {
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "date": "2026-12-21",
+      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Anthropic launched Opus 5.6 and Sonnet 5.6 at their predecessors’ per-token prices, reporting improved coding and visual reasoning. Sonnet 5.6 becomes the free-plan default; some high-risk requests are subject to expanded safeguards."
+    },
+    {
+      "title": "OpenAI introduces Voyager partner program with GPT-Ada",
+      "date": "2026-12-21",
+      "source": "https://openai.com/index/voyager/",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "OpenAI introduced a program giving selected companies and research organizations early access to emerging capabilities, beginning with GPT-Ada, and collaborating on specialized technical applications. General public access to the model was not announced."
     },
     {
       "title": "micro1 agrees to acquire OpenHands for more than $100M",
@@ -1897,110 +2001,6 @@
       "category": "Deals",
       "status": "Completed",
       "summary": "Catch-up: AMD says it acquired the Warsaw robotics simulation company, expanding its software for testing robots before deployment. It did not disclose deal terms."
-    },
-    {
-      "title": "GitHub makes Copilot Fusion generally available",
-      "date": "2026-12-07",
-      "source": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "It picks models and workflows turn by turn. On Artificial Analysis’s Coding Agent Index v2.1, Fusion Max scored 60 at $4.13 per task vs. 58 at $12.61 for Claude Code with Opus 5.5 Max. Those are benchmark costs, not customer pricing."
-    },
-    {
-      "title": "Cognition launches Devin Red Teaming",
-      "date": "2026-12-07",
-      "source": "https://devin.ai/blog/red-teaming",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "The service runs authorized security tests, validates findings, and proposes code fixes. It brings remediation into the same product as testing."
-    },
-    {
-      "title": "Chainalysis buys Gen Labs and brings over its founding team",
-      "date": "2026-12-07",
-      "source": "https://www.chainalysis.com/blog/earning-trust-in-the-new-era-of-cyberthreats/",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "Chainalysis says all three founders and more than 30 engineering and product staff are joining to build AI security tools. It didn’t disclose deal terms."
-    },
-    {
-      "title": "Blaize names CFO Martín Costas interim CEO",
-      "date": "2026-12-07",
-      "source": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000097/ex991-blaizexpressreleaser.htm",
-      "category": "People",
-      "status": "Announced",
-      "summary": "The San Jose edge-AI chip company says co-founder Dinakar Munagala stepped down as CEO Dec 1 and resigned from the company and board Dec 3. Costas remains CFO; the company announced the change Dec 7."
-    },
-    {
-      "title": "HashiCorp investigates suspicious activity in its build systems",
-      "date": "2026-12-07",
-      "source": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "category": "Security",
-      "status": "Published",
-      "summary": "The company advised customers to temporarily pause automated upgrades while it investigates. Its advisory says it has found no evidence that published releases were compromised."
-    },
-    {
-      "title": "The New York Times sues SpaceXSI over Grok",
-      "date": "2026-12-07",
-      "source": "https://uk.marketscreener.com/news/new-york-times-sues-musk-s-spacexsi-for-copyright-infringement-over-ai-training-ce7851d3d18afe20",
-      "category": "Policy",
-      "status": "Reported",
-      "summary": "Reuters reports that the Times filed a copyright suit alleging Grok used its journalism without permission. The allegations have not been adjudicated."
-    },
-    {
-      "title": "Amazon confirms supervised robot delivery testing in Austin",
-      "date": "2026-12-07",
-      "source": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
-      "category": "Robotics",
-      "status": "Announced",
-      "summary": "Amazon says it is testing supervised deliveries with RIVR robots in Austin. It is a trial, not a general rollout."
-    },
-    {
-      "title": "Suno plans a badge for human-authored music",
-      "date": "2026-12-07",
-      "source": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Suno says it plans a human-authored badge and optional Liner Notes to give creators more ways to describe how music was made."
-    },
-    {
-      "title": "RapidFire AI reports $2.82M sold in a Form D",
-      "date": "2026-12-07",
-      "source": "https://filingflow.app/filings/0002016049-26-000002",
-      "category": "Funding",
-      "status": "Published",
-      "summary": "The filing lists approximately $2.82 million sold out of about $5.01 million offered. It does not establish that the full offering closed."
-    },
-    {
-      "title": "Meta says it will end data center NDAs for government officials",
-      "date": "2026-12-07",
-      "source": "https://runtimewire.com/article/meta-ends-data-center-ndas-after-louisiana-secrecy-deal-drew-a-congressional",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "Meta told RuntimeWire it would stop requiring such agreements of government officials. That does not establish that prior agreements have all been canceled."
-    },
-    {
-      "title": "Claude Code helped social scientists start more projects, not finish more papers",
-      "date": "2026-12-07",
-      "source": "https://www.anthropic.com/research/social-science-rct",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "In a randomized trial, researchers offered Claude Code started 14% more empirical projects than the control group. After six months, the study found no clear increase in papers they posted or submitted."
-    },
-    {
-      "title": "Goodfire brings Kimi safety monitoring to Baseten",
-      "date": "2026-12-07",
-      "source": "https://www.goodfire.com/research/kimi-k3-1-monitors",
-      "category": "Security",
-      "status": "Published",
-      "summary": "Baseten made Kimi K3.1 Pro available with Goodfire’s safety monitoring. Goodfire reports better detection in red-team tests; that does not establish how it performs in production."
-    },
-    {
-      "title": "Senator seeks Nvidia records on ballroom donation and chip exports",
-      "date": "2026-12-07",
-      "source": "https://www.hsgac.senate.gov/wp-content/uploads/2026-12-07-Letter-from-Senator-Blumenthal-to-Jensen-Huang.pdf",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "Sen. Richard Blumenthal requested more records from Nvidia after documents showed it raised its White House ballroom contribution from $5 million to $25 million before a 2025 decision on chip exports to China. The letter raises questions about the timing but does not establish a link."
     }
   ]
 }
