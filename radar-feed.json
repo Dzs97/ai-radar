@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-28T21:01:14.702Z",
+  "publishedAt": "2026-12-28T23:05:21.040Z",
   "stories": [
+    {
+      "title": "XPeng says its chip unit Xenith will supply external partners",
+      "date": "2026-12-28",
+      "source": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "CnEVPost reports that XPeng announced a cooperation agreement with Senior Intelligent Driving and Joynext to commercialize its Turing AI chip in industrial and transportation systems. A separate spin-off financing report is not confirmed by this announcement."
+    },
     {
       "title": "Codex Cloud adds live iPhone and iPad app previews",
       "date": "2026-12-28",
@@ -97,6 +105,22 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Antigravity Apps lets remote-agent sessions publish full-stack apps and APIs to Google Cloud Run, including hosted HTTPS URLs and optional database and sign-in. The feature applies to remote rather than local sessions."
+    },
+    {
+      "title": "Google DeepMind rolls out dedicated cryptanalysis safeguards for Gemini",
+      "date": "2026-12-27",
+      "source": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "category": "Security",
+      "status": "Published",
+      "summary": "DeepMind says it began adding safeguards to Gemini Carbon and Neon to limit misuse against common cryptographic systems, alongside a planned policy update. It says routine defensive security and educational uses remain supported."
+    },
+    {
+      "title": "SK hynix starts mass production of HBM4E memory",
+      "date": "2026-12-27",
+      "source": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "SK hynix announced mass production of its next-generation AI memory, with production-grade units available for customer qualification. The company reports speeds above 16Gbps per pin and plans to scale volume with demand."
     },
     {
       "title": "Mistral discloses unauthorized access to Vibe coding sandboxes",
@@ -219,6 +243,14 @@
       "summary": "Greptile introduced v6 and its automated code review benchmark, Validation Bench v0.1, covering 168 merged pull requests across 36 open-source repositories. Each has at least one serious bug; this is company-published evaluation, not independent production performance."
     },
     {
+      "title": "Avartha raises $7M to build real-time agent infrastructure",
+      "date": "2026-12-22",
+      "source": "https://avartha.ai/blog/avartha-raises-7m/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Georgia Tech researchers led by Amey Agrawal announced a $7M inception round led by Air Street Capital. Avartha is developing real-time agent infrastructure, starting with open-model voice agents and an inference engine built by its team."
+    },
+    {
       "title": "OpenAI announces Toronto office and local hiring",
       "date": "2026-12-22",
       "source": "https://openai.com/index/opening-an-openai-office-in-canada/",
@@ -235,12 +267,20 @@
       "summary": "SAP and Paris-based Pigment announced exclusive acquisition discussions. SAP intends to integrate the AI-native enterprise planning platform; terms were not disclosed in the joint announcement and the transaction is not closed."
     },
     {
-      "title": "China warns of countermeasures after US Congress passes chip-control package",
+      "title": "US chip-export package expected to become law without Trump's signature",
       "date": "2026-12-22",
-      "source": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e",
+      "source": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd",
       "category": "Policy",
       "status": "Reported",
-      "summary": "AP reported that China warned of possible countermeasures after the US Congress passed legislation to tighten controls on advanced AI chips and chipmaking equipment. Implementation and impacts remain to be seen."
+      "summary": "China warned of countermeasures after Congress passed the chip-control package on Dec 22. On Dec 27 Trump reversed his position and said he would allow it to become law unsigned; AP reports Jan 1 is the expected date, not a completed enactment."
+    },
+    {
+      "title": "DALPHA raises $35M Series A for models of human decisions",
+      "date": "2026-12-21",
+      "source": "https://dalpha.so/blog/dalpha-seriesa-news",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The Seoul enterprise AI company announced $35M in Series A funding to develop models that simulate human responses to business decisions. It plans to grow its research and engineering teams and computing infrastructure."
     },
     {
       "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
@@ -1961,46 +2001,6 @@
       "category": "Funding",
       "status": "Reported",
       "summary": "WIRED reports that DST Global led the Series A at a $500M valuation. Founder Denis Shilov previously worked on AI safety at Anthropic."
-    },
-    {
-      "title": "LSEG leads Reflexivity’s $52M Series C",
-      "date": "2026-12-08",
-      "source": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The investment expands an existing partnership to bring AI research tools to institutional investors. It’s a financing round, not an acquisition."
-    },
-    {
-      "title": "Microsoft urges Congress to set frontier AI safety rules",
-      "date": "2026-12-08",
-      "source": "https://apnews.com/article/d5b36b40e9086d99e62387ff016e37dc",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "Microsoft President Brad Smith called for federal limits on dangerous frontier AI capabilities. His remarks outlined proposals, not an enacted law."
-    },
-    {
-      "title": "Emergent launches tools for AI video and social media",
-      "date": "2026-12-08",
-      "source": "https://mtrustcompany.marketminute.com/article/bizwire-2026-12-8-emergent-launches-ai-video-agent-and-social-media-manager-giving-smbs-an-ai-marketing-team-to-build-and-grow-autonomous-businesses",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "The app builder announced a Video Agent and Social Media Manager to help small businesses create and distribute marketing content."
-    },
-    {
-      "title": "Instinct brings DoorDash ordering into its texting agent",
-      "date": "2026-12-07",
-      "source": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "Instinct’s CEO says users can link a DoorDash account and ask the agent by text to order meals, groceries or retail goods. It is an integration, not an acquisition."
-    },
-    {
-      "title": "AMD acquires Poland’s Robotec.ai",
-      "date": "2026-12-07",
-      "source": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "Catch-up: AMD says it acquired the Warsaw robotics simulation company, expanding its software for testing robots before deployment. It did not disclose deal terms."
     }
   ]
 }
