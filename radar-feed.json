@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-28T17:01:05.672Z",
+  "publishedAt": "2026-12-28T19:08:17.739Z",
   "stories": [
+    {
+      "title": "Figure's former chief engineer Kyle Edelberg joins Amazon robotics",
+      "date": "2026-12-28",
+      "source": "https://www.humanoidsdaily.com/news/kyle-edelberg-figure-amazon-chief-robotics-officer",
+      "category": "People",
+      "status": "Reported",
+      "summary": "Humanoids Daily reports that Figure AI's former chief engineer lists himself as a Chief Robotics Officer within Amazon on his personal website. His exact start date and team are not disclosed."
+    },
+    {
+      "title": "China submits comprehensive draft AI law for first reading",
+      "date": "2026-12-28",
+      "source": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html",
+      "category": "Policy",
+      "status": "Proposed",
+      "summary": "Xinhua reports that China's national legislature received an 81-article AI bill for its initial review, with tiered governance and lifecycle safety provisions. It remains a draft, not enacted law."
+    },
+    {
+      "title": "Pentagon decides to remove memory chipmaker CXMT from Section 1260H list",
+      "date": "2026-12-28",
+      "source": "https://public-inspection.federalregister.gov/2026-26493.pdf",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "The Defense Department's notice filed for public inspection Dec 28 says ChangXin Memory Technologies will be delisted following an August appeals-court decision. The action concerns the Section 1260H designation, not a repeal of unrelated export restrictions."
+    },
+    {
+      "title": "Ansible Galaxy remains offline after security incident",
+      "date": "2026-12-28",
+      "source": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Ansible community leadership confirmed a security incident affecting its public automation registry and says the site remains offline for investigation. The disclosure is a reminder of software-supply-chain dependencies; the scope of malicious distributed packages is not yet established."
+    },
+    {
+      "title": "Nvidia reportedly reorganizes chip-testing engineering teams",
+      "date": "2026-12-28",
+      "source": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
+      "category": "People",
+      "status": "Reported",
+      "summary": "Business Insider reports Nvidia restructured its System Level Test organization earlier in December, expanding director Liang Xue's responsibilities for product development engineering. Nvidia declined to comment; no layoffs were reported in the article."
+    },
+    {
+      "title": "Qwen Code adds a self-contained CLI build and interactive ACP sessions",
+      "date": "2026-12-28",
+      "source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Qwen Code v0.33.1 adds a build script for a standalone executable on supported macOS and Linux platforms and interactive ACP support for the local daemon and web shell."
+    },
     {
       "title": "Google Antigravity lets remote agents deploy web apps",
       "date": "2026-12-28",
@@ -9,6 +57,30 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Antigravity Apps lets remote-agent sessions publish full-stack apps and APIs to Google Cloud Run, including hosted HTTPS URLs and optional database and sign-in. The feature applies to remote rather than local sessions."
+    },
+    {
+      "title": "Anthropic says it disabled Claude Desktop device-inspection test",
+      "date": "2026-12-27",
+      "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+      "category": "Security",
+      "status": "Reported",
+      "summary": "Anthropic engineer Addy Osmani said a test on some Claude Desktop accounts to detect account farming and reselling had been switched off and did not read chats. Tom's Hardware reported a Dec 28 patch and said the full scope of telemetry remains unclear."
+    },
+    {
+      "title": "Nous Research's Hermes Agent trials scheduling offers and expands desktop controls",
+      "date": "2026-12-27",
+      "source": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Hermes Agent v1.1.2 adds a limited opt-in test that suggests repeating completed tasks on a schedule, plus desktop file version history and a review dialog for memory changes. Release notes specify Dec 27, with the tag published Dec 28 UTC."
+    },
+    {
+      "title": "Vercel Labs zerolang expands verifiable WebAssembly and binary checks",
+      "date": "2026-12-27",
+      "source": "https://github.com/vercel-labs/zerolang/releases/tag/v0.19.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Zerolang v0.19.0 expands verification of patched WebAssembly, adds verified utility routines and extends checks of binaries produced by other languages."
     },
     {
       "title": "FastAPI adds integrated MCP support",
@@ -25,6 +97,14 @@
       "category": "Models & tools",
       "status": "Preview",
       "summary": "The public beta routes between a curated model lineup, retaining session affinity for tool calls and warm caches. Routing decisions are visible in response metadata, and users can steer model selection in plain language."
+    },
+    {
+      "title": "Enflame proposes extending Tencent AI-chip supply terms through 2028",
+      "date": "2026-12-25",
+      "source": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales",
+      "category": "Compute",
+      "status": "Proposed",
+      "summary": "An Enflame filing says a Tencent affiliate accounted for RMB 2.165B in products and services through November, or 86.17% of comparable sales. Its board approved proposed supply terms covering deliveries through 2028, subject to shareholder approval."
     },
     {
       "title": "ByteDance’s former AI lead reportedly resigns",
@@ -1921,86 +2001,6 @@
       "category": "Policy",
       "status": "Published",
       "summary": "Sen. Richard Blumenthal requested more records from Nvidia after documents showed it raised its White House ballroom contribution from $5 million to $25 million before a 2025 decision on chip exports to China. The letter raises questions about the timing but does not establish a link."
-    },
-    {
-      "title": "Color launches with $12.5M for a consumer voice assistant",
-      "date": "2026-12-07",
-      "source": "https://www.axios.com/pro/all-deals/2026/12/07/color-voice-ai-seed",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "CEO Kevin Jiang told Axios that Color launched with $12.5 million in seed funding to build a voice assistant for everyday tasks. Axios puts the San Francisco startup’s valuation at $50 million."
-    },
-    {
-      "title": "Meta brings its Muse personal agent to the EU",
-      "date": "2026-12-07",
-      "source": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Meta made Muse available to adults in the EU on iOS, Android and the web, with WhatsApp access and local service partners. Support for Meta’s AI glasses is planned, not live."
-    },
-    {
-      "title": "Perplexity details how it uses agents for security operations",
-      "date": "2026-12-07",
-      "source": "https://www.perplexity.ai/sr-Latn/hub/blog/how-perplexity-defends-at-machine-speed",
-      "category": "Security",
-      "status": "Published",
-      "summary": "Perplexity says agents handle most of its security operations, including alert triage and pull-request review, while consequential actions still require human approval. It also described Bumblebee, its open-source tool for inventorying software on endpoints and servers."
-    },
-    {
-      "title": "House committees release Nvidia counsel’s full testimony",
-      "date": "2026-12-07",
-      "source": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
-      "category": "Policy",
-      "status": "Published",
-      "summary": "The Dec. 2 transcript is now public. Tim Teter said he told Jensen Huang immediately after putting Megaspeed on Nvidia’s no-sell list in October 2025. The release is new evidence, not a change to export rules."
-    },
-    {
-      "title": "General Inference raises A$7.6M to run AI on existing computers",
-      "date": "2026-12-07",
-      "source": "https://generalinference.xyz/news/seed-round/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Blackbird led the US$5M seed round for the Sydney startup. Its software pools compute across machines businesses already own. The company says it is hiring AI researchers and systems and product engineers in Australia."
-    },
-    {
-      "title": "Cohere releases two open-weight transcription models",
-      "date": "2026-12-07",
-      "source": "https://cohere.com/blog/transcribe-2",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Transcribe 2 and its smaller Nano variant cover 14 languages and add word-level timestamps. Both are Apache 2.0, so teams can run them themselves rather than send audio to a hosted API."
-    },
-    {
-      "title": "Vietnam’s AI Hay raises new funding for consumer agents",
-      "date": "2026-12-07",
-      "source": "https://news.tuoitre.vn/vietnamese-ai-startup-raises-fresh-funding-led-by-singapore-based-fund-as-user-base-nearly-triples-103261207185112499.htm",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Gentree Fund led the new round. It brings AI Hay’s total funding above $26M; the startup didn’t disclose the size of this round. It plans to expand from Vietnamese-language answers into multi-step tasks."
-    },
-    {
-      "title": "Datmos announces acquisition of applied-AI firm TrueHorizon AI",
-      "date": "2026-12-07",
-      "source": "https://www.newswire.ca/news-releases/a-canadian-tech-company-continues-its-north-american-expansion-898128034.html",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "The Canadian commerce technology firm announced it is combining with the U.S. company, which builds and deploys AI for businesses. The release did not disclose deal terms."
-    },
-    {
-      "title": "OpenAI, Notion, Microsoft and Nvidia back portable agent context",
-      "date": "2026-12-07",
-      "source": "https://interoperable-context.org/letter",
-      "category": "Models & tools",
-      "status": "Announced",
-      "summary": "The four companies pledged to adopt or extend common ways to share agent skills, instructions, documents and knowledge across tools. It’s a standards commitment, not a universal transfer feature for chats or memory."
-    },
-    {
-      "title": "Viktor raises $100M at a $2B valuation",
-      "date": "2026-12-07",
-      "source": "https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "DST Global led the Series B. The Warsaw startup also launched Viktor Jobs, which lets teams delegate multi-step work, and says it plans to hire across engineering, product and go-to-market."
     }
   ]
 }
