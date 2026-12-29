@@ -47,7 +47,8 @@ const BLIP_STYLE = '.radar-blip{cursor:pointer;visibility:hidden;opacity:0}'
   + '.radar-blip:hover .blip-dot{stroke:var(--ink);stroke-width:2}'
   + '@media screen and (prefers-reduced-motion:no-preference){.radar-running .radar-blip{animation:blip-flash .65s ease-out 1 forwards}' + BLIP_DELAYS + '}'
   + '@keyframes blip-flash{0%{visibility:visible;opacity:0}14%{visibility:visible;opacity:1}95%{visibility:visible;opacity:0}100%{visibility:hidden;opacity:0}}';
-const STYLE = CSS + EXTRA + THEME_STYLE + FILTER_LAYOUT + CATEGORY_STYLE + SWEEP_STYLE + BLIP_STYLE + '.source-directory-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px 26px;padding:14px 22px}.source-directory-groups h3{margin:0 0 6px;font:600 14px/1.4 var(--mono)}.source-directory .source-note{margin:0;padding:0 22px 16px}.source-directory-groups ul{margin:0}.source-directory-groups li{padding:3px 0;font-size:14px}.source-directory-groups li a{display:inline-block;overflow-wrap:anywhere}';
+const GTM_FILTER_STYLE = '.navigation nav .nav-filter{appearance:none;border:0;padding:0;background:transparent;color:var(--link);cursor:pointer;font:700 12px/1.45 var(--mono);white-space:nowrap;text-align:left}.navigation nav .nav-filter[aria-pressed="true"]{text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:2px;color:var(--accent-ink)}.navigation nav .nav-filter:hover{text-decoration:underline}@media(max-width:720px){.navigation nav .nav-filter{white-space:normal}}';
+const STYLE = CSS + EXTRA + THEME_STYLE + FILTER_LAYOUT + CATEGORY_STYLE + SWEEP_STYLE + BLIP_STYLE + GTM_FILTER_STYLE + '.source-directory-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px 26px;padding:14px 22px}.source-directory-groups h3{margin:0 0 6px;font:600 14px/1.4 var(--mono)}.source-directory .source-note{margin:0;padding:0 22px 16px}.source-directory-groups ul{margin:0}.source-directory-groups li{padding:3px 0;font-size:14px}.source-directory-groups li a{display:inline-block;overflow-wrap:anywhere}';
 
 const SCRIPT = String.raw`(() => {
   const themeSwitch = document.querySelector('#theme-switch');
@@ -80,15 +81,18 @@ const SCRIPT = String.raw`(() => {
     hero = document.querySelector('.edition-main'), index = document.querySelector('.digest-index'),
     feed = document.querySelector('.feed'), archive = document.querySelector('.archive'),
     editions = [...archive.querySelectorAll('details')], stories = [...document.querySelectorAll('[data-story]')];
+  const gtmMovements = document.querySelector('#gtm-movements');
+  const gtmValue = 'gtm-movements';
   let active = false, previous = new Set();
   function apply() {
     const terms = q.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     const selected = category.value;
+    gtmMovements?.setAttribute('aria-pressed', String(selected === gtmValue));
     const filtering = !!(terms.length || selected);
     if (filtering && !active) previous = new Set(editions.filter(e => e.open));
     let count = 0;
     for (const story of stories) {
-      const match = (!selected || story.dataset.category === selected)
+      const match = (!selected || (selected === gtmValue ? story.dataset.gtmMovement === 'true' : story.dataset.category === selected))
         && terms.every(word => story.textContent.toLocaleLowerCase().includes(word));
       story.hidden = !match;
       if (match) count++;
@@ -116,6 +120,13 @@ const SCRIPT = String.raw`(() => {
     talentNews.addEventListener('click', () => {
       q.value = '';
       category.value = 'People';
+      apply();
+    });
+  }
+  if (gtmMovements) {
+    gtmMovements.hidden = false;
+    gtmMovements.addEventListener('click', () => {
+      category.value = category.value === gtmValue ? '' : gtmValue;
       apply();
     });
   }
@@ -201,11 +212,25 @@ function meta(row) {
     + (row.status ? '<span class="category-status"> · ' + e(row.status) + '</span>' : '');
 }
 
+// Cross-category view of explicitly described commercial talent movements, not product or funding news.
+export function isGtmMovement(row) {
+  const title = String(row.title ?? '');
+  const text = (title + ' ' + (row.summary ?? '')).replace(/[‐‑‒–—]/g, '-');
+  const commercial = /\b(?:GTM|go[- ]to[- ]market|sales|marketing|CMO|CRO|chief (?:revenue|commercial|marketing|growth|customer) officer|revenue operations|revops|commercial (?:team|organi[sz]ation|leadership|leader|director|executive|head|officer|roles?)|growth (?:lead|head|director|executive|team|roles?)|(?:head|VP|vice president|director) of growth|business development|customer success|account executives?|sales development|channel (?:sales|partners?)|partnerships? (?:lead|head|director|team|roles?))\b/i;
+  const movement = /\b(?:join(?:s|ed|ing)?|hire(?:s|d)?|hiring|appoint(?:s|ed|ment|ments)?|promot(?:e|es|ed|ion|ions)|depart(?:s|ed|ure|ures)?|resign(?:s|ed|ation)?|steps? down|stepping down|left|leaves?|leaving|moves?|moving|takes? [^.!?]{0,80}?(?:role|position|job)|(?:posts?|lists?|opens?|advertises?) [^.!?]{0,60}?(?:roles?|jobs?|positions?)|new (?:role|position)|launch(?:es|ed)? (?:a |the )?(?:new )?(?:sales|GTM|commercial|marketing) team|named|names|job openings?|open roles?|openings?|recruit(?:s|ed|ing|ment)?|reorgani[sz](?:e|es|ed|ation)|restructur(?:e|es|ed|ing)|layoffs?|lays? off|laying off|laid off|job cuts?|headcount reduction|eliminat(?:e|es|ed|ion)|cut(?:s|ting)? (?:jobs|staff|positions|roles|headcount)|new (?:head|chief|VP|vice president|director|leader)|team (?:expansion|reductions?))\b/i;
+  if (!commercial.test(text) || !movement.test(text)) return false;
+  if (row.category === 'People' || row.category === 'Hiring signal') return true;
+  // Non-people stories qualify only when the headline itself denotes a commercial personnel/team change.
+  const teamChange = /\b(?:team|staff|leadership|headcount|organi[sz]ation|employees|jobs|roles?|VP|vice president|chief|head|director|officer|CRO|CMO|executive)\b/i;
+  return commercial.test(title) && movement.test(title) && teamChange.test(title);
+}
+const gtmAttr = row => isGtmMovement(row) ? ' data-gtm-movement="true"' : '';
+
 function article(row, lead = false, number = 0) {
   const classes = lead ? 'lead' : 'story';
   const heading = lead ? 'h2' : 'h3';
   const byline = [row.organizations, row.people].filter(Boolean).join(' · ');
-  return '<article class="' + classes + '" id="story-' + e(row.id) + '" tabindex="-1" data-story data-category="' + e(row.category) + '">'
+  return '<article class="' + classes + '" id="story-' + e(row.id) + '" tabindex="-1" data-story data-category="' + e(row.category) + '"' + gtmAttr(row) + '>'
     + '<div class="card-meta"><span class="kicker">' + (lead ? '<i class="dot category-marker" aria-hidden="true"></i> ' : '') + meta(row) + '</span>'
     + (number ? '<span class="story-number" aria-hidden="true">' + String(number).padStart(2, '0') + '</span>' : '') + '</div>'
     + '<' + heading + '>' + e(row.title) + '</' + heading + '>'
@@ -215,7 +240,7 @@ function article(row, lead = false, number = 0) {
 }
 
 function archiveItem(row) {
-  return '<li class="earlier-story" data-story data-category="' + e(row.category) + '"><span class="kicker">' + meta(row) + '</span>'
+  return '<li class="earlier-story" data-story data-category="' + e(row.category) + '"' + gtmAttr(row) + '><span class="kicker">' + meta(row) + '</span>'
     + '<h3>' + e(row.title) + '</h3><p>' + e([row.summary, row.organizations, row.people].filter(Boolean).join(' · ')) + '</p>' + source(row) + '</li>';
 }
 
@@ -762,7 +787,9 @@ export function render({ rows, checked, more }, config) {
       + '<aside class="digest-index" aria-label="Story index"><span class="kicker">Feed navigation</span><h2>Recently logged</h2><ol>' + index + '</ol></aside></div>'
       + '<div class="feed">' + latest.slice(1).map((row, i) => article(row, false, i + 2)).join('') + '</div>'
     : '<p class="notice">No stories have been logged yet.</p>';
-  const options = categories.map(cat => '<option value="' + e(cat) + '">' + e(cat) + ' (' + counts.get(cat) + ')</option>').join('');
+  const gtmCount = rows.filter(isGtmMovement).length;
+  const options = '<option value="gtm-movements">GTM/Sales movements (' + gtmCount + ')</option>'
+    + categories.map(cat => '<option value="' + e(cat) + '">' + e(cat) + ' (' + counts.get(cat) + ')</option>').join('');
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
     + '<meta name="robots" content="noindex, nofollow, noarchive"><title>AI Radar</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>' + STYLE + '</style></head><body id="top">'
     + '<a class="skip" href="#latest">Skip to latest stories</a><header class="wrap top"><div class="intro">'
@@ -770,7 +797,7 @@ export function render({ rows, checked, more }, config) {
     + '<button class="theme-switch" id="theme-switch" type="button" aria-pressed="false" hidden>Dark mode</button></div>'
     + mast(latest.slice(0, BLIP_POSITIONS.length)) + '<div class="navigation"><nav aria-label="Sections"><a href="#latest">Latest stories</a><a href="#archive">Archive</a>'
     + (categories.includes('People') ? '<a id="talent-news" href="#latest" hidden>Talent news</a>' : '')
-    + '<a href="#sources">Sources</a></nav>'
+    + '<button class="nav-filter" type="button" id="gtm-movements" aria-pressed="false" hidden>GTM/Sales movements</button><a href="#sources">Sources</a></nav>'
     + '<form class="search" id="search" role="search"><label class="sr-only" for="q">Find stories</label><input id="q" type="search" autocomplete="off" placeholder="Search stories">'
     + '<label class="sr-only" for="category">Story category</label><select id="category"><option value="">All categories (' + rows.length + ')</option>' + options
     + '</select><button type="button" id="clear" hidden>Clear</button></form></div></header>'
