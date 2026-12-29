@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-28T23:05:21.040Z",
+  "publishedAt": "2026-12-29T00:59:40.729Z",
   "stories": [
+    {
+      "title": "Vercel's zerolang adds portable execution and proof checks for agent-written code",
+      "date": "2026-12-28",
+      "source": "https://github.com/vercel-labs/zerolang/releases/tag/v0.20.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Version 0.20.0 expands portable native execution on macOS, Windows and Linux, verified utility routines, fuzzing, and evidence-carrying proof checks. This is another example of agent tooling shifting toward verifiable outputs."
+    },
+    {
+      "title": "Meta researchers release Stem Fission audio-separation model weights and code",
+      "date": "2026-12-28",
+      "source": "https://github.com/facebookresearch/stem-fission",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "The research team publicly announced open weights and inference code under the MIT license. The release includes large and smaller audio-separation models and a vocal dereverberation model; this is a research release, not a commercial product rollout."
+    },
     {
       "title": "XPeng says its chip unit Xenith will supply external partners",
       "date": "2026-12-28",
@@ -1985,22 +2001,6 @@
       "category": "Policy",
       "status": "Announced",
       "summary": "The European Commission brought both services under the Digital Markets Act. Amazon and Microsoft have six months to comply with the applicable rules."
-    },
-    {
-      "title": "Inco AI raises $45M for faster inference",
-      "date": "2026-12-08",
-      "source": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "TechCrunch reports a seed round led by B Capital, E14 and Tectonic. The Palo Alto startup uses agents to tune how models run on different hardware."
-    },
-    {
-      "title": "White Circle raises $60M for independent AI safety testing",
-      "date": "2026-12-08",
-      "source": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
-      "category": "Funding",
-      "status": "Reported",
-      "summary": "WIRED reports that DST Global led the Series A at a $500M valuation. Founder Denis Shilov previously worked on AI safety at Anthropic."
     }
   ]
 }
