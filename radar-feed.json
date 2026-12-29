@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-29T21:03:02.199Z",
+  "publishedAt": "2026-12-29T23:04:33.436Z",
   "stories": [
+    {
+      "title": "ByteDance launches SeedWorld 1.0 Preview",
+      "date": "2026-12-29",
+      "source": "https://seed.bytedance.com/en/seedworld",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "ByteDance Seed announced an interactive world model that lets users control scene layout, object movement, camera paths and event rules while generating synchronized audio and visuals. The preview is invite-only for enterprise partners; its benchmark and robotics improvements are reported by the team."
+    },
+    {
+      "title": "Moore Threads unveils AI training and inference GPUs plus a 96 GB local-AI card",
+      "date": "2026-12-29",
+      "source": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "China's Moore Threads introduced the S6000 for training, T1000 for inference and S180 graphics card with 96 GB of memory. Its regulatory filing says the new products are in customer discussions, with no sales revenue yet and commercial validation pending for the proposed large cluster."
+    },
+    {
+      "title": "Kanti AI open-sources a 254 KB neural text-to-speech engine",
+      "date": "2026-12-29",
+      "source": "https://github.com/kantiai/kanti-tts",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Kanti Tiny, showcased on Hacker News, fits English neural speech weights, dictionary and a C99 engine into about 254 KB under Apache 2.0. It runs on an ESP32-C3 microcontroller, although the team's demonstration is slower than real time; faster board estimates have not been hardware-verified."
+    },
     {
       "title": "Qwen Code 0.34.0 adds MCP recovery and background agent management",
       "date": "2026-12-29",
@@ -97,6 +121,14 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Ant Group-founded Robbyant said it raised RMB 6B (about $840M) from more than 20 investors to develop robotics foundation models and accelerate commercial deployment. No valuation was disclosed; announcement dated Dec 29 in Asia."
+    },
+    {
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia servers",
+      "date": "2026-12-28",
+      "source": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Singapore police said Megaspeed was charged on December 28 over an alleged conspiracy involving 576 servers worth about US$161.84 million. The investigation remains ongoing; charges are not a conviction."
     },
     {
       "title": "Proofpoint completes $6.3B Varonis acquisition",
@@ -321,6 +353,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Antigravity Apps lets remote-agent sessions publish full-stack apps and APIs to Google Cloud Run, including hosted HTTPS URLs and optional database and sign-in. The feature applies to remote rather than local sessions."
+    },
+    {
+      "title": "Researchers publish a tool-call-based audit method for model distillation claims",
+      "date": "2026-12-27",
+      "source": "https://arxiv.org/abs/2612.43650",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "A new preprint proposes comparing stylistic choices in agent tool calls to identify possible teacher-model influence using public outputs and released weights. The authors report correctly classifying 158 test students; this is a statistical attribution method, not proof of illicit distillation by any specific lab."
     },
     {
       "title": "Google DeepMind rolls out dedicated cryptanalysis safeguards for Gemini",
@@ -1961,46 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Moonshots Capital led the seed round. Crystil attributes AI usage and spend to individual teams and customers; the company says it will use the round to expand its go-to-market team."
-    },
-    {
-      "title": "Diagrid previews resumable agents on Amazon Bedrock",
-      "date": "2026-12-08",
-      "source": "https://docs.dev.diagrid.io/integrations/aws-bedrock-agentcore/",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Diagrid’s integration with AgentCore Runtime lets long-running agents resume after interruptions without rerunning completed steps. It’s a preview, not general availability."
-    },
-    {
-      "title": "Dotfile raises $12M for compliance automation",
-      "date": "2026-12-08",
-      "source": "https://www.dotfile.com/resources/dotfile-raises-12-million-series-a",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Proofpoint Capital and Companyon Ventures led the French startup’s Series A. Dotfile builds tools for businesses to verify customers and monitor financial-crime risk."
-    },
-    {
-      "title": "Legora names Faisal Hassan to lead its Middle East, Türkiye and Africa business",
-      "date": "2026-12-08",
-      "source": "https://legora.com/newsroom/legora-appoints-faisal-hassan-as-regional-vice-president-for-the-middle-east-t%C3%BCrkiye-and-africa",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Legora named Faisal Hassan regional vice president for the Middle East, Türkiye and Africa. His remit includes go-to-market and growing a Dubai-based team, including coverage for both French- and English-speaking Africa."
-    },
-    {
-      "title": "LiteLLM announces $24.7M in financing led by Kleiner Perkins",
-      "date": "2026-12-08",
-      "source": "https://www.kleinerperkins.com/perspectives/litellm-the-worlds-most-popular-ai-gateway/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Kleiner Perkins and LiteLLM announced $24.7 million on December 8. LiteLLM builds a gateway through which platform teams can route requests across models and manage use."
-    },
-    {
-      "title": "Mecka raises $126M for robotics data",
-      "date": "2026-12-08",
-      "source": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Lightspeed led the Series C at a $1.4B valuation, about two months after Mecka’s Series B. Mecka builds real-world training data and evaluates robots in commercial settings."
     }
   ]
 }
