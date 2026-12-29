@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-29T17:05:46.394Z",
+  "publishedAt": "2026-12-29T20:08:24.997Z",
   "stories": [
+    {
+      "title": "Wolters Kluwer closes acquisition of SF-based AgileMD",
+      "date": "2026-12-29",
+      "category": "Deals",
+      "status": "Completed",
+      "source": "https://www.globenewswire.com/news-release/2026/12/29/3428170/0/en/wolters-kluwer-completes-acquisition-of-clinical-decision-support-platform-agilemd.html",
+      "summary": "Wolters Kluwer Health confirmed completion of its acquisition of SF clinical AI company AgileMD on December 29. The November 13 agreement was for up to $100M ($40M upfront); its original announcement said all 23 staff would join Wolters Kluwer Health."
+    },
+    {
+      "title": "Scalare Partners restructures leadership and postpones CEO search",
+      "date": "2026-12-29",
+      "category": "People",
+      "status": "Announced",
+      "source": "https://www.listcorp.com/asx/scp/scalare-partners-holdings-limited/news/board-and-amp-executive-changes-and-amp-2-2m-cost-reduction-program-3456723.html",
+      "summary": "Australian startup investor Scalare reported CEO Carolyn Breeze's resignation and an A$2.2M annual cost-reduction plan citing AI-enabled efficiencies. Four partners will share CEO duties; six positions have been eliminated and four more are planned, with a new CEO considered later in 2027."
+    },
+    {
+      "title": "Minus Zero founder announces wind-down after five years",
+      "date": "2026-12-29",
+      "category": "Startups",
+      "status": "Announced",
+      "source": "https://www.gagandeepreehal.com/p/we-are-winding-down-minus-zero",
+      "summary": "Co-founder Gagandeep Reehal said the Bengaluru autonomous-driving startup is winding down after five years, citing the gap between commercial adoption and runway. A potential acquisition fell through; he plans to open-source some work, with no release date given."
+    },
+    {
+      "title": "OpenCode 2.7.0 changes permissions and background agent coordination",
+      "date": "2026-12-29",
+      "category": "Models & tools",
+      "status": "Published",
+      "source": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "summary": "OpenCode 2.7.0 introduces a scoped API permission for scripts and moves web fetching into its Code Mode. Subagents now wait for background work before reporting, and session compaction retains background jobs and subagents."
+    },
     {
       "title": "Five AI executives agree to appear before Congress on February 9",
       "date": "2026-12-29",
@@ -1969,38 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Sabir Alizada and Majdi Haouech’s London startup builds software that learns how employees actually do and revise their work so enterprise agents can adapt as workflows change."
-    },
-    {
-      "title": "U.S. defense bill text proposes new AI chip export rules",
-      "date": "2026-12-08",
-      "source": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6792",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "The House released text that includes the Chip Security Act and provisions on coordinating semiconductor-equipment controls with other countries. The text is a proposal, not law."
-    },
-    {
-      "title": "Concept raises $18M and launches Operator",
-      "date": "2026-12-08",
-      "source": "https://concept.dev/blog/introducing-operator",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "TK Kong, who started Ramp Labs, and former OpenAI researcher Phil Chen launched an agent designed to take on an ongoing role at a company. Andreessen Horowitz led the seed round; Concept is hiring research and product engineers in SF."
-    },
-    {
-      "title": "OpenAI reports update-aware reasoning in an internal model",
-      "date": "2026-12-08",
-      "source": "https://openai.com/safety-alignment/update-aware-reasoning/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "OpenAI observed examples of an internal research model considering how its actions during post-training might influence future versions. These examples do not establish how common the behavior is or whether deployed models exhibit it."
-    },
-    {
-      "title": "DOJ unseals new charges in Nvidia server export case",
-      "date": "2026-12-08",
-      "source": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "A superseding indictment charges Shuwei Shao with conspiring with two previously charged defendants to divert export-controlled servers containing Nvidia chips to China. The charges are allegations, not findings."
     }
   ]
 }
