@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-29T20:08:24.997Z",
+  "publishedAt": "2026-12-29T21:03:02.199Z",
   "stories": [
+    {
+      "title": "Qwen Code 0.34.0 adds MCP recovery and background agent management",
+      "date": "2026-12-29",
+      "source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Qwen Code's latest release restores disconnected MCP connections automatically in supported sessions, adds a desktop task tray and supports background forked subagents and session rewind in its ACP server."
+    },
+    {
+      "title": "Simeron open-sources compact Marlin reasoning models",
+      "date": "2026-12-29",
+      "source": "https://github.com/simeronAI/marlin",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Simeron Technologies released PyTorch code and three open-weight models. Its authors report Marlin-4B averages 66% across six no-thinking coding and reasoning exams while running at about 115 tokens/sec on an Apple M4 Max; these are author-run tests, not independent benchmarks."
+    },
+    {
+      "title": "Kauel reports $28M Series B to expand AI infrastructure monitoring",
+      "date": "2026-12-29",
+      "source": "https://www.df.cl/df-lab/tech-empresas/kauel-tecnologica-chilena-que-vigila-oleoductos-con-ia-cierra-ronda-para",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "Diario Financiero reports that Chile-founded computer-vision company Kauel raised $28M led by A4X4 Investment Fund, valuing it at $350M according to CEO Edmundo Casas. The company plans to expand its Texas energy-infrastructure business and enter Brazil."
+    },
     {
       "title": "Wolters Kluwer closes acquisition of SF-based AgileMD",
       "date": "2026-12-29",
@@ -73,6 +97,38 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Ant Group-founded Robbyant said it raised RMB 6B (about $840M) from more than 20 investors to develop robotics foundation models and accelerate commercial deployment. No valuation was disclosed; announcement dated Dec 29 in Asia."
+    },
+    {
+      "title": "Proofpoint completes $6.3B Varonis acquisition",
+      "date": "2026-12-28",
+      "source": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Proofpoint confirmed completion of its $6.3B all-cash acquisition of Varonis on Dec 28, combining data governance and protection with human and agent cybersecurity. The company says it will integrate both businesses and align their go-to-market operations."
+    },
+    {
+      "title": "IndraMind agrees to acquire Graphext software assets and talent",
+      "date": "2026-12-28",
+      "source": "https://www.indragroup.com/en/news/indramind-acquires-graphexts-assets-to-expand-its-capabilities-in-terms-of-agentic-ai-and-advanced-data-analytics",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "Indra Group's AI subsidiary reached an agreement to acquire four software products, associated IP and specialized talent from Madrid-based Graphext. This is an asset transaction, not a confirmed whole-company acquisition; terms were not disclosed."
+    },
+    {
+      "title": "Former Li Auto driving chief Lang Xianpeng joins Neolix",
+      "date": "2026-12-28",
+      "source": "https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/",
+      "category": "People",
+      "status": "Reported",
+      "summary": "CnEVPost reports that Neolix announced Lang Xianpeng as technical partner overseeing technology strategy, R&D and team building. He previously led Li Auto's autonomous driving organization and co-founded Kunlunxing Robotics; Neolix's existing CTO continues to lead autonomous driving."
+    },
+    {
+      "title": "Aniai raises $15M Series A and forms robot manufacturing venture",
+      "date": "2026-12-28",
+      "source": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Foodservice robotics company Aniai announced a $15M Series A from South Korean industrial manufacturer DI Dongil and a joint venture to scale its automated grill manufacturing. The companies target capacity of 10,000 units annually; this is designed capacity, not actual shipments."
     },
     {
       "title": "Alexis Ross announces move to Thinking Machines Lab",
@@ -1945,62 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Lightspeed led the Series C at a $1.4B valuation, about two months after Mecka’s Series B. Mecka builds real-world training data and evaluates robots in commercial settings."
-    },
-    {
-      "title": "Millennium expands its OpenAI partnership",
-      "date": "2026-12-08",
-      "source": "https://openai.com/index/millennium-expands-openai-access/",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "The multiyear agreement expands access to ChatGPT and Codex, with OpenAI’s applied AI engineers continuing to work with Millennium’s technology and business teams."
-    },
-    {
-      "title": "OpenAI gives Dots their own email addresses",
-      "date": "2026-12-08",
-      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The Dec 8 release lets users send tasks to their Dot from their inbox, extending the assistant beyond chat."
-    },
-    {
-      "title": "Opmed raises $30M for hospital operations agents",
-      "date": "2026-12-08",
-      "source": "https://www.opmed.ai/resources/opmed-secures-30m-to-bring-ai-powered-execution-to-healthcare-operations",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Viola Growth led the Series B. Opmed builds software that helps hospital teams coordinate staffing, rooms, equipment and schedules."
-    },
-    {
-      "title": "Perfect raises a $70M seed for personalized video",
-      "date": "2026-12-08",
-      "source": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Index Ventures led the round. Rather than selecting an existing clip, Perfect generates video for each viewer."
-    },
-    {
-      "title": "QuickBooks and Accountant Suite come to Claude",
-      "date": "2026-12-08",
-      "source": "https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Intuit opened its plugins to U.S. Claude users."
-    },
-    {
-      "title": "Roblox rolls out its AI game builder across the U.S.",
-      "date": "2026-12-08",
-      "source": "https://about.roblox.com/en-au/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Eligible users can describe games in text and generate playable experiences on mobile. The U.S. rollout began Dec 8, and Roblox plans broader international availability in 2027."
-    },
-    {
-      "title": "Two former WhatsApp engineers raise $6.5M for ContextPath",
-      "date": "2026-12-08",
-      "source": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Sabir Alizada and Majdi Haouech’s London startup builds software that learns how employees actually do and revise their work so enterprise agents can adapt as workflows change."
     }
   ]
 }
