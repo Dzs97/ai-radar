@@ -622,6 +622,117 @@ const SOURCE_GROUPS = [
         "https://news.ycombinator.com/submitted?id=whoishiring"
       ]
     ]
+  ],
+  [
+    "GTM, growth & sales",
+    [
+      [
+        "The CRO Report",
+        "https://thecroreport.com/"
+      ],
+      [
+        "GTMnow",
+        "https://gtmnow.com/tag/newsletter/"
+      ],
+      [
+        "SaaStr",
+        "https://www.saastr.com/blog/"
+      ],
+      [
+        "CRN",
+        "https://www.crn.com/news"
+      ],
+      [
+        "SiliconANGLE",
+        "https://siliconangle.com/"
+      ],
+      [
+        "The SaaS News",
+        "https://www.thesaasnews.com/"
+      ],
+      [
+        "Business Wire",
+        "https://www.businesswire.com/newsroom"
+      ],
+      [
+        "Growth Unhinged",
+        "https://www.growthunhinged.com/"
+      ],
+      [
+        "First Round Review",
+        "https://review.firstround.com/"
+      ],
+      [
+        "MKT1",
+        "https://newsletter.mkt1.co/"
+      ],
+      [
+        "Bessemer Atlas",
+        "https://www.bvp.com/atlas/"
+      ],
+      [
+        "Lenny’s Podcast",
+        "https://www.lennysnewsletter.com/podcast"
+      ],
+      [
+        "ICONIQ State of GTM",
+        "https://www.iconiq.com/growth/reports/state-of-go-to-market-2026"
+      ],
+      [
+        "The Bridge Group",
+        "https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics"
+      ],
+      [
+        "RepVue Cloud Sales Index",
+        "https://www.repvue.com/cloud-index"
+      ]
+    ]
+  ],
+  [
+    "Employee sentiment (discovery only)",
+    [
+      [
+        "Blind – Layoffs",
+        "https://www.teamblind.com/channels/Layoffs"
+      ],
+      [
+        "Fishbowl",
+        "https://www.fishbowlapp.com/directory/categories"
+      ],
+      [
+        "Reddit – r/Layoffs",
+        "https://www.reddit.com/r/Layoffs/"
+      ],
+      [
+        "Reddit – r/cscareerquestions",
+        "https://www.reddit.com/r/cscareerquestions/"
+      ],
+      [
+        "Reddit – r/sales",
+        "https://www.reddit.com/r/sales/"
+      ],
+      [
+        "Glassdoor",
+        "https://www.glassdoor.com/Reviews/index.htm"
+      ]
+    ]
+  ],
+  [
+    "Workforce data (public research; licensed feeds not connected)",
+    [
+      [
+        "Live Data Technologies",
+        "https://www.livedatatechnologies.com/products"
+      ],
+      [
+        "Pave",
+        "https://www.pave.com/products/market-data-methodology"
+      ],
+      [
+        "Harmonic",
+        "https://harmonic.ai/"
+      ]
+    ]
   ]
 ];
 
