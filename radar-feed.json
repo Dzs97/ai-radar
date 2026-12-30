@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T17:02:04.439Z",
+  "publishedAt": "2026-12-30T19:02:58.854Z",
   "stories": [
+    {
+      "title": "Musk says Claude access restored after reported SpaceX distillation dispute",
+      "date": "2026-12-30",
+      "source": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "The New York Times reported that SpaceX engineers used Claude outputs to train Grok. Musk says access was temporarily suspended during a dispute, restored within days, and Tesla signed a long-term Anthropic usage agreement last week; the underlying allegation and agreement terms are not independently confirmed."
+    },
+    {
+      "title": "Pudu Robotics raises about $150M at above $2B valuation",
+      "date": "2026-12-30",
+      "source": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "The company announced funding for product development, research, manufacturing, supply chain and global operations. It reports more than 150,000 robots shipped and operations spanning over 100 countries and regions."
+    },
     {
       "title": "Firecrawl is hiring technical GTM and deployment roles in SF",
       "date": "2026-12-30",
@@ -1985,22 +2001,6 @@
       "category": "Markets",
       "status": "Published",
       "summary": "Its July 2026 ChatGPT and Codex sample put electricity at 0.33 Wh for the median request and 2.9 Wh on average. This is company analysis of inference, not a full footprint including training or hardware."
-    },
-    {
-      "title": "Perimeter Compute announces $41M seed for distributed inference hubs",
-      "date": "2026-12-09",
-      "source": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company announced a $41M seed led by Prelude Ventures. It plans to deploy inference capacity in commercial buildings with available electrical capacity."
-    },
-    {
-      "title": "Pew finds U.S. views of AI turned more negative",
-      "date": "2026-12-09",
-      "source": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "The share of Americans expecting AI to harm the environment over the next 20 years rose from 25% in 2024 to 52% in 2026 in Pew’s survey."
     }
   ]
 }
