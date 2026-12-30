@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T08:59:59.306Z",
+  "publishedAt": "2026-12-30T11:05:00.711Z",
   "stories": [
+    {
+      "title": "SK Hynix plans €6.53B purchase of ASML chipmaking equipment",
+      "date": "2026-12-30",
+      "source": "https://www.channelnewsasia.com/business/sk-hynix-buy-69-billion-worth-duv-chipmaking-tools-asml-6742796",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "SK Hynix said it will acquire roughly $6.94B of DUV lithography equipment from ASML, delivered in stages through 2028, to expand memory production amid AI demand. The company said the estimated amount may change."
+    },
+    {
+      "title": "Wand AI acquires financial data provider Quantillium",
+      "date": "2026-12-29",
+      "source": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Palo Alto-based Wand AI announced it acquired Quantillium, whose standardized corporate disclosures cover more than 50,000 publicly listed companies. Wand plans to use the data in governed AI agents for financial research and analysis; terms were not disclosed."
+    },
+    {
+      "title": "Independent verification of a large AI-assisted Lean proof library is still underway",
+      "date": "2026-12-29",
+      "source": "https://math.mit.edu/~drew/gln/",
+      "category": "Models & tools",
+      "status": "Reported",
+      "summary": "MIT mathematician Andrew Sutherland published partial checks of a large Lean library associated with claimed Langlands results: five of eight checks passed, one remained running, and two had no verdict. He stresses these checks do not establish that the formal statements actually represent the named mathematical conjectures."
+    },
     {
       "title": "Google reportedly targets Nvidia-scale contract chip production in 2027",
       "date": "2026-12-29",
@@ -185,6 +209,14 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Ant Group-founded Robbyant said it raised RMB 6B (about $840M) from more than 20 investors to develop robotics foundation models and accelerate commercial deployment. No valuation was disclosed; announcement dated Dec 29 in Asia."
+    },
+    {
+      "title": "WonderMind raises a multimillion-dollar Series A for AI-supported tutoring",
+      "date": "2026-12-28",
+      "source": "https://eu.36kr.com/en/newsflashes/4131233677960967",
+      "category": "Funding",
+      "status": "Reported",
+      "summary": "36Kr reports the Singapore-founded edtech company closed a multimillion-dollar Series A, including continued participation by ATM Capital. Funds support Indonesian learning centers and AI research and development; the exact amount was not disclosed."
     },
     {
       "title": "TeraWulf completes $5.25B note offering for Kentucky AI data center",
@@ -1969,38 +2001,6 @@
       "category": "Markets",
       "status": "Published",
       "summary": "Local reporting from the December 9 hearing confirms the approval of the land-use step for the proposed Colossus 3 campus. It is not permission to begin construction; further permits and approvals are needed."
-    },
-    {
-      "title": "Trame Labs raises $4M for finance teams building their own AI workflows",
-      "date": "2026-12-09",
-      "source": "https://trame-labs.com/manifeste",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "SISTAFUND led the Paris startup’s pre-seed. Trame is building infrastructure to connect finance systems and let teams create auditable automations."
-    },
-    {
-      "title": "Tropic Square brings in Jan Kovalský and eight Renesas engineers",
-      "date": "2026-12-09",
-      "source": "https://www.wired.cz/clanky/cesky-tropic-square-vyvi-cip-odolny-vuci-kvantovym-utokum-kapital-hleda-v-usa",
-      "category": "People",
-      "status": "Announced",
-      "summary": "Wired Czechia's December 9 interview identifies Jan Kovalský as the new CEO and confirms eight chip engineers moved from Renesas. e15's December 10 follow-up quotes Kovalský directly on the team move. This is the date of public reporting, not an inferred effective date."
-    },
-    {
-      "title": "UK competition regulator proposes restoring WhatsApp access for rival AI agents",
-      "date": "2026-12-09",
-      "source": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
-      "category": "Policy",
-      "status": "Proposed",
-      "summary": "The CMA opened a competition investigation and is consulting on interim measures to restore third-party agents’ access. It has not found a violation or issued a final order."
-    },
-    {
-      "title": "UK publishes its National Cyber Action Plan",
-      "date": "2026-12-09",
-      "source": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "The Cabinet Office published more than 40 cyber-resilience measures. The plan includes an AI-supported Cyber Shield and plans for ransomware reporting and restrictions on ransom payments by public bodies and critical infrastructure providers."
     }
   ]
 }
