@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-29T23:04:33.436Z",
+  "publishedAt": "2026-12-30T00:58:49.911Z",
   "stories": [
+    {
+      "title": "Anthropic’s Opus 5.6 data retention rules draw enterprise pushback",
+      "date": "2026-12-29",
+      "source": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "The Information reported customer backlash on December 29 over Opus 5.6’s default 30-day API data retention. Anthropic’s December 21 policy, clarified December 22, allows zero retention for eligible enterprise customers; consumers' existing policy is unchanged. Enterprise Frontier Safeguards support customer-managed storage."
+    },
+    {
+      "title": "Draftype raises ₩3B Series B for AI-powered outdoor advertising analytics",
+      "date": "2026-12-29",
+      "source": "https://view.asiae.co.kr/en/article/2026122909250382225",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "South Korea's Draftype announced about ₩3 billion in Series B financing from Stonebridge Ventures. The company plans to expand spatial data and improve AI-based ad-performance prediction and measurement."
+    },
     {
       "title": "ByteDance launches SeedWorld 1.0 Preview",
       "date": "2026-12-29",
@@ -121,6 +137,14 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Ant Group-founded Robbyant said it raised RMB 6B (about $840M) from more than 20 investors to develop robotics foundation models and accelerate commercial deployment. No valuation was disclosed; announcement dated Dec 29 in Asia."
+    },
+    {
+      "title": "NetRanks raises $1.2M seed for AI-search visibility and US growth",
+      "date": "2026-12-28",
+      "source": "https://webrazzi.com/2026/12/28/yapay-zeka-tabanli-arama-motoru-optimizasyon-girisimi-netranks-1-2-milyon-dolar-yatirim-aldi/",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "Singapore-based NetRanks says it raised $1.2M from the Future Industries Fund, created by Fark Labs and Azimut Portföy. Its software measures brand visibility in AI answers; proceeds will support the company's US operations and growth."
     },
     {
       "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia servers",
@@ -1977,30 +2001,6 @@
       "category": "Deals",
       "status": "Announced",
       "summary": "Logic co-founders Steve Krenzel and Jess Garms and their team are joining Brex to build finance agents with human approvals and audit trails. Krenzel was previously a principal engineer at Brex."
-    },
-    {
-      "title": "Burro announces a $30M Series C for outdoor robotics",
-      "date": "2026-12-08",
-      "source": "https://www.globenewswire.com/news-release/2026/12/8/3417262/0/en/burro-raises-30-million-series-c-to-expand-physical-ai-across-agriculture-and-industrial-markets.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Outdoor robotics company Burro announced $30 million in Series C financing co-led by Capri Ventures and Catalyst Investors. It plans to expand deployments across agriculture and industrial operations."
-    },
-    {
-      "title": "ClickHouse raises $500M at a $25B valuation",
-      "date": "2026-12-08",
-      "source": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Goldman Sachs Alternatives led the Series E, confirmed December 14. ClickHouse plans to invest in managed Postgres, observability, Langfuse, security and enterprise sales."
-    },
-    {
-      "title": "Crystil raises $6M to track enterprise AI costs",
-      "date": "2026-12-08",
-      "source": "https://www.cfodive.com/news/ai-cost-management-startup-crystil-raises-6m/876647/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Moonshots Capital led the seed round. Crystil attributes AI usage and spend to individual teams and customers; the company says it will use the round to expand its go-to-market team."
     }
   ]
 }
