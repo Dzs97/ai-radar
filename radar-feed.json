@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T19:02:58.854Z",
+  "publishedAt": "2026-12-30T21:04:01.397Z",
   "stories": [
+    {
+      "title": "Reuters reports Anthropic blocked attempted intrusions",
+      "date": "2026-12-30",
+      "source": "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html",
+      "category": "Security",
+      "status": "Reported",
+      "summary": "Reuters reported that Anthropic detected and blocked attempted intrusions around the time of Google's disclosed AI code theft. According to a person familiar with the matter, Anthropic found no evidence of stolen code, data, models or weights. Reuters could not establish whether the same actor targeted both companies."
+    },
     {
       "title": "Musk says Claude access restored after reported SpaceX distillation dispute",
       "date": "2026-12-30",
@@ -57,6 +65,14 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "SK Hynix said it will acquire roughly $6.94B of DUV lithography equipment from ASML, delivered in stages through 2028, to expand memory production amid AI demand. The company said the estimated amount may change."
+    },
+    {
+      "title": "Hindsight AI launches open-source Flywheel for persistent agent teams",
+      "date": "2026-12-29",
+      "source": "https://hindsight.ai/blog/introducing-flywheel",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "The Colorado-based agent-memory company released MIT-licensed Flywheel, a system for long-running teams using Claude Code or Codex CLI with shared memory, KPI-based goals, approval gates and run/spend limits. Its catalog includes sales meetings, competitive intelligence and other business functions."
     },
     {
       "title": "NAVER invests in San Francisco robotics-data startup OpenGraph Labs",
@@ -1985,22 +2001,6 @@
       "category": "Policy",
       "status": "Announced",
       "summary": "Nvidia says it is reviewing shipments of controlled products to one customer in Taiwan. It says fines could be material if it finds a violation, but it has not estimated a loss."
-    },
-    {
-      "title": "OpenAI appoints Jung Ki-hyun to lead its South Korean office",
-      "date": "2026-12-09",
-      "source": "https://en.yna.co.kr/view/AEN20261209002000320",
-      "category": "People",
-      "status": "Announced",
-      "summary": "OpenAI said former LG home AI executive Jung Ki-hyun will lead the Seoul office and consumer business. His predecessor Kim Kyoung-hoon is moving to the San Francisco headquarters to support international growth."
-    },
-    {
-      "title": "OpenAI publishes data on inference energy and water use",
-      "date": "2026-12-09",
-      "source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "Its July 2026 ChatGPT and Codex sample put electricity at 0.33 Wh for the median request and 2.9 Wh on average. This is company analysis of inference, not a full footprint including training or hardware."
     }
   ]
 }
