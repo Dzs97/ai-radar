@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T00:58:49.911Z",
+  "publishedAt": "2026-12-30T03:05:22.660Z",
   "stories": [
+    {
+      "title": "L&T unveils Nvidia-backed LTN Compute platform for India",
+      "date": "2026-12-28",
+      "category": "Compute",
+      "status": "Announced",
+      "source": "https://www.larsentoubro.com/pressreleases/2026/2026-12-28-lts-vyomaai-unveils-ltn-compute-ltn-with-nvidia",
+      "summary": "L&T's Vyoma.AI formally unveiled LTN Compute and plans a gigawatt-scale AI infrastructure platform in India aligned to NVIDIA DSX. A December 14 exchange filing confirms NVIDIA's ₹218.6 crore investment for a 14.04% minority stake; the proposed facility is not yet operational."
+    },
+    {
+      "title": "Maimai Technology raises RMB 240M Series A for agricultural AI",
+      "date": "2026-12-29",
+      "category": "Funding",
+      "status": "Announced",
+      "source": "https://eu.36kr.com/en/newsflashes/4132653535307528",
+      "summary": "Maimai announced RMB 240 million of Series A financing at a RMB 3.8 billion post-money valuation, according to 36Kr. The Chinese company plans to invest in agriculture-specific models, compute infrastructure and international expansion."
+    },
     {
       "title": "Anthropic’s Opus 5.6 data retention rules draw enterprise pushback",
       "date": "2026-12-29",
@@ -1985,22 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Newion led the Series A. Donna’s voice assistant helps representatives prep for meetings, capture notes, and follow up without returning to a desk."
-    },
-    {
-      "title": "Brain Co. raises $150M and plans to grow its deployment team",
-      "date": "2026-12-08",
-      "source": "https://brain.co/blog/brain-co-raises-150-million-series-b",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Kleiner Perkins led the Series B at a $1B valuation. The San Francisco company says it will expand engineering and deployment for AI systems in regulated industries."
-    },
-    {
-      "title": "Brex to acquire AI agent startup Logic",
-      "date": "2026-12-08",
-      "source": "https://www.brex.com/journal/building-brex/brex-acquires-logic",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "Logic co-founders Steve Krenzel and Jess Garms and their team are joining Brex to build finance agents with human approvals and audit trails. Krenzel was previously a principal engineer at Brex."
     }
   ]
 }
