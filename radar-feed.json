@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T03:05:22.660Z",
+  "publishedAt": "2026-12-30T05:03:42.835Z",
   "stories": [
+    {
+      "title": "OpenBMB releases MiniCPM-o 5.5 model weights",
+      "summary": "OpenBMB released weights, code and deployment guides on December 29, following its December 23 API launch. The Apache-2.0 35B-A3B mixture-of-experts model processes live video and audio while responding and invoking tools; the project says it can run locally in real time on an M4 iPad.",
+      "source": "https://github.com/OpenBMB/MiniCPM-o",
+      "date": "2026-12-29",
+      "category": "Models & tools",
+      "status": "Published"
+    },
     {
       "title": "L&T unveils Nvidia-backed LTN Compute platform for India",
       "date": "2026-12-28",
@@ -1993,14 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Beacon Photonics announced a $20 million seed round led by Playground Global, with participation from DCVC. The Arlington, Virginia, company develops chip-scale lasers on silicon, with applications in data-center optical interconnects and other markets."
-    },
-    {
-      "title": "Belgian startup Donna raises $12M for field-sales AI",
-      "date": "2026-12-08",
-      "source": "https://www.askdonna.com/blog/donna-raises-12-million-in-series-a-funding-to-bring-ai-to-field-sales-teams-worldwide",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Newion led the Series A. Donna’s voice assistant helps representatives prep for meetings, capture notes, and follow up without returning to a desk."
     }
   ]
 }
