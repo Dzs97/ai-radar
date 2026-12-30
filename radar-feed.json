@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T13:00:00Z",
+  "publishedAt": "2026-12-30T15:00:00Z",
   "stories": [
+    {
+      "title": "NRG signs 15-year power deal for an unnamed AI hyperscaler",
+      "date": "2026-12-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "NRG announced a signed agreement to serve roughly 1 GW of new data-center demand with a planned 1.2 GW Texas gas facility. It estimates $3.2B in investment, first unit in late 2029 and full contracted capacity in early 2030, subject to milestones. Another 2.4 GW is under discussion, not contracted."
+    },
+    {
+      "title": "Growth Unhinged reviews 2026 B2B growth tactics and the shift toward AI-assisted GTM",
+      "date": "2026-12-30",
+      "source": "https://www.growthunhinged.com/p/the-growth-tactics-that-defined-2026",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Kyle Poyar's year-end review identifies AI search, usage pricing, first-party buyer signals, and automation that supports human relationships. It cites a survey in which 39% of GTM leaders call AI search a core channel, up 11 points, and case studies including expanding Vercel's event capacity without extra hires. These are selected examples, not universal performance guarantees."
+    },
     {
       "title": "Alibaba releases Qwen-Image-3.5 with iterative editing and transparent output",
       "date": "2026-12-30",
@@ -1985,22 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "TechCrunch’s interview with the founder describes the specification and intended deployment of RM-1 for industrial robot arms. The company’s $12M seed was closed earlier in 2026, not a new round."
-    },
-    {
-      "title": "Reflection signs the EU’s general-purpose AI code",
-      "date": "2026-12-09",
-      "source": "https://reflection.ai/news/reflection-signs-the-eu-general-purpose-ai-code-of-practice",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "The open-weight lab signed all three chapters, covering transparency, copyright, and safety and security. The code is voluntary; signing is not an independent finding of compliance for its Beam model."
-    },
-    {
-      "title": "Rivian and Uber preview the D2 robotaxi for SF and Miami",
-      "date": "2026-12-09",
-      "source": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "Rivian unveiled a pre-production D2 robotaxi based on its R2. The companies intend to begin deployment through Uber in SF and Miami in 2028."
     }
   ]
 }
