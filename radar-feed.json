@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T21:04:01.397Z",
+  "publishedAt": "2026-12-30T23:02:23.181Z",
   "stories": [
+    {
+      "title": "US identifies vulnerable cryptography and urges faster post-quantum migration",
+      "summary": "US agencies issued a follow-up statement identifying the cryptographic algorithms of greatest concern after AI-assisted cryptanalysis advances, including widely used elliptic-curve schemes. They urged organizations to prioritize migration toward NIST's post-quantum standards for sensitive systems, long-lived data and trust infrastructure. The statement is a risk-prioritization advisory, not a claim that all current encryption has been broken.",
+      "source": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "date": "2026-12-30",
+      "category": "Security",
+      "status": "Published"
+    },
     {
       "title": "Reuters reports Anthropic blocked attempted intrusions",
       "date": "2026-12-30",
@@ -1993,14 +2001,6 @@
       "category": "Markets",
       "status": "Published",
       "summary": "Nscale said it is winding down construction in stages while it seeks full financing for Monarch, a West Virginia project meant to support Anthropic. The pause is temporary as described by Nscale; no restart is confirmed."
-    },
-    {
-      "title": "Nvidia files its delayed 10-Q and flags possible export penalties",
-      "date": "2026-12-09",
-      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "Nvidia says it is reviewing shipments of controlled products to one customer in Taiwan. It says fines could be material if it finds a violation, but it has not estimated a loss."
     }
   ]
 }
