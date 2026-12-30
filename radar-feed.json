@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T11:05:00.711Z",
+  "publishedAt": "2026-12-30T13:00:00Z",
   "stories": [
+    {
+      "title": "Alibaba releases Qwen-Image-3.5 with iterative editing and transparent output",
+      "date": "2026-12-30",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Alibaba Cloud launched Qwen-Image-3.5 through Model Studio, combining image generation and revision. The team claims consistency across over 100 revisions, support for up to ten reference images and native transparent outputs. This is a hosted release; open weights were not established."
+    },
     {
       "title": "SK Hynix plans €6.53B purchase of ASML chipmaking equipment",
       "date": "2026-12-30",
@@ -9,6 +17,14 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "SK Hynix said it will acquire roughly $6.94B of DUV lithography equipment from ASML, delivered in stages through 2028, to expand memory production amid AI demand. The company said the estimated amount may change."
+    },
+    {
+      "title": "Sourcerer raises $5.8M seed to automate cross-border supply chains",
+      "date": "2026-12-29",
+      "source": "https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "San Francisco startup Sourcerer raised $5.8M led by a16z speedrun for agents that handle international trade operations. It reports 16-fold revenue growth since its January 2026 first sale and multiple Fortune 500 customers, without disclosing revenue. Funds will support agent R&D and customer expansion."
     },
     {
       "title": "Wand AI acquires financial data provider Quantillium",
@@ -209,6 +225,14 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Ant Group-founded Robbyant said it raised RMB 6B (about $840M) from more than 20 investors to develop robotics foundation models and accelerate commercial deployment. No valuation was disclosed; announcement dated Dec 29 in Asia."
+    },
+    {
+      "title": "SaaStr contrasts new-customer growth at usage-priced and seat-priced software firms",
+      "date": "2026-12-28",
+      "source": "https://www.saastr.com/net-new-customers-are-the-first-number-ai-breaks-hubspot-down-52-monday-down-86-cloudflare-up-110/",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Jason Lemkin's analysis of Q3 disclosures reports Cloudflare paying-customer additions up 110% year on year, while HubSpot net additions fell 52% and monday.com's 10+ user customer additions fell 86%. The measures differ, and this selected comparison does not establish AI or pricing as the cause."
     },
     {
       "title": "WonderMind raises a multimillion-dollar Series A for AI-supported tutoring",
@@ -1977,30 +2001,6 @@
       "category": "Models & tools",
       "status": "Preview",
       "summary": "Rivian unveiled a pre-production D2 robotaxi based on its R2. The companies intend to begin deployment through Uber in SF and Miami in 2028."
-    },
-    {
-      "title": "Scale Asia Ventures closes $45M Fund II",
-      "date": "2026-12-09",
-      "source": "https://firstsignalwire.com/stories/2026-12-09/sav-scale-asia-ventures-closes-45-million-fund-ii-to-take-c611b3/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The firm's December 9 Business Wire release says Fund II reached a $45 million final close. The firm says it helps portfolio companies reach customers and investors in Japan and South Korea."
-    },
-    {
-      "title": "Slack says its internal coding agent merged 5,000+ PRs in a week",
-      "date": "2026-12-09",
-      "source": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Slack Engineering says Speck handled more than half of pull requests in its main repositories in the first week of December. Planning, review and merges take place in a Slack Code channel, where teammates can weigh in without leaving the workflow."
-    },
-    {
-      "title": "SpaceX’s Arizona AI campus clears a county land-use vote",
-      "date": "2026-12-09",
-      "source": "https://www.fox10phoenix.com/news/arizona-spacex-ai-data-center-zoning-approved-50b-project",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "Local reporting from the December 9 hearing confirms the approval of the land-use step for the proposed Colossus 3 campus. It is not permission to begin construction; further permits and approvals are needed."
     }
   ]
 }
