@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T05:03:42.835Z",
+  "publishedAt": "2026-12-30T07:06:19.806Z",
   "stories": [
+    {
+      "title": "Entrust completes acquisition of agent security company PlainID",
+      "date": "2026-12-29",
+      "source": "https://www.entrust.com/company/newsroom/entrust-acquires-plainid",
+      "category": "Deals",
+      "status": "Completed",
+      "summary": "Entrust acquired the runtime authorization provider, bringing roughly 100 employees in Israel, the US and UK into its agent security business. Terms were undisclosed; Calcalist estimated $250 million and reported planned expansion in development, product and sales."
+    },
+    {
+      "title": "Oracle reportedly arranges up to $15.7B financing for OpenAI inference chips",
+      "date": "2026-12-29",
+      "source": "https://theedgemalaysia.com/node/831413",
+      "category": "Compute",
+      "status": "Reported",
+      "summary": "The Information reports that Broadcom will finance Oracle purchases of OpenAI's custom Jalapeño chips; Reuters relayed the report without independently verifying it. Oracle's filing confirms a supplier credit facility of up to $15.7 billion, but does not identify the lender or chips."
+    },
     {
       "title": "OpenBMB releases MiniCPM-o 5.5 model weights",
       "summary": "OpenBMB released weights, code and deployment guides on December 29, following its December 23 API launch. The Apache-2.0 35B-A3B mixture-of-experts model processes live video and audio while responding and invoking tools; the project says it can run locally in real time on an M4 iPad.",
@@ -9,14 +25,6 @@
       "date": "2026-12-29",
       "category": "Models & tools",
       "status": "Published"
-    },
-    {
-      "title": "L&T unveils Nvidia-backed LTN Compute platform for India",
-      "date": "2026-12-28",
-      "category": "Compute",
-      "status": "Announced",
-      "source": "https://www.larsentoubro.com/pressreleases/2026/2026-12-28-lts-vyomaai-unveils-ltn-compute-ltn-with-nvidia",
-      "summary": "L&T's Vyoma.AI formally unveiled LTN Compute and plans a gigawatt-scale AI infrastructure platform in India aligned to NVIDIA DSX. A December 14 exchange filing confirms NVIDIA's ₹218.6 crore investment for a 14.04% minority stake; the proposed facility is not yet operational."
     },
     {
       "title": "Maimai Technology raises RMB 240M Series A for agricultural AI",
@@ -161,6 +169,14 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Ant Group-founded Robbyant said it raised RMB 6B (about $840M) from more than 20 investors to develop robotics foundation models and accelerate commercial deployment. No valuation was disclosed; announcement dated Dec 29 in Asia."
+    },
+    {
+      "title": "L&T unveils Nvidia-backed LTN Compute platform for India",
+      "date": "2026-12-28",
+      "category": "Compute",
+      "status": "Announced",
+      "source": "https://www.larsentoubro.com/pressreleases/2026/2026-12-28-lts-vyomaai-unveils-ltn-compute-ltn-with-nvidia",
+      "summary": "L&T's Vyoma.AI formally unveiled LTN Compute and plans a gigawatt-scale AI infrastructure platform in India aligned to NVIDIA DSX. A December 14 exchange filing confirms NVIDIA's ₹218.6 crore investment for a 14.04% minority stake; the proposed facility is not yet operational."
     },
     {
       "title": "NetRanks raises $1.2M seed for AI-search visibility and US growth",
@@ -1985,22 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Andreessen Horowitz led the pre-seed round for the new research lab, founded by former Meta FAIR researcher Sonia Joseph with Constantin Venhoff and Ananya Kachru. The lab is working on tools that help explain how models for robotics and other physical systems make decisions."
-    },
-    {
-      "title": "Xage raises $65M to expand identity security",
-      "date": "2026-12-09",
-      "source": "https://www.globenewswire.com/news-release/2026/12/09/3418245/0/en/xage-security-receives-significant-growth-investment-from-gi-partners-to-lead-identity-security-in-the-ai-era.html",
-      "category": "Security",
-      "status": "Announced",
-      "summary": "GI Partners led the equity financing. The Palo Alto company’s platform manages access for humans, software and agents in critical infrastructure and enterprise systems."
-    },
-    {
-      "title": "Beacon Photonics emerges from stealth with $20M in seed financing",
-      "date": "2026-12-08",
-      "source": "https://www.dcvc.com/news-insights/let-there-be-light/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Beacon Photonics announced a $20 million seed round led by Playground Global, with participation from DCVC. The Arlington, Virginia, company develops chip-scale lasers on silicon, with applications in data-center optical interconnects and other markets."
     }
   ]
 }
