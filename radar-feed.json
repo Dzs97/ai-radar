@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T15:00:00Z",
+  "publishedAt": "2026-12-30T17:02:04.439Z",
   "stories": [
+    {
+      "title": "Firecrawl is hiring technical GTM and deployment roles in SF",
+      "date": "2026-12-30",
+      "source": "https://www.firecrawl.dev/careers",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Firecrawl's careers page lists San Francisco GTM Engineer, Technical BDR, Sales Engineer, FDE and Revenue Operations Lead openings. Observed Dec 30; original posting dates are not established."
+    },
     {
       "title": "NRG signs 15-year power deal for an unnamed AI hyperscaler",
       "date": "2026-12-30",
@@ -33,6 +41,14 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "SK Hynix said it will acquire roughly $6.94B of DUV lithography equipment from ASML, delivered in stages through 2028, to expand memory production amid AI demand. The company said the estimated amount may change."
+    },
+    {
+      "title": "NAVER invests in San Francisco robotics-data startup OpenGraph Labs",
+      "date": "2026-12-29",
+      "source": "https://www.prnewswire.com/news-releases/naver-d2sf-invests-in-opengraph-labs-a-physical-ai-data-startup-302976181.html",
+      "category": "Funding",
+      "status": "Announced",
+      "summary": "NAVER's venture arm disclosed an investment of undisclosed size in the San Francisco-founded tactile robotics-data startup. The investor says it already supplies a US frontier lab and plans to expand its data platform."
     },
     {
       "title": "Sourcerer raises $5.8M seed to automate cross-border supply chains",
@@ -1985,22 +2001,6 @@
       "category": "Markets",
       "status": "Published",
       "summary": "The share of Americans expecting AI to harm the environment over the next 20 years rose from 25% in 2024 to 52% in 2026 in Pew’s survey."
-    },
-    {
-      "title": "Rapidus unveils a digital twin for advanced chip manufacturing",
-      "date": "2026-12-09",
-      "source": "https://www.rapidus.inc/en/news_topics/information/20261209-2/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Rapidus announced DREAM at SEMICON Japan. The platform combines simulation, digital twins and AI for its IIM-1 foundry in Chitose."
-    },
-    {
-      "title": "Reflection Robotics reveals RM-1 for existing factory robot arms",
-      "date": "2026-12-09",
-      "source": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "TechCrunch’s interview with the founder describes the specification and intended deployment of RM-1 for industrial robot arms. The company’s $12M seed was closed earlier in 2026, not a new round."
     }
   ]
 }
