@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T03:02:28.679Z",
+  "publishedAt": "2026-12-31T05:05:44.797Z",
   "stories": [
+    {
+      "title": "Bret Taylor sees AI taking over frontline sales-development calls",
+      "date": "2026-12-27",
+      "source": "https://www.davidsenra.com/episode/bret-taylor/transcript",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Catch-up: Sierra CEO and OpenAI chair Bret Taylor argued in a Dec 27 podcast, resurfaced in Dec 30 reporting, that lower-cost AI outreach could handle early prospect calls while human sales teams remain. This is an operator's forecast, not an announced headcount reduction."
+    },
+    {
+      "title": "Sharon AI signs $920M GPU contract with a US AI company",
+      "date": "2026-12-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/ex99-1.htm",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Sharon AI announced a 4.75-year, 10.6 MW compute contract with an unnamed US AI-native customer and $230M required prepayment. Its contracted portfolio nevertheless fell from $9.6B to $8.9B after export-control-related terminations; separately it announced $330M financing for Albury, expected to close in early January."
+    },
     {
       "title": "Anthropic says it blocked intrusions and will prioritize security in 2027",
       "date": "2026-12-30",
@@ -1985,22 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "The participating investor confirmed the $31M round; Northzone led. TU Delft identifies the technical founders and application in real-world robotics training."
-    },
-    {
-      "title": "Lightspeed and Anthropic back enterprise AI deployment startup punctua",
-      "date": "2026-12-09",
-      "source": "https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "Former Accenture vice chair Alex Holt launched punctua. Lightspeed led the financing, Anthropic participated, and no amount was disclosed."
-    },
-    {
-      "title": "Meta FAIR releases Universal Brain Model",
-      "date": "2026-12-09",
-      "source": "https://github.com/facebookresearch/universal-brain",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Meta FAIR published code and checkpoints for a single research model spanning five kinds of brain recordings, including EEG and fMRI. This is a research release, not a clinical product."
     }
   ]
 }
