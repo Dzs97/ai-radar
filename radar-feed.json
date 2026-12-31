@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T17:07:53.050Z",
+  "publishedAt": "2026-12-31T19:06:08.769Z",
   "stories": [
+    {
+      "title": "River AI releases a 2.66-trillion-parameter open-weight foundation model",
+      "date": "2026-12-31",
+      "source": "https://river.ai/river-1-base",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "River AI released River-1-Base, with 52.8B active parameters per token and a native 1M-token context. River says four people built it in about 60 days, with an estimated $7.5M training cost at example rental rates; those figures are company-reported, and the checkpoint is not instruction-tuned."
+    },
     {
       "title": "YC startup Latent lists founding GTM leader and founding AE in San Francisco",
       "date": "2026-12-31",
@@ -1993,14 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "The Paris-founded startup says it used its own prospecting product to reach $5M in annual recurring revenue in its first year. The revenue figure is company-reported."
-    },
-    {
-      "title": "Google expands the Gemini agent for business globally",
-      "date": "2026-12-09",
-      "source": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Google expanded its business Gemini agent across markets and introduced reusable team minis. Admins can configure models from OpenAI and Anthropic alongside Google models."
     }
   ]
 }
