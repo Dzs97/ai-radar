@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T11:02:15.850Z",
+  "publishedAt": "2026-12-31T12:59:24.168Z",
   "stories": [
+    {
+      "title": "CarEdge reports over 183,000 AI dealer outreach sessions",
+      "date": "2026-12-30",
+      "source": "https://caredge.com/reports/ai-negotiation-impact/",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "CarEdge's report through Dec 29 lists over 183,000 AI dealer outreach sessions, around 1.73 million agent messages and at least one dealer reply in 68% of sessions. These are company-reported outreach metrics, not completed sales; the Wall Street Journal reports dealerships are adapting to buyer-side AI agents."
+    },
     {
       "title": "Anthropic faces proposed class action over Claude Desktop device test",
       "date": "2026-12-30",
@@ -1993,14 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "General Catalyst led the Series A for Fig co-founder Brendan Falk’s new startup. It builds internal applications that connect to systems such as CRM and ERP."
-    },
-    {
-      "title": "Ideogram makes its 4.6 image editor available as downloadable weights",
-      "date": "2026-12-09",
-      "source": "https://ideogram.ai/models/4.6-dev/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The 9.3B-parameter 4.6 Dev model supports local image editing and generation up to 4K. Commercial use is limited by the weights license; running a hosted service requires a separate agreement."
     }
   ]
 }
