@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T12:59:24.168Z",
+  "publishedAt": "2026-12-31T14:57:32.211Z",
   "stories": [
+    {
+      "title": "Technical report raises new questions about Claude's Sift fraud detection",
+      "date": "2026-12-31",
+      "source": "https://news.sulat.com/2026/12/31/claude-chat-titles-sift/",
+      "category": "Security",
+      "status": "Reported",
+      "summary": "Sulat reviewed a September cached request that reportedly included a chat title, address and account identifier, and reproduced the script's behavior in a synthetic test. Message contents were not included; current prevalence is unknown. Anthropic lists Sift as a fraud-detection subprocessor."
+    },
+    {
+      "title": "Fireworks reports new Kimi K3.2 Flash serverless benchmarks",
+      "date": "2026-12-30",
+      "source": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Fireworks announced serverless access at $0.30 per million uncached input tokens and $1.20 per million output tokens. In provider-run evaluations, the model reached the cost-performance frontier on four of nine tests, but timed out on 30 of 128 CorporateBench tasks."
+    },
     {
       "title": "CarEdge reports over 183,000 AI dealer outreach sessions",
       "date": "2026-12-30",
@@ -19,28 +35,12 @@
       "summary": "A proposed class action was filed in the Northern District of California on Dec 30 over Anthropic's December fraud-prevention test. The allegations are not court findings; no class has been certified. Anthropic said it disabled the test and is deleting the data."
     },
     {
-      "title": "Technical report raises new questions about Claude's Sift fraud detection",
-      "date": "2026-12-31",
-      "source": "https://news.sulat.com/2026/12/31/claude-chat-titles-sift/",
-      "category": "Security",
-      "status": "Reported",
-      "summary": "Sulat reviewed a September cached request that reportedly included a chat title, address and account identifier, and reproduced the script's behavior in a synthetic test. Message contents were not included; current prevalence is unknown. Anthropic lists Sift as a fraud-detection subprocessor."
-    },
-    {
       "title": "Monte Carlo reports faster shipping after AI-led restructuring",
       "date": "2026-12-30",
       "source": "https://tradersunion.com/news/companies/show/4906859-software-groups-ai-operations-valuations/",
       "category": "Markets",
       "status": "Reported",
       "summary": "The Financial Times reports Monte Carlo says it ships updates two to four times as frequently while spending about 80% of its previous budget. The workforce reduction of about 30% occurred earlier in 2026, not this week; the figures are company-reported."
-    },
-    {
-      "title": "Bret Taylor sees AI taking over frontline sales-development calls",
-      "date": "2026-12-27",
-      "source": "https://www.davidsenra.com/episode/bret-taylor/transcript",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "Catch-up: Sierra CEO and OpenAI chair Bret Taylor argued in a Dec 27 podcast, resurfaced in Dec 30 reporting, that lower-cost AI outreach could handle early prospect calls while human sales teams remain. This is an operator's forecast, not an announced headcount reduction."
     },
     {
       "title": "Sharon AI signs $920M GPU contract with a US AI company",
@@ -625,6 +625,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Antigravity Apps lets remote-agent sessions publish full-stack apps and APIs to Google Cloud Run, including hosted HTTPS URLs and optional database and sign-in. The feature applies to remote rather than local sessions."
+    },
+    {
+      "title": "Bret Taylor sees AI taking over frontline sales-development calls",
+      "date": "2026-12-27",
+      "source": "https://www.davidsenra.com/episode/bret-taylor/transcript",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Catch-up: Sierra CEO and OpenAI chair Bret Taylor argued in a Dec 27 podcast, resurfaced in Dec 30 reporting, that lower-cost AI outreach could handle early prospect calls while human sales teams remain. This is an operator's forecast, not an announced headcount reduction."
     },
     {
       "title": "Researchers publish a tool-call-based audit method for model distillation claims",
@@ -1993,14 +2001,6 @@
       "category": "Policy",
       "status": "Announced",
       "summary": "Sen. Josh Hawley introduced a bill to pause new construction and upgrades at AI data centers for one year unless projects meet specified conditions."
-    },
-    {
-      "title": "Hercules raises $41M to build business apps with AI",
-      "date": "2026-12-09",
-      "source": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "General Catalyst led the Series A for Fig co-founder Brendan Falk’s new startup. It builds internal applications that connect to systems such as CRM and ERP."
     }
   ]
 }
