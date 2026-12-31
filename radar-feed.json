@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T05:05:44.797Z",
+  "publishedAt": "2026-12-31T09:03:08.182Z",
   "stories": [
+    {
+      "title": "Monte Carlo reports faster shipping after AI-led restructuring",
+      "date": "2026-12-30",
+      "source": "https://tradersunion.com/news/companies/show/4906859-software-groups-ai-operations-valuations/",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "The Financial Times reports Monte Carlo says it ships updates two to four times as frequently while spending about 80% of its previous budget. The workforce reduction of about 30% occurred earlier in 2026, not this week; the figures are company-reported."
+    },
     {
       "title": "Bret Taylor sees AI taking over frontline sales-development calls",
       "date": "2026-12-27",
@@ -1993,14 +2001,6 @@
       "category": "Models & tools",
       "status": "Preview",
       "summary": "LangSmith Managed Agents combines the Deep Agents harness with hosted execution, durable memory, schedules and channels such as Slack or webhooks."
-    },
-    {
-      "title": "LatentWorlds raises $31M seed for physical-AI data infrastructure",
-      "date": "2026-12-09",
-      "source": "https://www.graduate.nl/insights/new-seed-investment-latentworlds",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The participating investor confirmed the $31M round; Northzone led. TU Delft identifies the technical founders and application in real-world robotics training."
     }
   ]
 }
