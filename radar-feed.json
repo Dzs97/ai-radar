@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T09:03:08.182Z",
+  "publishedAt": "2026-12-31T11:02:15.850Z",
   "stories": [
+    {
+      "title": "Anthropic faces proposed class action over Claude Desktop device test",
+      "date": "2026-12-30",
+      "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.488253/gov.uscourts.cand.488253.1.0.pdf",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "A proposed class action was filed in the Northern District of California on Dec 30 over Anthropic's December fraud-prevention test. The allegations are not court findings; no class has been certified. Anthropic said it disabled the test and is deleting the data."
+    },
+    {
+      "title": "Technical report raises new questions about Claude's Sift fraud detection",
+      "date": "2026-12-31",
+      "source": "https://news.sulat.com/2026/12/31/claude-chat-titles-sift/",
+      "category": "Security",
+      "status": "Reported",
+      "summary": "Sulat reviewed a September cached request that reportedly included a chat title, address and account identifier, and reproduced the script's behavior in a synthetic test. Message contents were not included; current prevalence is unknown. Anthropic lists Sift as a fraud-detection subprocessor."
+    },
     {
       "title": "Monte Carlo reports faster shipping after AI-led restructuring",
       "date": "2026-12-30",
@@ -1985,22 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The 9.3B-parameter 4.6 Dev model supports local image editing and generation up to 4K. Commercial use is limited by the weights license; running a hosted service requires a separate agreement."
-    },
-    {
-      "title": "Kaon emerges from stealth with $265M raised to date",
-      "date": "2026-12-09",
-      "source": "https://www.businesswire.com/news/home/20261209592296/en/",
-      "category": "Startups",
-      "status": "Announced",
-      "summary": "Kaon’s Dec 9 company release reports $265M raised to date, not a single new round, and identifies a16z and UC Investments as lead investors. The SF startup is developing neural interfaces and AI models of brain activity."
-    },
-    {
-      "title": "LangChain puts persistent agents into public beta",
-      "date": "2026-12-09",
-      "source": "https://www.langchain.com/blog/langsmith-managed-agents",
-      "category": "Models & tools",
-      "status": "Preview",
-      "summary": "LangSmith Managed Agents combines the Deep Agents harness with hosted execution, durable memory, schedules and channels such as Slack or webhooks."
     }
   ]
 }
