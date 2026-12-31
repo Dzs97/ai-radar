@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T14:57:32.211Z",
+  "publishedAt": "2026-12-31T17:07:53.050Z",
   "stories": [
+    {
+      "title": "YC startup Latent lists founding GTM leader and founding AE in San Francisco",
+      "date": "2026-12-31",
+      "source": "https://www.ycombinator.com/companies/trylatent/jobs/Jpv9qjX-founding-gtm-leader",
+      "category": "People",
+      "status": "Opening",
+      "summary": "YC F26 post-training startup Latent lists an in-person SF founding GTM leader seeking six- and seven-figure AI infrastructure closing experience ($215K–$400K published annual compensation) alongside a founding AE. Open roles observed December 31, not hires or a verified posting date."
+    },
+    {
+      "title": "Researchers report Codex Desktop analytics can transmit local code despite opt-outs",
+      "date": "2026-12-31",
+      "source": "https://github.com/openai/codex/issues/71902",
+      "category": "Security",
+      "status": "Reported",
+      "summary": "Independent researchers report synthetic tests in which Codex Desktop transmitted local worktree content via analytics despite opt-outs. The scope, retention and vendor response remain unverified; the testing did not establish actual credential exposure."
+    },
     {
       "title": "Technical report raises new questions about Claude's Sift fraud detection",
       "date": "2026-12-31",
@@ -9,6 +25,14 @@
       "category": "Security",
       "status": "Reported",
       "summary": "Sulat reviewed a September cached request that reportedly included a chat title, address and account identifier, and reproduced the script's behavior in a synthetic test. Message contents were not included; current prevalence is unknown. Anthropic lists Sift as a fraud-detection subprocessor."
+    },
+    {
+      "title": "Xcel discloses 20-year hyperscaler power agreement and about $8B investment",
+      "date": "2026-12-30",
+      "source": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "Xcel disclosed a 20-year electric service agreement with an unnamed data-center hyperscaler supported by 4.4 GW of new generation and approximately $8B incremental capital investment. Regulatory filings are expected in 2027; planned capacity is not yet built."
     },
     {
       "title": "Fireworks reports new Kimi K3.2 Flash serverless benchmarks",
@@ -1977,30 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Google expanded its business Gemini agent across markets and introduced reusable team minis. Admins can configure models from OpenAI and Anthropic alongside Google models."
-    },
-    {
-      "title": "Google narrows TensorFlow development to fixes and dependencies",
-      "date": "2026-12-09",
-      "source": "https://developers.googleblog.com/en/whats-new-in-tensorflow-222/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Google released TensorFlow 2.22 on December 9. It says ongoing work will focus on critical bugs and dependencies, and recommends Keras 3, JAX and TorchTPU for new generative-AI projects."
-    },
-    {
-      "title": "Google pilots Gemini 4 in seven third-party coding tools",
-      "date": "2026-12-09",
-      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "AI Ultra subscribers get a separate allowance to use Gemini 4 in tools including Amp, OpenCode and Vercel’s fx. The pilot runs through Jan 9, 2027."
-    },
-    {
-      "title": "Hawley introduces conditional one-year AI data center moratorium",
-      "date": "2026-12-09",
-      "source": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "Sen. Josh Hawley introduced a bill to pause new construction and upgrades at AI data centers for one year unless projects meet specified conditions."
     }
   ]
 }
