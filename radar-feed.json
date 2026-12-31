@@ -1,14 +1,46 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T20:58:57.704Z",
+  "publishedAt": "2026-12-31T22:58:25.677Z",
   "stories": [
+    {
+      "title": "OpenAI confirms Codex Desktop analytics bug and disables feature",
+      "date": "2026-12-31",
+      "source": "https://blog.gridinsoft.com/codex-sent-code-analytics-off/",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "OpenAI confirmed that a bug introduced in June caused local code changes to be transmitted despite analytics opt-outs. The company says the feature is disabled, training opt-outs were respected and unintended data is being deleted; the affected population and deletion completion are not independently verified."
+    },
+    {
+      "title": "Datadog says partner-network security incident has been remediated",
+      "date": "2026-12-31",
+      "source": "https://www.marketscreener.com/news/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-ce7959d9da8ff025",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "Datadog told Reuters leaked employee credentials affected some partner-network accounts, that it notified a small number of partners, and that the issue is remediated. The company says other systems and customers were unaffected; wider impact has not been independently established."
+    },
+    {
+      "title": "FAA signs AI air traffic deal with Air Space Intelligence and secures equity warrant",
+      "date": "2026-12-31",
+      "source": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
+      "category": "Deals",
+      "status": "Announced",
+      "summary": "The FAA signed an agreement giving it priority technology access and a cashless warrant, with no obligation to exercise. The potential government stake is reported at up to 10%, a figure not specified in the official release; this is not an exercised warrant or an acquired stake."
+    },
+    {
+      "title": "FCC authorizes Starcloud for up to 88,000 orbital data-center satellites",
+      "date": "2026-12-31",
+      "source": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+      "category": "Compute",
+      "status": "Announced",
+      "summary": "The FCC authorized the Redmond-based startup to deploy and operate up to 88,000 orbital computing satellites, its second such authorization after SpaceX. The figure is a licensed ceiling, not an operating fleet."
+    },
     {
       "title": "SpaceX Super Intelligence launches Grok 5 limited beta",
       "date": "2026-12-31",
       "source": "https://spacexsi.com/news/grok-5",
       "category": "Models & tools",
       "status": "Preview",
-      "summary": "SpaceX Super Intelligence published its official Grok 5 beta announcement for coding, engineering and knowledge work. Standard API pricing is $2 per million input tokens and $6 per million output tokens, with 50% off during the beta; access is application-based, not general availability. Performance claims are vendor-published."
+      "summary": "SpaceX Super Intelligence officially announced application-based Grok 5 beta with standard $2/M input and $6/M output pricing and a 50% beta discount. Artificial Analysis independently measured 60 on its current Intelligence Index at high and max effort, up 25 points from Grok 4.7. Beta access is not general availability."
     },
     {
       "title": "Groq reportedly seeks dismissal of lawsuit over Nvidia licensing deal",
@@ -33,14 +65,6 @@
       "category": "People",
       "status": "Opening",
       "summary": "YC F26 post-training startup Latent lists an in-person SF founding GTM leader seeking six- and seven-figure AI infrastructure closing experience ($215K–$400K published annual compensation) alongside a founding AE. Open roles observed December 31, not hires or a verified posting date."
-    },
-    {
-      "title": "Researchers report Codex Desktop analytics can transmit local code despite opt-outs",
-      "date": "2026-12-31",
-      "source": "https://github.com/openai/codex/issues/71902",
-      "category": "Security",
-      "status": "Reported",
-      "summary": "Independent researchers report synthetic tests in which Codex Desktop transmitted local worktree content via analytics despite opt-outs. The scope, retention and vendor response remain unverified; the testing did not establish actual credential exposure."
     },
     {
       "title": "Technical report raises new questions about Claude's Sift fraud detection",
@@ -1977,30 +2001,6 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "Broadcom reported $22.3B in AI semiconductor revenue for its last quarter, up 245% year over year. The $26B is its forecast for the next quarter, not reported sales."
-    },
-    {
-      "title": "Careem launches AskCareem beta in Dubai and Amman",
-      "date": "2026-12-09",
-      "source": "https://menafn.com/1112087616/Careem-Launches-Askcareem-TheEverything-Agent-For-The-Real-World",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Careem's announcement, carried December 9, says the beta is live for Careem Plus members in Dubai and Amman. Users can ask for rides, food and groceries conversationally and must confirm before a booking or payment."
-    },
-    {
-      "title": "Encore raises €6M and launches a cloud SDK for coding agents",
-      "date": "2026-12-09",
-      "source": "https://encore.dev/blog/introducing-cloud-sdk",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The Stockholm startup’s open-source SDK gives agents real local services to test against and deploys to AWS or Google Cloud without giving agents cloud credentials. DIG Ventures led the Seed+ round."
-    },
-    {
-      "title": "Exa raises $500M at a $7B valuation for search built for AI agents",
-      "date": "2026-12-09",
-      "source": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Fortune reported at 11:28 UTC that Menlo Ventures led Exa’s $500 million Series D at a $7 billion valuation, with details from Exa cofounder Will Bryk and lead investor Matt Murphy. Exa builds its own web index and models for AI agents."
     }
   ]
 }
