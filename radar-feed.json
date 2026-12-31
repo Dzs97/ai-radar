@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-30T23:02:23.181Z",
+  "publishedAt": "2026-12-31T03:02:28.679Z",
   "stories": [
+    {
+      "title": "Anthropic says it blocked intrusions and will prioritize security in 2027",
+      "date": "2026-12-30",
+      "source": "https://www.benzinga.com/markets/tech/26/12/64522221/anthropic-ceo-dario-amodei-avoided-attacks-security-top-priority-new-year",
+      "category": "Security",
+      "status": "Reported",
+      "summary": "Reuters reported that Anthropic blocked attempted intrusions; Benzinga separately reports CEO Dario Amodei said the lab avoided compromise, has reassigned some capabilities staff to security in recent months and plans to intensify that work in January. He supports tying AI R&D compute access to security standards. No new staffing count or external hires were announced."
+    },
+    {
+      "title": "South Korea approves $3.5B public-private frontier AI plan",
+      "date": "2026-12-30",
+      "source": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "South Korea approved a public-private frontier AI project with about $3.5B in planned public investment in 2027, targeting a July company launch and majority private ownership. Government GPU allocation plans include temporary access to 2,000 NVIDIA Vera Rubin GPUs for frontier AI development."
+    },
     {
       "title": "US identifies vulnerable cryptography and urges faster post-quantum migration",
       "summary": "US agencies issued a follow-up statement identifying the cryptographic algorithms of greatest concern after AI-assisted cryptanalysis advances, including widely used elliptic-curve schemes. They urged organizations to prioritize migration toward NIST's post-quantum standards for sensitive systems, long-lived data and trust infrastructure. The statement is a risk-prioritization advisory, not a claim that all current encryption has been broken.",
@@ -9,14 +25,6 @@
       "date": "2026-12-30",
       "category": "Security",
       "status": "Published"
-    },
-    {
-      "title": "Reuters reports Anthropic blocked attempted intrusions",
-      "date": "2026-12-30",
-      "source": "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html",
-      "category": "Security",
-      "status": "Reported",
-      "summary": "Reuters reported that Anthropic detected and blocked attempted intrusions around the time of Google's disclosed AI code theft. According to a person familiar with the matter, Anthropic found no evidence of stolen code, data, models or weights. Reuters could not establish whether the same actor targeted both companies."
     },
     {
       "title": "Musk says Claude access restored after reported SpaceX distillation dispute",
@@ -1993,14 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Meta FAIR published code and checkpoints for a single research model spanning five kinds of brain recordings, including EEG and fMRI. This is a research release, not a clinical product."
-    },
-    {
-      "title": "Nscale begins winding down work at West Virginia’s Monarch campus",
-      "date": "2026-12-09",
-      "source": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "Nscale said it is winding down construction in stages while it seeks full financing for Monarch, a West Virginia project meant to support Anthropic. The pause is temporary as described by Nscale; no restart is confirmed."
     }
   ]
 }
