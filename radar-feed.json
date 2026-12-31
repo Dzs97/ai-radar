@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T19:06:08.769Z",
+  "publishedAt": "2026-12-31T20:58:57.704Z",
   "stories": [
+    {
+      "title": "SpaceX Super Intelligence launches Grok 5 limited beta",
+      "date": "2026-12-31",
+      "source": "https://spacexsi.com/news/grok-5",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "SpaceX Super Intelligence published its official Grok 5 beta announcement for coding, engineering and knowledge work. Standard API pricing is $2 per million input tokens and $6 per million output tokens, with 50% off during the beta; access is application-based, not general availability. Performance claims are vendor-published."
+    },
+    {
+      "title": "Groq reportedly seeks dismissal of lawsuit over Nvidia licensing deal",
+      "date": "2026-12-31",
+      "source": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "The Financial Times reports Groq moved to dismiss the Delaware shareholder lawsuit challenging its December 2025 Nvidia licensing and employee-hiring transaction, reported at $20 billion. The motion is not a court ruling; the case remains unresolved. FT report is paywalled."
+    },
     {
       "title": "River AI releases a 2.66-trillion-parameter open-weight foundation model",
       "date": "2026-12-31",
@@ -1985,22 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Fortune reported at 11:28 UTC that Menlo Ventures led Exa’s $500 million Series D at a $7 billion valuation, with details from Exa cofounder Will Bryk and lead investor Matt Murphy. Exa builds its own web index and models for AI agents."
-    },
-    {
-      "title": "Giga Energy confirms $465M in financing",
-      "date": "2026-12-09",
-      "source": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Giga Energy announced $465 million in financing: $155 million in equity led by CIV and $310 million in debt. The company develops modular data-center infrastructure."
-    },
-    {
-      "title": "Gojiberry raises $4M to expand its sales agents in the U.S.",
-      "date": "2026-12-09",
-      "source": "https://finance.yahoo.com/technology/ai/articles/gojiberry-raises-4m-using-own-130000021.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The Paris-founded startup says it used its own prospecting product to reach $5M in annual recurring revenue in its first year. The revenue figure is company-reported."
     }
   ]
 }
