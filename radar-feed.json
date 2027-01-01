@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T12:59:08.414Z",
+  "publishedAt": "2027-01-01T14:58:28.411Z",
   "stories": [
     {
       "title": "New York’s RAISE Act takes effect for frontier AI developers",
@@ -17,6 +17,14 @@
       "category": "Policy",
       "status": "Completed",
       "summary": "Colorado SB 26-189 now applies to covered consequential decisions, including employment, when automated decision-making materially influences them. It establishes notice, data correction, human review and recordkeeping requirements. Rules take effect Jan 14; the outgoing attorney general announced a three-month enforcement pause after that date, not a statutory postponement."
+    },
+    {
+      "title": "OpenAI expands public mathematics research archive with unverified proof manuscripts",
+      "date": "2026-12-31",
+      "source": "https://github.com/openai/math/pull/12",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "OpenAI published new mathematical manuscripts and Lean proof artifacts from an unnamed internal model on December 31, including work claiming major results in fluid dynamics, gravity and number theory. The lab explicitly describes them as research data rather than validated papers; independent verification remains necessary."
     },
     {
       "title": "Arcee AI releases Taskling, a multi-model coding-agent desktop beta",
@@ -1993,14 +2001,6 @@
       "category": "Policy",
       "status": "Announced",
       "summary": "Senator Tom Cotton announced introduction on December 10. The proposal would direct Commerce to support adoption of U.S. open AI models and publish risk assessments about adoption of foreign adversary models."
-    },
-    {
-      "title": "UK publishes draft safeguards for frontier AI development",
-      "date": "2026-12-10",
-      "source": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "The UK’s AI Security Institute published voluntary drafts on monitoring high-risk internal deployments, reporting on AI-assisted R&D, and documenting risks. They’re open for feedback, not new legal requirements."
     }
   ]
 }
