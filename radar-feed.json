@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T14:58:28.411Z",
+  "publishedAt": "2027-01-01T17:04:25.554Z",
   "stories": [
+    {
+      "title": "Illinois AI Safety Measures Act enters into force",
+      "date": "2027-01-01",
+      "source": "https://iemaohs.illinois.gov/hs/ai-safety-measures-act.html",
+      "category": "Policy",
+      "status": "Completed",
+      "summary": "Illinois's AI Safety Measures Act took effect Jan 1. The implementing agency requires covered large frontier developers to keep disclosures current, and the law includes critical-incident reporting and phased safety framework and audit requirements."
+    },
+    {
+      "title": "Jeffries reportedly advocates slowing and pausing advanced AI development",
+      "date": "2027-01-01",
+      "source": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "In a Financial Times interview, incoming US House speaker Hakeem Jeffries advocated slowing or pausing advanced AI development until safety concerns are addressed. The position is reported, not a passed bill or mandated pause."
+    },
     {
       "title": "New York’s RAISE Act takes effect for frontier AI developers",
       "date": "2027-01-01",
@@ -17,6 +33,14 @@
       "category": "Policy",
       "status": "Completed",
       "summary": "Colorado SB 26-189 now applies to covered consequential decisions, including employment, when automated decision-making materially influences them. It establishes notice, data correction, human review and recordkeeping requirements. Rules take effect Jan 14; the outgoing attorney general announced a three-month enforcement pause after that date, not a statutory postponement."
+    },
+    {
+      "title": "Virginia declares emergency over escalating AI-assisted cyber threats",
+      "date": "2026-12-31",
+      "source": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+      "category": "Policy",
+      "status": "Announced",
+      "summary": "Virginia declared a cybersecurity emergency Dec 31, citing escalating attacks and AI's role in increasing their speed and scale. Executive Order 27 authorizes emergency procurement, response resources and National Guard cybersecurity support; no vendor award was announced."
     },
     {
       "title": "OpenAI expands public mathematics research archive with unverified proof manuscripts",
@@ -505,6 +529,14 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Ant Group-founded Robbyant said it raised RMB 6B (about $840M) from more than 20 investors to develop robotics foundation models and accelerate commercial deployment. No valuation was disclosed; announcement dated Dec 29 in Asia."
+    },
+    {
+      "title": "CodeRabbit discloses $53.27M in equity sold in SEC Form D",
+      "date": "2026-12-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/2014393/000201439326000005/xslFormDX01/primary_doc.xml",
+      "category": "Funding",
+      "status": "Published",
+      "summary": "CodeRabbit's Dec 28 Form D discloses $53.27 million in equity sold to 19 investors toward a roughly $60 million offering, with first sale Dec 16. The filing does not establish a named round, valuation, final close or hiring plan."
     },
     {
       "title": "SaaStr contrasts new-customer growth at usage-priced and seat-priced software firms",
@@ -1969,38 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Atlanta-area Slip Robotics announced a $60 million Series C led by Event Horizon Capital. It makes autonomous systems that move and load heavy freight."
-    },
-    {
-      "title": "Tacit Labs raises $48M Series A led by Sequoia and a16z",
-      "date": "2026-12-10",
-      "source": "https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Tacit Labs announced a $48 million Series A on December 10, led by Sequoia Capital and Andreessen Horowitz. Sequoia partner Andrew Reed will join the board."
-    },
-    {
-      "title": "Tether AI Research releases open-weight TranscribePsy2",
-      "date": "2026-12-10",
-      "source": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Tether released 0.6B and 250M-class speech recognition variants supporting 25 and eight European languages respectively. The release includes builds for local devices and GPU use."
-    },
-    {
-      "title": "Texas grid audit disqualifies 18 large-load projects",
-      "date": "2026-12-10",
-      "source": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "ERCOT’s December 10 report lists 18 disqualifications representing about 11.2 GW in its initial large-load review. Eligibility for the study is not permission to energize or a guarantee that qualified projects are built."
-    },
-    {
-      "title": "U.S. Senate proposal would promote adoption of domestic open AI models",
-      "date": "2026-12-10",
-      "source": "https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-accelerate-american-open-ai-model-development-and-adoption/",
-      "category": "Policy",
-      "status": "Announced",
-      "summary": "Senator Tom Cotton announced introduction on December 10. The proposal would direct Commerce to support adoption of U.S. open AI models and publish risk assessments about adoption of foreign adversary models."
     }
   ]
 }
