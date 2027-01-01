@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T17:04:25.554Z",
+  "publishedAt": "2027-01-01T19:05:24.472Z",
   "stories": [
     {
       "title": "Illinois AI Safety Measures Act enters into force",
@@ -33,6 +33,14 @@
       "category": "Policy",
       "status": "Completed",
       "summary": "Colorado SB 26-189 now applies to covered consequential decisions, including employment, when automated decision-making materially influences them. It establishes notice, data correction, human review and recordkeeping requirements. Rules take effect Jan 14; the outgoing attorney general announced a three-month enforcement pause after that date, not a statutory postponement."
+    },
+    {
+      "title": "Rezolve Ai forecasts $500M year-end ARR while cutting sales and marketing spending",
+      "date": "2026-12-31",
+      "source": "https://rezolve.com/press-releases/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027/",
+      "category": "Markets",
+      "status": "Announced",
+      "summary": "Rezolve Ai expects roughly $500M exit ARR and $300M 2026 revenue, compared with $232.8M and $46.8M a year earlier. It reports reduced sales and marketing expenditure and $42M annualized cost savings, shifting toward profitability and existing-customer growth; estimates are preliminary and no staffing cuts were quantified."
     },
     {
       "title": "Virginia declares emergency over escalating AI-assisted cyber threats",
@@ -153,6 +161,14 @@
       "category": "Markets",
       "status": "Reported",
       "summary": "TechCrunch compiled 183 US venture-backed startups using estimated valuations and rounds from Crunchbase and PitchBook. Most were tied to AI, spanning infrastructure, developer tools and sector applications; this is a year-end analysis, not new funding or hiring."
+    },
+    {
+      "title": "Microsoft introduces TRELLIS.3 for agent-driven 3D creation",
+      "date": "2026-12-30",
+      "source": "https://arxiv.org/abs/2612.49085",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Microsoft-affiliated researchers published a unified 3D generation model that can generate, inspect and modify geometry through agent-composed workflows. The public repository provides shape-generation inference code under MIT; pretrained weights are awaiting approval and training code is not yet released."
     },
     {
       "title": "Xcel discloses 20-year hyperscaler power agreement and about $8B investment",
@@ -1985,22 +2001,6 @@
       "category": "Markets",
       "status": "Published",
       "summary": "Rowan’s CEO told Bloomberg that work on Project Stampede in Temple is on hold amid grid-connection delays and a review of its complaint. A separate nearby project remains under construction."
-    },
-    {
-      "title": "Runlayer raises $90M for enterprise agent governance",
-      "date": "2026-12-10",
-      "source": "https://www.runlayer.com/blog/series-b",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "ICONIQ led the Series B, bringing Runlayer’s disclosed funding to $132M. The company gives enterprises a single place to manage which tools and data their agents can access."
-    },
-    {
-      "title": "Slip Robotics raises $60M Series C for freight automation",
-      "date": "2026-12-10",
-      "source": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Atlanta-area Slip Robotics announced a $60 million Series C led by Event Horizon Capital. It makes autonomous systems that move and load heavy freight."
     }
   ]
 }
