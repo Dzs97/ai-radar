@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T01:00:56Z",
+  "publishedAt": "2027-01-01T03:05:02.909Z",
   "stories": [
     {
       "title": "Plaud confirms unauthorized access to customer recordings and transcripts",
@@ -75,12 +75,12 @@
       "summary": "YC F26 post-training startup Latent lists an in-person SF founding GTM leader seeking six- and seven-figure AI infrastructure closing experience ($215K–$400K published annual compensation) alongside a founding AE. Open roles observed December 31, not hires or a verified posting date."
     },
     {
-      "title": "Technical report raises new questions about Claude's Sift fraud detection",
+      "title": "Anthropic confirms erroneous sharing of Claude titles and some location data with Sift",
       "date": "2026-12-31",
-      "source": "https://news.sulat.com/2026/12/31/claude-chat-titles-sift/",
+      "source": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
       "category": "Security",
-      "status": "Reported",
-      "summary": "Sulat reviewed a September cached request that reportedly included a chat title, address and account identifier, and reproduced the script's behavior in a synthetic test. Message contents were not included; current prevalence is unknown. Anthropic lists Sift as a fraud-detection subprocessor."
+      "status": "Published",
+      "summary": "Anthropic says Claude inadvertently sent chat, project and artifact titles, certain page addresses and limited mobile location data to fraud-prevention vendor Sift. It says full conversations and API request/response contents were not shared; fixes and deletion are underway and affected-user count is undisclosed."
     },
     {
       "title": "Xcel discloses 20-year hyperscaler power agreement and about $8B investment",
@@ -261,10 +261,10 @@
     {
       "title": "SaaStr reports 60% revenue growth with a three-person team and 21 AI agents",
       "date": "2026-12-29",
-      "source": "https://www.saastr.com/we-grew-revenue-60-this-year-with-3-humans-and-21-agents-what-worked-what-didnt-and-what-changed/",
+      "source": "https://www.saastr.com/a-big-year-for-saastr-ai-what-we-got-done-in-2026-revenue-up-60-30-agents-cut-to-21-and-81-new-sponsors/",
       "category": "Markets",
       "status": "Published",
-      "summary": "Founder Jason Lemkin described the company’s own 2026 experience: five GTM agents booked twice as many qualified meetings in Q1 as its prior sales team, but human supervision took substantial time. He cautioned that the growth was not entirely attributable to AI."
+      "summary": "Jason Lemkin reports revenue grew about 60% with three humans and 21 AI agents; one agent independently won a $50K deal and assisted a $200K deal, while late invoices fell from 56% to 8%. Five agents booked twice the qualified meetings of the prior sales team in Q1; six of 21 agents do most of the work. Operator-reported figures, not proof AI caused the growth."
     },
     {
       "title": "Entrust completes acquisition of agent security company PlainID",
