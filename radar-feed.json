@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T11:05:14.099Z",
+  "publishedAt": "2027-01-01T12:58:13.846Z",
   "stories": [
     {
       "title": "New York’s RAISE Act takes effect for frontier AI developers",
@@ -723,12 +723,12 @@
       "summary": "Humanoids Daily reports that Figure AI's former chief engineer lists himself as a Chief Robotics Officer within Amazon on his personal website. His exact start date and team are not disclosed."
     },
     {
-      "title": "China submits comprehensive draft AI law for first reading",
+      "title": "China releases full draft AI law for public consultation",
       "date": "2026-12-28",
-      "source": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html",
+      "source": "https://apnews.com/article/e34d158cbfe2de7c2b17d6243a0eba77",
       "category": "Policy",
       "status": "Proposed",
-      "summary": "Xinhua reports that China's national legislature received an 81-article AI bill for its initial review, with tiered governance and lifecycle safety provisions. It remains a draft, not enacted law."
+      "summary": "Update Jan 1: the first-reading bill, released Dec 31 for public comment, proposes additional duties for critical AI, including human oversight, safety testing and impact assessment before launch or material upgrade. It would also cover certain foreign providers serving China. The proposal remains unenacted, with the effective date blank."
     },
     {
       "title": "Pentagon decides to remove memory chipmaker CXMT from Section 1260H list",
