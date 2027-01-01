@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T05:04:29.199Z",
+  "publishedAt": "2027-01-01T07:06:48.778Z",
   "stories": [
+    {
+      "title": "New York’s RAISE Act takes effect for frontier AI developers",
+      "date": "2027-01-01",
+      "source": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+      "category": "Policy",
+      "status": "Completed",
+      "summary": "New York’s previously enacted RAISE Act takes effect Jan 1. It requires large frontier developers to publish safety frameworks and frontier developers to report qualifying critical safety incidents within 72 hours, with a faster requirement for imminent danger. No new enforcement action has been announced."
+    },
+    {
+      "title": "Colorado automated decision-making law takes effect, including employment decisions",
+      "date": "2027-01-01",
+      "source": "https://leg.colorado.gov/bills/sB26-189",
+      "category": "Policy",
+      "status": "Completed",
+      "summary": "Colorado SB 26-189 now applies to covered consequential decisions, including employment, when automated decision-making materially influences them. It establishes notice, data correction, human review and recordkeeping requirements. Rules take effect Jan 14; the outgoing attorney general announced a three-month enforcement pause after that date, not a statutory postponement."
+    },
+    {
+      "title": "Arcee AI releases Taskling, a multi-model coding-agent desktop beta",
+      "date": "2026-12-31",
+      "source": "https://www.arcee.ai/blog/taskling",
+      "category": "Models & tools",
+      "status": "Preview",
+      "summary": "Arcee AI released a macOS/Linux desktop beta for coordinating parallel coding agents, with separate Git worktrees, multi-provider model support, shared project context and human approval controls. The company says it uses the tool internally; adoption and independent performance results were not disclosed."
+    },
     {
       "title": "Frontier AI accord signers reportedly engage outside safety auditors",
       "date": "2026-12-31",
@@ -217,6 +241,14 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "SK Hynix said it will acquire roughly $6.94B of DUV lithography equipment from ASML, delivered in stages through 2028, to expand memory production amid AI demand. The company said the estimated amount may change."
+    },
+    {
+      "title": "Newly public SEC correspondence details Anthropic’s pre-IPO compute scrutiny",
+      "date": "2026-12-29",
+      "source": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "Newly public pre-IPO correspondence reviewed in late-December reporting shows the SEC pressed Anthropic for compute-contract disclosures. Its November prospectus reports about $900.9B in contractual commitments, substantially all compute and infrastructure, with $186.2B conditional or terminable. This is historical disclosure review, not a new deal or enforcement action."
     },
     {
       "title": "Hindsight AI launches open-source Flywheel for persistent agent teams",
@@ -1969,38 +2001,6 @@
       "category": "Deals",
       "status": "Completed",
       "summary": "ZoomInfo says it will bring Lavender’s email-writing and reply-prediction tools to GTM One and GTM.ai. Lavender’s three co-founders are taking roles at ZoomInfo, including Casey Corvino as a director of engineering."
-    },
-    {
-      "title": "Zoomlogi exits stealth with $28M in combined seed and Series A funding",
-      "date": "2026-12-10",
-      "source": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company announced both rounds together on December 10, led by Flare Capital Partners and General Catalyst. The initial market is critical healthcare and life-sciences shipment coordination."
-    },
-    {
-      "title": "Zyphra reports up to 2.1× faster decoding for a small coding model",
-      "date": "2026-12-10",
-      "source": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "ZAYA1.5-8B-Diffusion drafts and verifies tokens with one model. Zyphra’s own evaluation reports 61.1% on SWE-bench Verified and a speedup versus the same model decoding autoregressively, not versus all coding models."
-    },
-    {
-      "title": "AgentPhone raises $4.5M to give agents phone numbers",
-      "date": "2026-12-09",
-      "source": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The startup’s seed round includes YC and Robinhood Ventures. Its developer platform gives agents phone numbers and handles calls and messages."
-    },
-    {
-      "title": "Anthropic opens an Explore beta for Claude artifacts",
-      "date": "2026-12-09",
-      "source": "https://claude.com/resources/articles/explore-artifacts",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Team and Enterprise users can browse and build on artifacts shared by coworkers. Enterprise admins must turn it on, and the public gallery is not available in the EU or UK."
     }
   ]
 }
