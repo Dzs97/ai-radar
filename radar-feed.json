@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T08:59:07.110Z",
+  "publishedAt": "2027-01-01T11:05:14.099Z",
   "stories": [
     {
       "title": "New York’s RAISE Act takes effect for frontier AI developers",
@@ -257,6 +257,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Warp’s engineering write-up describes version-controlled workflows, replay evaluations and optional review for trivial changes. Its earlier small internal experiment found independent review more expensive with a modest correctness gain on its own scoring; this is not a general benchmark or a new product release."
+    },
+    {
+      "title": "Paseo details shared coding-agent workspaces and open-source growth",
+      "date": "2026-12-29",
+      "source": "https://paseo.sh/blog/first-year-of-paseo",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Paseo’s maintainer says the open-source, multi-provider coding-agent environment has passed 29,000 GitHub stars and roughly 35,000 monthly mobile users. Its Dec. 28 release added experimental shared hosts with collaborator roles and message attribution; a Dec. 29 roadmap describes opt-in self-hosted team workflows."
     },
     {
       "title": "Newly public SEC correspondence details Anthropic’s pre-IPO compute scrutiny",
@@ -1993,14 +2001,6 @@
       "category": "Policy",
       "status": "Announced",
       "summary": "The UK’s AI Security Institute published voluntary drafts on monitoring high-risk internal deployments, reporting on AI-assisted R&D, and documenting risks. They’re open for feedback, not new legal requirements."
-    },
-    {
-      "title": "XPeng establishes its Hong Kong physical-AI research center",
-      "date": "2026-12-10",
-      "source": "https://www.xpeng.com/news/01a263c18de3a234e0868a02aabd0a05",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "XPeng says the Hong Kong Science Park facility will work on robotics, world models and multimodal AI. It says it has begun joint research and internship programs with HKU, PolyU and HKUST; becoming its largest international lab is a goal, not its current size."
     }
   ]
 }
