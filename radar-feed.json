@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T03:05:02.909Z",
+  "publishedAt": "2027-01-01T05:04:29.199Z",
   "stories": [
+    {
+      "title": "Frontier AI accord signers reportedly engage outside safety auditors",
+      "date": "2026-12-31",
+      "source": "https://soon.tech/stories/1386284-ai-labs-appoint-safety-auditors-under-white-house-accord",
+      "category": "Policy",
+      "status": "Reported",
+      "summary": "DNI Jay Clayton told Semafor that White House accord signatories have engaged independent evaluators and designated internal assurance teams. The Frontier Model Forum previously set this milestone for Dec 31 and a Jan 31 milestone for minimum internal standards and board oversight. The accord is voluntary; auditor identities, assessment outcomes and specific hiring have not been established."
+    },
     {
       "title": "Plaud confirms unauthorized access to customer recordings and transcripts",
       "date": "2026-12-31",
@@ -80,7 +88,7 @@
       "source": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
       "category": "Security",
       "status": "Published",
-      "summary": "Anthropic says Claude inadvertently sent chat, project and artifact titles, certain page addresses and limited mobile location data to fraud-prevention vendor Sift. It says full conversations and API request/response contents were not shared; fixes and deletion are underway and affected-user count is undisclosed."
+      "summary": "Anthropic acknowledged Claude titles, some page addresses and limited mobile location data were inadvertently shared with Sift; full conversations and API contents were not shared, per the company. CTO Rahul Patil later announced vendor/data-collection audits, publication of privacy principles and increased privacy staffing and infrastructure investment. No hiring figures, completed audit or deletion confirmation were disclosed."
     },
     {
       "title": "Xcel discloses 20-year hyperscaler power agreement and about $8B investment",
@@ -1993,14 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Team and Enterprise users can browse and build on artifacts shared by coworkers. Enterprise admins must turn it on, and the public gallery is not available in the EU or UK."
-    },
-    {
-      "title": "Astrocade announces a $60M Series B-1 for AI-generated games",
-      "date": "2026-12-09",
-      "source": "https://finance.yahoo.com/technology/ai/articles/astrocade-announces-funding-bringing-total-181200156.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Sequoia and Peak XV co-led the round. The Palo Alto startup says its prompt-to-game platform now reaches 15 million monthly users."
     }
   ]
 }
