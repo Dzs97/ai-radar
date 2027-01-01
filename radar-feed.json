@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T22:58:25.677Z",
+  "publishedAt": "2027-01-01T01:00:56Z",
   "stories": [
+    {
+      "title": "Plaud confirms unauthorized access to customer recordings and transcripts",
+      "date": "2026-12-31",
+      "source": "https://security.plaud.ai/notice",
+      "category": "Security",
+      "status": "Announced",
+      "summary": "The San Francisco AI note-taking company detected unauthorized cloud storage activity on Dec 15 and identified affected customer files on Dec 31, including recordings, transcripts and AI summaries. Plaud says the access is remediated and it has no evidence of misuse; the number of affected customers is undisclosed and notifications are being sent in stages."
+    },
     {
       "title": "OpenAI confirms Codex Desktop analytics bug and disables feature",
       "date": "2026-12-31",
@@ -1993,14 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Sequoia and Peak XV co-led the round. The Palo Alto startup says its prompt-to-game platform now reaches 15 million monthly users."
-    },
-    {
-      "title": "Broadcom forecasts $26B in quarterly AI-chip revenue",
-      "date": "2026-12-09",
-      "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-      "category": "Compute",
-      "status": "Announced",
-      "summary": "Broadcom reported $22.3B in AI semiconductor revenue for its last quarter, up 245% year over year. The $26B is its forecast for the next quarter, not reported sales."
     }
   ]
 }
