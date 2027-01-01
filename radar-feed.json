@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T20:58:51.532Z",
+  "publishedAt": "2027-01-01T23:04:29.845Z",
   "stories": [
+    {
+      "title": "Arcee AI releases Neo-Flash and Neo-Lite open-weight base models",
+      "date": "2027-01-01",
+      "source": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Arcee released 426B-parameter Neo-Flash-Base and 206B-parameter Neo-Lite-Base. The company reports training Neo-Flash in approximately 19 days on 18T tokens, using layer looping and long-context training; efficiency results are company evaluations."
+    },
     {
       "title": "Illinois AI Safety Measures Act enters into force",
       "date": "2027-01-01",
@@ -33,6 +41,14 @@
       "category": "Policy",
       "status": "Completed",
       "summary": "Colorado SB 26-189 now applies to covered consequential decisions, including employment, when automated decision-making materially influences them. It establishes notice, data correction, human review and recordkeeping requirements. Rules take effect Jan 14; the outgoing attorney general announced a three-month enforcement pause after that date, not a statutory postponement."
+    },
+    {
+      "title": "US venture investment reaches record $618.5B in 2026",
+      "date": "2026-12-31",
+      "source": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "PitchBook's year-end first look reports $618.5B in US venture deal value and $96.9B in Q4. GeekWire reports AI companies accounted for 80% of annual funding and more than 40% of annual deal value occurred in Q1; these are market estimates, not specific new rounds or hiring commitments."
     },
     {
       "title": "Hugging Face publishes ARD 1.0 and Banyan public-data discovery",
@@ -1985,22 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Ricoh announced its investment on December 10 in Tokyo and said it would explore industrial deployments starting in Japan. Panasonic separately announced its investment on December 9."
-    },
-    {
-      "title": "Rive launches with $12.5M and plans to grow its forward-deployed engineering team",
-      "date": "2026-12-10",
-      "source": "https://www.norwest.com/blog/backing-rive-to-solve-industrial-ais-deployment-challenge/",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Norwest disclosed a $12.5 million seed round alongside Defy and Converge for Rive’s industrial AI platform, and said Rive would expand its forward-deployed engineering team and customer deployments. This is an expansion plan, not evidence of named hires."
-    },
-    {
-      "title": "Rogo raises $400M and says it passed $100M ARR",
-      "date": "2026-12-10",
-      "source": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Bessemer and General Catalyst co-led the Series E at a $3.75B valuation. Rogo says it crossed $100M in annual recurring revenue and plans to grow its engineering, research and product teams."
     }
   ]
 }
