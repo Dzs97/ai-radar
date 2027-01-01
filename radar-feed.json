@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T07:06:48.778Z",
+  "publishedAt": "2027-01-01T08:59:07.110Z",
   "stories": [
     {
       "title": "New York’s RAISE Act takes effect for frontier AI developers",
@@ -113,6 +113,14 @@
       "category": "Security",
       "status": "Published",
       "summary": "Anthropic acknowledged Claude titles, some page addresses and limited mobile location data were inadvertently shared with Sift; full conversations and API contents were not shared, per the company. CTO Rahul Patil later announced vendor/data-collection audits, publication of privacy principles and increased privacy staffing and infrastructure investment. No hiring figures, completed audit or deletion confirmation were disclosed."
+    },
+    {
+      "title": "TechCrunch identifies 183 US startups reaching unicorn valuations in 2026",
+      "date": "2026-12-31",
+      "source": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "category": "Markets",
+      "status": "Reported",
+      "summary": "TechCrunch compiled 183 US venture-backed startups using estimated valuations and rounds from Crunchbase and PitchBook. Most were tied to AI, spanning infrastructure, developer tools and sector applications; this is a year-end analysis, not new funding or hiring."
     },
     {
       "title": "Xcel discloses 20-year hyperscaler power agreement and about $8B investment",
@@ -241,6 +249,14 @@
       "category": "Compute",
       "status": "Announced",
       "summary": "SK Hynix said it will acquire roughly $6.94B of DUV lithography equipment from ASML, delivered in stages through 2028, to expand memory production amid AI demand. The company said the estimated amount may change."
+    },
+    {
+      "title": "Warp shares how its agent factories evaluate code review",
+      "date": "2026-12-30",
+      "source": "https://www.warp.dev/blog/software-factory-as-code",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Warp’s engineering write-up describes version-controlled workflows, replay evaluations and optional review for trivial changes. Its earlier small internal experiment found independent review more expensive with a modest correctness gain on its own scoring; this is not a general benchmark or a new product release."
     },
     {
       "title": "Newly public SEC correspondence details Anthropic’s pre-IPO compute scrutiny",
@@ -1985,22 +2001,6 @@
       "category": "Markets",
       "status": "Published",
       "summary": "XPeng says the Hong Kong Science Park facility will work on robotics, world models and multimodal AI. It says it has begun joint research and internship programs with HKU, PolyU and HKUST; becoming its largest international lab is a goal, not its current size."
-    },
-    {
-      "title": "ZaiNar raises $190M at a $3.5B valuation",
-      "date": "2026-12-10",
-      "source": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "The company says its Series A2 will fund more carrier deployments and engineering. Its platform turns existing wireless networks into positioning infrastructure for robots and other physical systems."
-    },
-    {
-      "title": "ZoomInfo buys AI email coach Lavender",
-      "date": "2026-12-10",
-      "source": "https://uk.advfn.com/stock-market/NASDAQ/GTM/share-news/ZoomInfo-Acquires-Lavender-So-Its-GTM-AI-Agents-Know-What-Earns-an-Email-Reply/99878363",
-      "category": "Deals",
-      "status": "Completed",
-      "summary": "ZoomInfo says it will bring Lavender’s email-writing and reply-prediction tools to GTM One and GTM.ai. Lavender’s three co-founders are taking roles at ZoomInfo, including Casey Corvino as a director of engineering."
     }
   ]
 }
