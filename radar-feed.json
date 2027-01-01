@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T19:05:24.472Z",
+  "publishedAt": "2027-01-01T20:58:51.532Z",
   "stories": [
     {
       "title": "Illinois AI Safety Measures Act enters into force",
@@ -33,6 +33,14 @@
       "category": "Policy",
       "status": "Completed",
       "summary": "Colorado SB 26-189 now applies to covered consequential decisions, including employment, when automated decision-making materially influences them. It establishes notice, data correction, human review and recordkeeping requirements. Rules take effect Jan 14; the outgoing attorney general announced a three-month enforcement pause after that date, not a statutory postponement."
+    },
+    {
+      "title": "Hugging Face publishes ARD 1.0 and Banyan public-data discovery",
+      "date": "2026-12-31",
+      "source": "https://huggingface.co/blog/agentic-resource-discovery",
+      "category": "Models & tools",
+      "status": "Published",
+      "summary": "Hugging Face published Agentic Resource Discovery 1.0 and made the Banyan catalog of over 125,000 public data variables discoverable by agents. Its authors measured 65% lower wall time and 50% lower inference cost in their own 18-question evaluation; this is not a general benchmark."
     },
     {
       "title": "Rezolve Ai forecasts $500M year-end ARR while cutting sales and marketing spending",
@@ -1993,14 +2001,6 @@
       "category": "Funding",
       "status": "Announced",
       "summary": "Bessemer and General Catalyst co-led the Series E at a $3.75B valuation. Rogo says it crossed $100M in annual recurring revenue and plans to grow its engineering, research and product teams."
-    },
-    {
-      "title": "Rowan pauses a 300 MW Texas data center",
-      "date": "2026-12-10",
-      "source": "https://new.streetinsider.com/Corporate%2BNews/Rowan%2BDigital%2Bpauses%2BTexas%2Bdata%2Bcenter%2Bproject%2Bamid%2Bpower%2Baudit/27461879.html",
-      "category": "Markets",
-      "status": "Published",
-      "summary": "Rowan’s CEO told Bloomberg that work on Project Stampede in Temple is on hold amid grid-connection delays and a review of its complaint. A separate nearby project remains under construction."
     }
   ]
 }
