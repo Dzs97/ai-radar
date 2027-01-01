@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T12:58:13.846Z",
+  "publishedAt": "2027-01-01T12:59:08.414Z",
   "stories": [
     {
       "title": "New York’s RAISE Act takes effect for frontier AI developers",
@@ -1035,12 +1035,12 @@
       "summary": "Nanda says he left Google DeepMind in December after leading mechanistic interpretability research and plans to join nonprofit evaluator METR in January 2027 for embedded alignment assessments."
     },
     {
-      "title": "All Purpose reportedly reaches a $1B-plus valuation",
+      "title": "All Purpose AI discloses $182M in securities sales",
       "date": "2026-12-15",
-      "source": "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834",
+      "source": "https://www.sec.gov/Archives/edgar/data/2172464/000217246426000001/primary_doc.xml",
       "category": "Funding",
       "status": "Reported",
-      "summary": "The Wall Street Journal reported at 12:00 UTC that All Purpose, founded by former NEA partner Andrew Schoen, has raised $180M across three rounds and that its latest Series A valued it just above $1B post-money, citing people familiar with the deal. $180M is cumulative, not the Series A size."
+      "summary": "Update Jan 1: an initial SEC Form D signed Dec 29 discloses $181.98M sold to 75 investors against a $187.51M offering, first sale Dec 9. WSJ previously reported roughly $180M cumulative financing and a $1B-plus Series A valuation; the filing does not confirm that valuation, round label, or a final close. Do not add these amounts together."
     },
     {
       "title": "Anthropic begins publishing monthly Economic Index data",
