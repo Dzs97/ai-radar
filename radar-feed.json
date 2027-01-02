@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-01T23:04:29.845Z",
+  "publishedAt": "2027-01-02T01:00:39.416Z",
   "stories": [
+    {
+      "title": "YC-backed Helios Intelligence advertises founding engineer opening",
+      "date": "2027-01-01",
+      "source": "https://www.heliosinc.ai/engineer",
+      "category": "People",
+      "status": "Opening",
+      "summary": "Boston-based Helios Intelligence advertised a founding engineer role on January 1. The YC F26 health-AI startup describes the role as its first dedicated full-time engineering position, covering models, infrastructure, security and product; it is an opening, not a reported hire."
+    },
     {
       "title": "Arcee AI releases Neo-Flash and Neo-Lite open-weight base models",
       "date": "2027-01-01",
@@ -1993,14 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Proton released an open-source terminal coding agent with reviewable diffs, configurable approvals, and signed session records. The client supports Proton, third-party, and local models; Proton says third-party requests follow those providers’ policies."
-    },
-    {
-      "title": "Ricoh and Panasonic back humanoid robot maker Noble Machines",
-      "date": "2026-12-10",
-      "source": "https://www.ricoh.com/release/2026/1210_1",
-      "category": "Funding",
-      "status": "Announced",
-      "summary": "Ricoh announced its investment on December 10 in Tokyo and said it would explore industrial deployments starting in Japan. Panasonic separately announced its investment on December 9."
     }
   ]
 }
