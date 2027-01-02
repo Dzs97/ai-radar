@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-02T01:00:39.416Z",
+  "publishedAt": "2027-01-02T03:04:27.905Z",
   "stories": [
     {
       "title": "YC-backed Helios Intelligence advertises founding engineer opening",
@@ -49,6 +49,14 @@
       "category": "Policy",
       "status": "Completed",
       "summary": "Colorado SB 26-189 now applies to covered consequential decisions, including employment, when automated decision-making materially influences them. It establishes notice, data correction, human review and recordkeeping requirements. Rules take effect Jan 14; the outgoing attorney general announced a three-month enforcement pause after that date, not a statutory postponement."
+    },
+    {
+      "title": "Business of GTM estimates 125% GTM headcount growth at AI hypergrowth companies",
+      "date": "2026-12-31",
+      "source": "https://businessofgtm.com/articles/hypergrowth-gtm-headcount-vs-revenue",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "The publisher estimates GTM headcount at 140 AI-product firms in its selected hypergrowth index grew 125% in a year versus 35% at 100 other firms. The LinkedIn-derived analysis estimates CodeRabbit at 146 GTM staff (+335%) and Fireworks AI at 100+ (+265%); these are directional estimates, not audited headcount or actual job openings."
     },
     {
       "title": "US venture investment reaches record $618.5B in 2026",
@@ -1993,14 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The Agent API can use Chromium in a sandbox to interact with pages that static search or fetch cannot handle. Perplexity’s own benchmark reported improved completion scores alongside higher cost on its browser task suite."
-    },
-    {
-      "title": "Proton releases Lumo Code and a model API",
-      "date": "2026-12-10",
-      "source": "https://proton.me/blog/lumo-code-api",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "Proton released an open-source terminal coding agent with reviewable diffs, configurable approvals, and signed session records. The client supports Proton, third-party, and local models; Proton says third-party requests follow those providers’ policies."
     }
   ]
 }
