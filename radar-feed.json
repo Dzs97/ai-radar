@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "publishedAt": "2027-01-02T03:04:27.905Z",
+  "publishedAt": "2027-01-02T05:05:55.117Z",
   "stories": [
+    {
+      "title": "Apodex launches Flash 1.0 foundation model for scientific research",
+      "date": "2027-01-01",
+      "source": "https://www.apodex.com/flash",
+      "category": "Models & tools",
+      "status": "Announced",
+      "summary": "Apodex released a 200B-parameter MoE model (7B active) via its API, designed for research, coding and evidence verification. It says it assembled over 100 researchers and engineers in nine months; the published benchmark results concern an earlier pre-RL version."
+    },
     {
       "title": "YC-backed Helios Intelligence advertises founding engineer opening",
       "date": "2027-01-01",
@@ -345,6 +353,14 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "Warp’s engineering write-up describes version-controlled workflows, replay evaluations and optional review for trivial changes. Its earlier small internal experiment found independent review more expensive with a modest correctness gain on its own scoring; this is not a general benchmark or a new product release."
+    },
+    {
+      "title": "CRS finds evidence of slower hiring, not broad AI-related layoffs",
+      "date": "2026-12-29",
+      "source": "https://www.everycrsreport.com/reports/IN12772.html",
+      "category": "Markets",
+      "status": "Published",
+      "summary": "A Dec 29 Congressional Research Service synthesis finds no evidence of widespread layoffs as of late 2026, but cites slower hiring in AI-exposed occupations, especially entry-level software roles. The national layoff rate has remained 0.9–1.2% since early 2021; the findings do not establish AI as the sole cause."
     },
     {
       "title": "Paseo details shared coding-agent workspaces and open-source growth",
@@ -1985,22 +2001,6 @@
       "category": "Models & tools",
       "status": "Published",
       "summary": "The update lets security teams see which end user an application or AI agent acted for. Oracle says database access rules still apply when an agent acts on a user’s behalf."
-    },
-    {
-      "title": "Palantir and Thinking Machines bring custom model training to AIP",
-      "date": "2026-12-10",
-      "source": "https://markets.ft.markitdigital.com/data/announce/detail?dockey=600-202612100659BIZWIRE_USPRX____20261210_BW962984-1",
-      "category": "Deals",
-      "status": "Announced",
-      "summary": "Palantir customers will be able to use Foundry data to fine-tune Inkling models in Tinker and deploy them in AIP while retaining their model weights and underlying data. Inkling Small and Mini are already available in AIP; Tinker is opt-in."
-    },
-    {
-      "title": "Perplexity adds a browser tool to its Agent API",
-      "date": "2026-12-10",
-      "source": "https://www.perplexity.ai/sr-Latn/hub/blog/introducing-the-browser-in-the-agent-api",
-      "category": "Models & tools",
-      "status": "Published",
-      "summary": "The Agent API can use Chromium in a sandbox to interact with pages that static search or fetch cannot handle. Perplexity’s own benchmark reported improved completion scores alongside higher cost on its browser task suite."
     }
   ]
 }
